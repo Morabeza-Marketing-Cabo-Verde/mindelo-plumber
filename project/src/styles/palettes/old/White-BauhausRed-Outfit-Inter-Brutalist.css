@@ -1,0 +1,118 @@
+/**
+ * FILENAME: White-BauhausRed-Outfit-Inter-Brutalist.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ * 
+ * 🎨 VISUAL SUMMARY:
+ * A bold, modernist palette based on the Bauhaus school of design. It uses a 
+ * pure white background with a striking "Signal Red" (#D02020) and "Electric 
+ * Cobalt" (#1a4ba0). Features heavy black outlines and geometric clarity.
+ *
+ * 🔤 TYPOGRAPHY:
+ * - Headlines: Outfit (Geometric, balanced, works well with experimental grids)
+ * - Body: Inter (Neutral, precise, high readability)
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Architecture Firms & Urban Planning
+ * - Design Agencies & Furniture Houses
+ * - Modern Art Magazines
+ * - Premium Hardware / Construction Brands
+ * - Tech companies focusing on "Structure" and "Stability"
+ *
+ * 🏷️ VIBE KEYWORDS:
+ * Geometric, Primary, Constructivist, Rational, Bold, Iconic.
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* 1. LOAD LOCAL FONTS */
+@font-face {
+  font-family: 'Outfit';
+  src: url('/fonts/Outfit-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  /* ═════════════════════════════════════════════════════
+   * 1. BACKGROUNDS
+   * ═════════════════════════════════════════════════════ */
+  --color-background: 255 255 255;           /* Pure White */
+  --color-background-secondary: 240 240 240; /* Light Dove Gray */
+  --color-background-tertiary: 26 75 160;    /* Bauhaus Cobalt Blue BG */
+
+  /* ═════════════════════════════════════════════════════
+   * 2. TEXT COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-foreground: 18 18 18;              /* Signal Black (#121212) */
+  --color-foreground-muted: 80 80 80;        /* Concrete Gray */
+  --color-foreground-subtle: 150 150 150;    /* Light Concrete */
+
+  /* ═════════════════════════════════════════════════════
+   * 3. PRIMARY BRANDING (The Bauhaus Red)
+   * ═════════════════════════════════════════════════════ */
+  --color-primary: 208 32 32;                /* #D02020 - Signal Red */
+  --color-primary-foreground: 255 255 255;   /* White text on red buttons */
+  --color-primary-hover: 180 20 20;          /* Darker Red */
+  --color-primary-active: 150 150 150;       /* Neutral Gray active */
+
+  /* ═════════════════════════════════════════════════════
+   * 4. SECONDARY / ACCENTS (Yellow & Blue)
+   * ═════════════════════════════════════════════════════ */
+  --color-secondary: 26 75 160;              /* Bauhaus Cobalt Blue */
+  --color-secondary-foreground: 255 255 255; 
+  --color-secondary-hover: 20 60 130;       
+  --color-accent: 255 220 100;               /* Bauhaus Flat Yellow */
+  --color-accent-hover: 240 200 80;
+
+  /* ═════════════════════════════════════════════════════
+   * 5. UI ELEMENTS (Brutalist Lines)
+   * ═════════════════════════════════════════════════════ */
+  --color-border: 18 18 18;                  /* All borders use the Black */
+  --color-border-light: 220 220 220;         /* Rare light divider */
+  --color-border-focus: 208 32 32;           /* Red focus rings */
+
+  /* ═════════════════════════════════════════════════════
+   * 6. SURFACE COLORS (Flat UI)
+   * ═════════════════════════════════════════════════════ */
+  --color-surface: 255 255 255;            
+  --color-surface-hover: 255 220 100;        /* Special: Surfaces turn Yellow on hover */
+  --color-surface-muted: 245 245 245;
+  --color-surface-variant: 230 230 230;
+
+  /* ═════════════════════════════════════════════════════
+   * 7. CARD COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-card: 255 255 255;                
+  --color-card-foreground: 18 18 18;         
+
+  /* ═════════════════════════════════════════════════════
+   * 8. MUTED COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-muted: 240 240 240;               
+  --color-muted-foreground: 100 100 100;    
+
+  /* ═════════════════════════════════════════════════════
+   * 9. SEMANTIC COLORS (Standardized Bauhaus)
+   * ═════════════════════════════════════════════════════ */
+  --color-success: 0 160 80;                /* Rational Green */
+  --color-success-background: 230 250 240;
+  --color-warning: 255 180 0;               /* Chrome Yellow */
+  --color-warning-background: 255 250 220;
+  --color-error: 208 32 32;                 /* Primary Red is used for error */
+  --color-error-background: 255 240 240;
+  --color-info: 26 75 160;                  /* Cobalt Blue is used for info */
+  --color-info-background: 230 240 255;
+
+  /* ═════════════════════════════════════════════════════
+   * 10. FONTS
+   * ═════════════════════════════════════════════════════ */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-ui: 'Outfit', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

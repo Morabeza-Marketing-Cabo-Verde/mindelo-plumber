@@ -1,0 +1,840 @@
+/**
+ * THEME TEMPLATE CREATOR
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 📝 INSTRUCTIONS:
+ * 1. Copy this template and rename to: [ThemeName]-[Style].css
+ *    Example: SVG-Animated-Gradient.css, Minimal-Light.css
+ * 2. Update the header section with your theme details
+ * 3. Choose which sections you need based on your theme requirements
+ * 4. Remove unused sections to keep the file clean
+ * 5. Test thoroughly with the corresponding palette
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 🎨 THEMES PROVIDE:
+ * - Visual patterns (radius, spacing, shadows)
+ * - Animation definitions (keyframes, classes, timing)
+ * - SVG backgrounds and patterns
+ * - Icon styles and behaviors
+ * - Component-specific overrides
+ * - Special effects (3D, hover, transitions)
+ *
+ * 📦 PALETTES PROVIDE:
+ * - Colors (backgrounds, foregrounds, accents)
+ * - Typography (fonts, sizes, weights)
+ * - Base styling
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 🚀 ACTIVE EFFECTS:
+ * [List all effects included in this theme]
+ * 1. [Effect 1 name]
+ * 2. [Effect 2 name]
+ * 3. [Effect 3 name]
+ *
+ * 🎯 BEST SUITED FOR:
+ * [List types of localservice companies that could use this  ]
+ * - [Use case 1]
+ * - [Use case 2]
+ * - [Use case 3]
+ *
+ * ⚠️ COMPATIBILITY:
+ * - Best paired with: [Palette name(s)]
+ * - Works with: [Theme mode - light/dark/etc]
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+:root {
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * ICON VARIABLES
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --icon-color: var(--color-primary);
+  --icon-hover-color: var(--color-secondary);
+  --icon-stroke: 2;
+  --icon-stroke-hover: 2.5;
+  --icon-fill: none;
+  --icon-fill-hover: none;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * MOTION VARIABLES
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --motion-distance: 30px;
+  --motion-duration: 0.6s;
+  --motion-timing: cubic-bezier(0.4, 0, 0.2, 1);
+  --motion-delay: 0s;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * RADIUS SYSTEM
+   * Use consistent rounding for cohesive design
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --radius-none: 0;
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+  --radius-full: 9999px;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * SPACING SYSTEM
+   * Consistent spacing for balanced layouts
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+  --space-5xl: 8rem;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * SHADOW SYSTEM
+   * Depth and elevation for UI elements
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --shadow-none: 0 0 0 0 rgba(0, 0, 0, 0);
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  --shadow-inner: inset 0 2px 4px 0 rgba(0, 0, 0, 0.05);
+  --shadow-glow: 0 0 20px rgba(var(--color-primary), 0.5);
+  --shadow-glow-lg: 0 0 40px rgba(var(--color-primary), 0.6);
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * BORDER SYSTEM
+   * Width, style, and color for borders
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --border-width: 1px;
+  --border-width-thin: 0.5px;
+  --border-width-thick: 2px;
+  --border-style: solid;
+  --border-style-dashed: dashed;
+  --border-style-dotted: dotted;
+  --border-color: rgb(var(--color-border));
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * TRANSITION SYSTEM
+   * Smooth state changes across components
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --transition-none: none;
+  --transition-all: all 0.3s ease;
+  --transition-colors: color 0.3s ease;
+  --transition-opacity: opacity 0.3s ease;
+  --transition-shadow: box-shadow 0.3s ease;
+  --transition-transform: transform 0.3s ease;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * Z-INDEX SYSTEM
+   * Layering for proper stacking context
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --z-base: 0;
+  --z-dropdown: 10;
+  --z-sticky: 20;
+  --z-fixed: 30;
+  --z-modal-backdrop: 40;
+  --z-modal: 50;
+  --z-popover: 60;
+  --z-tooltip: 70;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * KEYFRAME ANIMATIONS
+ * Define reusable animations below
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* Fade Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(var(--motion-distance));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(calc(-1 * var(--motion-distance)));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeLeft {
+  from {
+    opacity: 0;
+    transform: translateX(var(--motion-distance));
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeRight {
+  from {
+    opacity: 0;
+    transform: translateX(calc(-1 * var(--motion-distance)));
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Scale Animations */
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes scaleOut {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Rotate Animations */
+@keyframes rotateIn {
+  from {
+    opacity: 0;
+    transform: rotate(-180deg);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Pulse Animations */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes pulseScale {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(var(--color-primary), 0.5);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(var(--color-primary), 0.8);
+  }
+}
+
+/* Bounce Animations */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+  }
+  50% {
+    transform: translateY(-10px);
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+  20%, 40%, 60%, 80% { transform: translateX(5px); }
+}
+
+/* Shimmer Animations */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes shimmerRotate {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Slide Animations */
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-100%); }
+  to { transform: translateY(0); }
+}
+
+@keyframes slideLeft {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes slideRight {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
+/* 3D Animations */
+@keyframes flipX {
+  from { transform: perspective(400px) rotateX(90deg); }
+  to { transform: perspective(400px) rotateX(0deg); }
+}
+
+@keyframes flipY {
+  from { transform: perspective(400px) rotateY(90deg); }
+  to { transform: perspective(400px) rotateY(0deg); }
+}
+
+@keyframes flipZ {
+  from { transform: perspective(400px) rotateZ(90deg); }
+  to { transform: perspective(400px) rotateZ(0deg); }
+}
+
+/* Special Animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes drift {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(10px); }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@keyframes ripple {
+  from {
+    transform: scale(0);
+    opacity: 1;
+  }
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * ANIMATION UTILITY CLASSES
+ * Apply these classes to elements for animations
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* Fade Animations */
+.animate-fade-in {
+  animation: fadeIn var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-fade-out {
+  animation: fadeOut var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-fade-up {
+  animation: fadeUp var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-fade-down {
+  animation: fadeDown var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-fade-left {
+  animation: fadeLeft var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-fade-right {
+  animation: fadeRight var(--motion-duration) var(--motion-timing) both;
+}
+
+/* Scale Animations */
+.animate-scale-in {
+  animation: scaleIn var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-scale-out {
+  animation: scaleOut var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-pop-in {
+  animation: popIn var(--motion-duration) cubic-bezier(0.68, -0.55, 0.265, 1.55) both;
+}
+
+/* Rotate Animations */
+.animate-rotate-in {
+  animation: rotateIn var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+/* Pulse Animations */
+.animate-pulse {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.animate-pulse-scale {
+  animation: pulseScale 2s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 2s ease-in-out infinite;
+}
+
+/* Bounce Animations */
+.animate-bounce {
+  animation: bounce 1s ease-in-out infinite;
+}
+
+.animate-shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+/* Shimmer Animations */
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(var(--color-primary), 0.1) 0%,
+    rgba(var(--color-primary), 0.3) 50%,
+    rgba(var(--color-primary), 0.1) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2s ease-in-out infinite;
+}
+
+.animate-shimmer-rotate {
+  background: linear-gradient(
+    45deg,
+    rgba(var(--color-primary), 0.1) 0%,
+    rgba(var(--color-primary), 0.3) 50%,
+    rgba(var(--color-primary), 0.1) 100%
+  );
+  background-size: 200% 200%;
+  animation: shimmerRotate 3s ease infinite;
+}
+
+/* Slide Animations */
+.animate-slide-up {
+  animation: slideUp var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-slide-down {
+  animation: slideDown var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-slide-left {
+  animation: slideLeft var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-slide-right {
+  animation: slideRight var(--motion-duration) var(--motion-timing) both;
+}
+
+/* 3D Animations */
+.animate-flip-x {
+  animation: flipX var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-flip-y {
+  animation: flipY var(--motion-duration) var(--motion-timing) both;
+}
+
+/* Special Animations */
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-drift {
+  animation: drift 3s ease-in-out infinite;
+}
+
+.animate-blink {
+  animation: blink 1s ease-in-out infinite;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * HOVER EFFECTS
+ * Interactive state changes for user feedback
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* Lift Effect */
+.hover-lift {
+  transition: transform var(--motion-duration) var(--motion-timing),
+              box-shadow var(--motion-duration) var(--motion-timing);
+}
+
+.hover-lift:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Scale Effect */
+.hover-scale {
+  transition: transform var(--motion-duration) var(--motion-timing);
+}
+
+.hover-scale:hover {
+  transform: scale(1.05);
+}
+
+.hover-scale-sm:hover {
+  transform: scale(1.02);
+}
+
+.hover-scale-lg:hover {
+  transform: scale(1.1);
+}
+
+/* Glow Effect */
+.hover-glow {
+  transition: box-shadow var(--motion-duration) var(--motion-timing);
+}
+
+.hover-glow:hover {
+  box-shadow: var(--shadow-glow);
+}
+
+.hover-glow-lg:hover {
+  box-shadow: var(--shadow-glow-lg);
+}
+
+/* Rotate Effects */
+.hover-rotate-x {
+  transition: transform var(--motion-duration) var(--motion-timing);
+}
+
+.hover-rotate-x:hover {
+  transform: rotateX(10deg);
+}
+
+.hover-rotate-y {
+  transition: transform var(--motion-duration) var(--motion-timing);
+}
+
+.hover-rotate-y:hover {
+  transform: rotateY(10deg);
+}
+
+.hover-rotate-z {
+  transition: transform var(--motion-duration) var(--motion-timing);
+}
+
+.hover-rotate-z:hover {
+  transform: rotateZ(5deg);
+}
+
+/* Border Effect */
+.hover-border {
+  transition: border-color var(--motion-duration) var(--motion-timing);
+}
+
+.hover-border:hover {
+  border-color: rgb(var(--color-primary));
+}
+
+/* Background Effect */
+.hover-bg {
+  transition: background-color var(--motion-duration) var(--motion-timing);
+}
+
+.hover-bg:hover {
+  background-color: rgb(var(--color-primary));
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * SVG BACKGROUNDS
+ * Patterns and effects using SVG backgrounds
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* Animated Blobs */
+body {
+  position: relative;
+  overflow-x: hidden;
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  filter: blur(100px);
+  z-index: -1;
+  opacity: 0.15;
+  pointer-events: none;
+  animation: float 20s ease-in-out infinite;
+}
+
+body::before {
+  top: -200px;
+  right: -200px;
+  background: radial-gradient(circle, rgb(var(--color-primary)), transparent);
+  animation-delay: 0s;
+}
+
+body::after {
+  bottom: -200px;
+  left: -200px;
+  background: radial-gradient(circle, rgb(var(--color-secondary)), transparent);
+  animation-delay: -10s;
+}
+
+/* Grid Pattern */
+.bg-grid {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='rgb(var(--color-primary))' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  background-size: 60px 60px;
+}
+
+/* Dot Pattern */
+.bg-dots {
+  background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='rgb(var(--color-primary))' fill-opacity='0.1'%3E%3Ccircle cx='1' cy='1' r='1'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 20px 20px;
+}
+
+/* Wave Pattern */
+.bg-wave {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='rgb(var(--color-primary))' fill-opacity='0.08' d='M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z'%3E%3C/path%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * ICON STYLES
+ * SVG icon system with variable-driven styling
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+.icon {
+  width: 24px;
+  height: 24px;
+  stroke: rgb(var(--icon-color));
+  stroke-width: var(--icon-stroke);
+  fill: var(--icon-fill);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: all var(--motion-duration) var(--motion-timing);
+}
+
+.icon:hover {
+  stroke: rgb(var(--icon-hover-color));
+  stroke-width: var(--icon-stroke-hover);
+  fill: var(--icon-fill-hover);
+}
+
+/* Icon Sizes */
+.icon-xs { width: 12px; height: 12px; }
+.icon-sm { width: 16px; height: 16px; }
+.icon-md { width: 20px; height: 20px; }
+.icon-lg { width: 28px; height: 28px; }
+.icon-xl { width: 36px; height: 36px; }
+.icon-2xl { width: 48px; height: 48px; }
+
+/* Icon Variants */
+.icon-solid {
+  fill: rgb(var(--icon-color));
+  stroke: none;
+}
+
+.icon-duotone {
+  fill: rgb(var(--icon-primary), 0.2);
+  stroke: rgb(var(--icon-color));
+}
+
+.icon-outline {
+  fill: none;
+  stroke: rgb(var(--icon-color));
+  stroke-width: 2;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * 3D TRANSFORMS
+ * Perspective and rotation effects
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+.perspective {
+  perspective: 1000px;
+}
+
+.perspective-lg {
+  perspective: 1500px;
+}
+
+.transform-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.rotate-x {
+  transition: transform var(--motion-duration) var(--motion-timing);
+}
+
+.rotate-x:hover {
+  transform: rotateX(10deg);
+}
+
+.rotate-y {
+  transition: transform var(--motion-duration) var(--motion-timing);
+}
+
+.rotate-y:hover {
+  transform: rotateY(10deg);
+}
+
+.rotate-z {
+  transition: transform var(--motion-duration) var(--motion-timing);
+}
+
+.rotate-z:hover {
+  transform: rotateZ(5deg);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * COMPONENT OVERRIDES
+ * Specific styling for common components
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* Hero Section */
+section#hero h1 {
+  animation: fadeUp 0.8s var(--motion-timing) both;
+}
+
+section#hero p {
+  animation: fadeUp 0.8s var(--motion-timing) 0.2s both;
+}
+
+section#hero a[class*="bg-primary"] {
+  animation: fadeUp 0.8s var(--motion-timing) 0.4s both;
+}
+
+section#hero img {
+  animation: fadeUp 1s var(--motion-timing) 0.6s both;
+}
+
+/* Cards */
+.bg-surface,
+.bg-card {
+  box-shadow: var(--shadow-sm);
+  border-radius: var(--radius-lg);
+  transition: all var(--motion-duration) var(--motion-timing);
+}
+
+.bg-surface:hover,
+.bg-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Buttons */
+button,
+a[class*="bg-primary"] {
+  box-shadow: var(--shadow-md);
+  border-radius: var(--radius-md);
+  transition: all var(--motion-duration) var(--motion-timing);
+}
+
+button:hover,
+a[class*="bg-primary"]:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Inputs */
+input,
+textarea,
+select {
+  border-radius: var(--radius-md);
+  border: var(--border-width) solid var(--border-color);
+  transition: all var(--motion-duration) var(--motion-timing);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: rgb(var(--color-primary));
+  box-shadow: 0 0 0 3px rgba(var(--color-primary), 0.1);
+}
+
+/* Testimonials with Staggered Animation */
+section#testimonials .bg-surface:nth-child(1) {
+  animation: fadeUp 0.6s var(--motion-timing) 0.2s both;
+}
+
+section#testimonials .bg-surface:nth-child(2) {
+  animation: fadeUp 0.6s var(--motion-timing) 0.4s both;
+}
+
+section#testimonials .bg-surface:nth-child(3) {
+  animation: fadeUp 0.6s var(--motion-timing) 0.6s both;
+}
+
+/* Pricing Highlight */
+.bg-surface[class*="ring"] {
+  animation: shimmer 3s ease-in-out infinite;
+}

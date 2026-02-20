@@ -1,0 +1,121 @@
+/**
+ * FILENAME: CoolGray-DeepNavy-SourceSerif-OpenSans-Corporate.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ * 
+ * 🎨 VISUAL SUMMARY:
+ * A highly professional, bank-grade corporate theme. The background is not 
+ * white, but a cool, engineered gray-blue (#F5F7FA) that feels sterile and 
+ * high-tech. The text is a commanding Deep Navy (#1A365D). The typography 
+ * combines Source Serif (Journalistic, Academic) with Open Sans (Neutral), 
+ * conveying authority and research-backed expertise.
+ *
+ * 🔤 TYPOGRAPHY:
+ * - Headlines: Source Serif Pro (Authoritative, Academic, Serious)
+ * - Body: Open Sans (Neutral, Legible, Digital-First)
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Investment Banks & Fintech
+ * - Pharmaceutical & Biotech Companies
+ * - Government Agencies
+ * - Academic Research Facilities
+ * - Enterprise B2B SaaS
+ * - Think Tanks
+ *
+ * 🏷️ VIBE KEYWORDS:
+ * Institutional, Expert, Secure, Reliable, Engineered, Cool.
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* 1. LOAD LOCAL FONTS */
+@font-face {
+  font-family: 'Source Serif Pro';
+  src: url('/fonts/SourceSerifPro-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Open Sans';
+  src: url('/fonts/OpenSans-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  /* ═════════════════════════════════════════════════════
+   * 1. BACKGROUNDS
+   * ═════════════════════════════════════════════════════ */
+  --color-background: 245 247 250;           /* #F5F7FA - Cool Gray/Blue tint */
+  --color-background-secondary: 236 240 245; /* Darker Cool Gray */
+  --color-background-tertiary: 228 232 238;  /* Defined areas */
+
+  /* ═════════════════════════════════════════════════════
+   * 2. TEXT COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-foreground: 26 54 93;              /* #1A365D - Deep Navy */
+  --color-foreground-muted: 74 85 104;       /* Slate Blue Gray */
+  --color-foreground-subtle: 113 128 150;    /* Light Slate */
+
+  /* ═════════════════════════════════════════════════════
+   * 3. PRIMARY BRANDING (Mapped to the Enterprise Blue Button)
+   * ═════════════════════════════════════════════════════ */
+  --color-primary: 0 51 153;                 /* #003399 - Chase/Meta/Enterprise Blue */
+  --color-primary-foreground: 255 255 255;   /* White text */
+  --color-primary-hover: 0 40 120;           /* Darker blue */
+  --color-primary-active: 0 30 90;           /* Deepest blue */
+
+  /* ═════════════════════════════════════════════════════
+   * 4. SECONDARY / ACCENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-secondary: 236 240 245;            /* Cool Gray button */
+  --color-secondary-foreground: 26 54 93;    /* Navy text */
+  --color-secondary-hover: 228 232 238;      /* Hover */
+  --color-accent: 0 51 153;                  /* Enterprise Blue */
+  --color-accent-hover: 0 40 120;            /* Hover */
+
+  /* ═════════════════════════════════════════════════════
+   * 5. UI ELEMENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-border: 226 232 240;               /* Cool gray borders */
+  --color-border-light: 237 242 247;         /* Very subtle */
+  --color-border-focus: 0 51 153;            /* Blue focus ring */
+
+  /* ═════════════════════════════════════════════════════
+   * 6. SURFACE COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-surface: 255 255 255;              /* Pure White Cards */
+  --color-surface-hover: 247 250 252;        /* Off white */
+  --color-surface-muted: 245 247 250;        /* Cool Gray */
+  --color-surface-variant: 237 242 247;      /* Lighter Cool Gray */
+
+  /* ═════════════════════════════════════════════════════
+   * 7. CARD COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-card: 255 255 255;                 /* White Cards */
+  --color-card-foreground: 26 54 93;         /* Navy Text */
+
+  /* ═════════════════════════════════════════════════════
+   * 8. MUTED COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-muted: 240 244 248;                /* Light Cool Gray */
+  --color-muted-foreground: 100 116 139;     /* Slate */
+
+  /* ═════════════════════════════════════════════════════
+   * 9. SEMANTIC COLORS (Conservative & Serious)
+   * ═════════════════════════════════════════════════════ */
+  --color-success: 47 133 90;                /* Emerald Green */
+  --color-success-background: 240 253 244;
+  --color-warning: 192 86 33;                /* Burnt Orange */
+  --color-warning-background: 255 250 240;
+  --color-error: 197 48 48;                  /* Crimson Red */
+  --color-error-background: 255 245 245;
+  --color-info: 49 130 206;                  /* Tech Blue */
+  --color-info-background: 235 248 255;
+
+  /* ═════════════════════════════════════════════════════
+   * 10. FONTS
+   * ═════════════════════════════════════════════════════ */
+  --font-heading: 'Source Serif Pro', serif;
+  --font-body: 'Open Sans', sans-serif;
+  --font-ui: 'Open Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

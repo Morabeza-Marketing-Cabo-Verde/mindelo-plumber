@@ -1,0 +1,127 @@
+/**
+ * FILENAME: OffWhite-InkBlack-SourceSerif-NotoSerif-NewsPrint-lighttheme.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ * 
+ * 🎨 VISUAL SUMMARY:
+ * Inspired by traditional broadsheet journalism, this theme utilizes a 
+ * weathered off-white paper background (#F4F1EA) and deep charcoal ink 
+ * typography. High-contrast borders and a distinct serif hierarchy evoke 
+ * the feeling of a physical newspaper combined with modern digital precision.
+ *
+ * 🏆 TOP 3 COMPATIBLE STYLES:
+ * 1. ELEGANT – The sophisticated serif pairing and generous white space 
+ *    create a timeless, high-end editorial feel.
+ * 2. MINIMAL – Relies on strict grid lines and monochromatic tones rather 
+ *    than decorative fluff to guide the user's eye.
+ * 3. CORPORATE – The structured, traditional layout provides an immediate 
+ *    sense of authority and established history.
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Established Law Firms & Legal Consultants
+ * - Architectural Heritage & Restoration Services
+ * - Independent Bookstores & Publishing Houses
+ * - High-End Tailors & Bespoke Menswear
+ * - Professional Accounting & Wealth Management Offices
+ *
+ * 🏷️ VIBE KEYWORDS:
+ * Editorial, Authoritative, Retro-Modern, Tactile, Intellectual.
+ *
+ * WCAG Contrast Ratios:
+ * - Primary (Ink) on Background (Paper): 15.2:1 (AAA)
+ * - Accent (Red) on Background (Paper): 5.1:1 (AA)
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* 1. LOAD LOCAL FONTS */
+@font-face {
+  font-family: 'Source Serif';
+  src: url('/fonts/SourceSerif4-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Noto Serif';
+  src: url('/fonts/NotoSerif-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  /* ═════════════════════════════════════════════════════
+   * 1. BACKGROUNDS
+   * ═════════════════════════════════════════════════════ */
+  --color-background: 244 241 234;           /* Newsprint Paper */
+  --color-background-secondary: 235 231 222; /* Slightly aged paper */
+  --color-background-tertiary: 220 215 205;  /* Fold/Shadow gray */
+
+  /* ═════════════════════════════════════════════════════
+   * 2. TEXT COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-foreground: 20 20 20;              /* Carbon Ink */
+  --color-foreground-muted: 65 65 65;        /* Sub-headings */
+  --color-foreground-subtle: 110 110 110;    /* Captions/Byline */
+
+  /* ═════════════════════════════════════════════════════
+   * 3. PRIMARY BRANDING
+   * ═════════════════════════════════════════════════════ */
+  --color-primary: 20 20 20;                 /* Black ink primary */
+  --color-primary-foreground: 244 241 234;   /* Paper text on black */
+  --color-primary-hover: 50 50 50;           
+  --color-primary-active: 0 0 0;             
+
+  /* ═════════════════════════════════════════════════════
+   * 4. SECONDARY / ACCENTS (The Red Header Highlight)
+   * ═════════════════════════════════════════════════════ */
+  --color-secondary: 255 255 255;            
+  --color-secondary-foreground: 20 20 20;    
+  --color-secondary-hover: 244 241 234;      
+  --color-accent: 180 30 30;                 /* "Breaking" Red */
+  --color-accent-hover: 150 20 20;
+
+  /* ═════════════════════════════════════════════════════
+   * 5. UI ELEMENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-border: 40 40 40;                  /* Thin column lines */
+  --color-border-light: 180 175 165;         /* Muted separators */
+  --color-border-focus: 180 30 30;           
+
+  /* ═════════════════════════════════════════════════════
+   * 6. SURFACE COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-surface: 255 255 255;              
+  --color-surface-hover: 250 248 243; 
+  --color-surface-muted: 235 231 222;
+  --color-surface-variant: 220 215 205;
+
+  /* ═════════════════════════════════════════════════════
+   * 7. CARD COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-card: 244 241 234;                 
+  --color-card-foreground: 20 20 20;      
+
+  /* ═════════════════════════════════════════════════════
+   * 8. MUTED COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-muted: 230 226 215;                   
+  --color-muted-foreground: 90 90 90;
+
+  /* ═════════════════════════════════════════════════════
+   * 9. SEMANTIC COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-success: 25 80 45;                
+  --color-success-background: 215 230 220;
+  --color-warning: 140 100 0;                
+  --color-warning-background: 245 235 200;
+  --color-error: 180 30 30;                  
+  --color-error-background: 245 220 220;
+  --color-info: 30 70 110;                   
+  --color-info-background: 220 230 240;
+
+  /* ═════════════════════════════════════════════════════
+   * 10. FONTS
+   * ═════════════════════════════════════════════════════ */
+  --font-heading: 'Source Serif', serif;
+  --font-body: 'Noto Serif', serif;
+  --font-ui: 'Source Serif', serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

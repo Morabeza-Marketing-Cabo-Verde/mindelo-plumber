@@ -1,0 +1,123 @@
+/**
+ * FILENAME: Obsidian-RoyalPurple-PlusJakarta-Inter-Modern-darktheme.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ * 
+ * 🎨 VISUAL SUMMARY:
+ * Inspired by premium Dark UI dashboards, this palette uses an incredibly deep 
+ * Obsidian foundation (#050505) to create a perfect canvas for glowing elements. 
+ * The primary accent is a sophisticated Royal Purple/Indigo (#6366F1), 
+ * capturing a professional yet cutting-edge aesthetic.
+ *
+ * 🏆 TOP 3 COMPATIBLE STYLES:
+ * 1. MODERN – High contrast, deep blacks, and refined sans-serif typography 
+ *    provide the ideal base for glassmorphism and smooth motion.
+ * 2. ELEGANT – The dark aesthetic provides a premium, exclusive feel for 
+ *    high-end boutique services.
+ * 3. MINIMAL – The palette leverages "darkspace" to focus the eye strictly 
+ *    on essential navigational and functional elements.
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Premium Urban Gyms & Elite Personal Trainers
+ * - High-End Auto Detailers & Custom Wrap Studios
+ * - Modern Interior Remodeling & Architectural Lighting
+ * - Private Tech-Consulting & Professional Services
+ * - Security Systems & Smart Home Integration
+ *
+ * 🏷️ VIBE KEYWORDS:
+ * Deep, Premium, Slate, Indigo, Sophisticated, Clean.
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* 1. LOAD LOCAL FONTS */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('/fonts/PlusJakartaSans-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  /* ═════════════════════════════════════════════════════
+   * 1. BACKGROUNDS (RGB Triplets)
+   * ═════════════════════════════════════════════════════ */
+  --color-background: 5 5 5;                 /* #050505 - Solid Obsidian */
+  --color-background-secondary: 15 15 15;    /* Section Lift */
+  --color-background-tertiary: 25 25 25;     /* Structural Depth */
+
+  /* ═════════════════════════════════════════════════════
+   * 2. TEXT COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-foreground: 250 250 250;           /* Off-White High Contrast */
+  --color-foreground-muted: 161 161 170;     /* Zinc-400 */
+  --color-foreground-subtle: 113 113 122;    /* Zinc-500 */
+
+  /* ═════════════════════════════════════════════════════
+   * 3. PRIMARY BRANDING (Royal Purple / Indigo Pulse)
+   * ═════════════════════════════════════════════════════ */
+  --color-primary: 99 102 241;               /* #6366F1 - Indigo */
+  --color-primary-foreground: 255 255 255;   /* White text on purple */
+  --color-primary-hover: 129 140 248;        /* Brighter Indigo */
+  --color-primary-active: 79 70 229;         /* Deepest Indigo */
+
+  /* ═════════════════════════════════════════════════════
+   * 4. SECONDARY / ACCENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-secondary: 39 39 42;               /* Zinc-800 */
+  --color-secondary-foreground: 250 250 250; 
+  --color-secondary-hover: 52 52 56;         
+  --color-accent: 139 92 246;                /* #8B5CF6 - Vibrant Violet */
+  --color-accent-hover: 167 139 250;
+
+  /* ═════════════════════════════════════════════════════
+   * 5. UI ELEMENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-border: 39 39 42;                  /* Subtle boundary */
+  --color-border-light: 63 63 70;            /* Decorative line */
+  --color-border-focus: 99 102 241;          /* Indigo ring */
+
+  /* ═════════════════════════════════════════════════════
+   * 6. SURFACE COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-surface: 12 12 12;                 /* Floating Surface */
+  --color-surface-hover: 18 18 18; 
+  --color-surface-muted: 9 9 9;
+  --color-surface-variant: 24 24 27;
+
+  /* ═════════════════════════════════════════════════════
+   * 7. CARD COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-card: 18 18 18;                    /* Default Card Lift */
+  --color-card-foreground: 250 250 250;      
+
+  /* ═════════════════════════════════════════════════════
+   * 8. MUTED COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-muted: 24 24 27;                   
+  --color-muted-foreground: 161 161 170;
+
+  /* ═════════════════════════════════════════════════════
+   * 9. SEMANTIC COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-success: 34 197 94;                
+  --color-success-background: 5 46 22;
+  --color-warning: 234 179 8;                
+  --color-warning-background: 66 32 6;
+  --color-error: 239 68 68;                 
+  --color-error-background: 69 10 10;
+  --color-info: 56 189 248;                  
+  --color-info-background: 8 47 73;
+
+  /* ═════════════════════════════════════════════════════
+   * 10. FONTS
+   * ═════════════════════════════════════════════════════ */
+  --font-heading: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-ui: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

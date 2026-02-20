@@ -1,0 +1,360 @@
+{
+    "config": {
+       "palette": "Modern-Dark-v2-Palette",
+       "theme": "Modern-Dark-v2",
+       "template": "HomeV5"
+     },
+  "meta": {
+    "title": "Nairobi Plumbing Solutions | Reliable Emergency Repairs & Installations",
+    "description": "Trusted Nairobi plumbers providing 24/7 emergency repairs, installations, and maintenance services for homes and businesses across Nairobi.",
+    "client": "Nairobi Plumbing Solutions",
+    "logoUrl": "/images/plumbing-logo-fixed.svg",
+    "social": {
+      "facebook": "facebook.com",
+      "instagram": "ig.com",
+      "twitter": "twitter.com",
+      "linkedin": "linkedin.com"
+    }
+  },
+  "content": {
+    "companyName": "Nairobi Plumbing Solutions",
+    "hero": {
+      "heading": "Fast, Reliable Plumbing Services in Nairobi",
+      "subheading": "24/7 emergency repairs, professional installations, and preventative maintenance. Your trusted local plumbers since 2005."
+    },
+    "navigation": [
+      { "label": "Home", "href": "/" },
+      { "label": "About", "href": "/about" },
+      { "label": "Services", "href": "#services" },
+      { "label": "Contact", "href": "/contact" }
+    ],
+    "hero": {
+      "headline": "Fast, Reliable Plumbing Services in Nairobi",
+      "subheadline": "24/7 emergency repairs, professional installations, and preventative maintenance. Your trusted local plumbers since 2005.",
+      "cta": {
+        "text": "Call Emergency Line",
+        "link": "tel:+254700123456"
+      },
+      "image": "/images/plumbing-hero.jpg",
+      "altText": "Nairobi Plumbing Solutions - Professional plumber at work",
+      "designHints": {
+        "size": "large",
+        "align": "center",
+        "animation": "fade-in"
+      }
+    },
+    "stats": {
+      "items": [
+        { "label": "Years Experience", "value": "15+" },
+        { "label": "Repairs Completed", "value": "5000+" },
+        { "label": "24/7 Emergency", "value": "Available" },
+        { "label": "Nairobi Coverage", "value": "Wide" }
+      ],
+      "designHints": {
+        "layout": "grid",
+        "columns": 4,
+        "style": "compact"
+      }
+    },
+    "services": {
+      "title": "Our Plumbing Services",
+      "subtitle": "Complete plumbing solutions for homes and businesses in Nairobi",
+      "items": [
+        {
+          "title": "Emergency Repairs",
+          "description": "Burst pipes, blocked drains, leaking taps - we respond within 60 minutes",
+          "icon": "alert-circle"
+        },
+        {
+          "title": "Installation Services",
+          "description": "New fixtures, water heaters, pipe systems for renovations and new builds",
+          "icon": "wrench"
+        },
+        {
+          "title": "Maintenance & Inspection",
+          "description": "Regular maintenance checks to prevent costly plumbing emergencies",
+          "icon": "shield-check"
+        },
+        {
+          "title": "Drain Cleaning",
+          "description": "Professional drain unblocking using modern hydro-jetting equipment",
+          "icon": "wind"
+        },
+        {
+          "title": "Water Heater Services",
+          "description": "Installation, repair, and maintenance of all water heater brands",
+          "icon": "flame"
+        },
+        {
+          "title": "Bathroom & Kitchen Plumbing",
+          "description": "Fixture replacement, pipe repairs, and complete renovations",
+          "icon": "home"
+        }
+      ],
+      "designHints": {
+        "layout": "grid",
+        "columns": 3,
+        "style": "detailed"
+      }
+    },
+    "features": {
+      "title": "Why Choose Nairobi Plumbing Solutions",
+      "items": [
+        {
+          "title": "24/7 Emergency Response",
+          "description": "Our team is always on call. Burst pipe at 3 AM? We'll be there within the hour."
+        },
+        {
+          "title": "Licensed & Insured",
+          "description": "Fully certified plumbers with comprehensive insurance for your peace of mind."
+        },
+        {
+          "title": "Transparent Pricing",
+          "description": "No hidden fees. Get upfront quotes before work begins."
+        },
+        {
+          "title": "Quality Guarantee",
+          "description": "All work backed by our 12-month workmanship guarantee."
+        }
+      ],
+      "designHints": {
+        "layout": "grid",
+        "columns": 2,
+        "style": "minimal"
+      }
+    },
+    "testimonials": {
+      "title": "What Nairobi Residents Say",
+      "items": [
+        {
+          "name": "Mary Wanjiku",
+          "location": "Nairobi West",
+          "text": "They fixed our burst pipe in the middle of the night. Professional, fast, and very reasonable pricing."
+        },
+        {
+          "name": "James Ochieng",
+          "location": "Eastleigh",
+          "text": "Best plumbers in Nairobi. They've done our bathroom renovation and multiple repairs. Always reliable."
+        },
+        {
+          "name": "Sarah Kamau",
+          "location": "Karen",
+          "text": "Professional team, clean work, and they cleaned up after. Highly recommended for any plumbing work."
+        }
+      ],
+      "designHints": {
+        "layout": "grid",
+        "columns": 3,
+        "style": "cards"
+      }
+    },
+    "contact": {
+      "title": "Contact Us Anytime",
+      "subtitle": "Emergency plumbing available 24/7. Office hours 8AM-6PM for inquiries.",
+      "phone": "+254 700 123 456",
+      "emergencyPhone": "+254 711 987 654",
+      "email": "info@nairobiplumbing.co.ke",
+      "address": "Ngong Road, Nairobi",
+      "hours": "24/7 Emergency, Office: Mon-Sat 8AM-6PM",
+      "designHints": {
+        "layout": "list",
+        "align": "center",
+        "style": "minimal"
+      }
+    },
+
+    "socialProof": {
+      "title": "Trusted Across Nairobi",
+      "testimonials": [
+        { "name": "Mary Wanjiku", "text": "Professional, fast, and very reasonable pricing.", "rating": 5 },
+        { "name": "James Ochieng", "text": "Best plumbers in Nairobi. Always reliable.", "rating": 5 },
+        { "name": "Sarah Kamau", "text": "Professional team, clean work.", "rating": 5 }
+      ],
+      "logos": ["Karen Mall", "Nairobi Hospital", "Westgate Mall", "Jomo Kenyatta Airport"],
+      "designHints": {
+        "layout": "grid",
+        "columns": 3,
+        "style": "cards"
+      }
+    },
+
+    "benefits": {
+      "title": "Our Service Guarantees",
+      "subtitle": "Why Nairobi residents choose us for their plumbing needs",
+      "items": [
+        { "title": "Same Day Service", "description": "Emergency repairs completed within hours, not days." },
+        { "title": "Fixed Price Guarantee", "description": "No surprise fees. Price quoted upfront before work begins." },
+        { "title": "Quality Workmanship", "description": "Licensed, insured plumbers with 12-month guarantee." },
+        { "title": "24/7 Availability", "description": "Emergency services available around the clock." }
+      ],
+      "designHints": {
+        "layout": "grid",
+        "columns": 2,
+        "style": "detailed"
+      }
+    },
+
+    "pricing": {
+      "title": "Transparent Pricing",
+      "subtitle": "Simple, upfront pricing for all plumbing services",
+      "tiers": [
+        {
+          "name": "Basic",
+          "price": "KES 3,000",
+          "period": "per repair",
+          "highlighted": false,
+          "features": ["Minor repairs", "Basic diagnostics", "Labor included"],
+          "ctaText": "Get Started",
+          "ctaLink": "tel:+254700123456"
+        },
+        {
+          "name": "Standard",
+          "price": "KES 8,000",
+          "period": "per repair",
+          "highlighted": true,
+          "features": ["Major repairs", "Parts included", "Priority scheduling"],
+          "ctaText": "Most Popular",
+          "ctaLink": "tel:+254700123456"
+        },
+        {
+          "name": "Premium",
+          "price": "KES 15,000",
+          "period": "per project",
+          "highlighted": false,
+          "features": ["Full system installation", "Parts & labor", "1-year warranty", "Priority support"],
+          "ctaText": "Get Quote",
+          "ctaLink": "tel:+254700123456"
+        }
+      ],
+      "designHints": {
+        "layout": "grid",
+        "columns": 3,
+        "style": "cards"
+      }
+    },
+
+    "cta": {
+      "headline": "Need a Plumber Now?",
+      "text": "Call our 24/7 emergency line",
+      "offer": "Fast response within 60 minutes",
+      "phone": "+254 711 987 654",
+      "designHints": {
+        "align": "center",
+        "size": "large"
+      }
+    },
+
+    "story": {
+      "title": "Our Story - Serving Nairobi Since 2005",
+      "paragraphs": [
+        "Nairobi Plumbing Solutions started as a family business with one van and a dream to provide reliable plumbing services to Nairobi residents.",
+        "Over the years, we've grown from that single van to Nairobi's most trusted plumbing service, building our reputation on quality work, fair pricing, and exceptional customer service.",
+        "Today, our team of licensed and insured plumbers serves homes and businesses across Nairobi, handling everything from emergency repairs to complete system installations.",
+        "We're proud of our journey and remain committed to the same values that made us successful from day one: quality, integrity, and customer satisfaction."
+      ],
+      "timeline": [
+        { "year": "2005", "event": "Founded as family business with one van" },
+        { "year": "2010", "event": "Expanded to fleet of 5 vans and 10 plumbers" },
+        { "year": "2015", "event": "Launched 24/7 emergency service" },
+        { "year": "2020", "event": "Nairobi's most trusted plumbing service" }
+      ],
+      "designHints": {
+        "align": "left",
+        "style": "detailed"
+      }
+    },
+
+    "values": {
+      "title": "Our Core Values",
+      "items": [
+        { "title": "Quality", "description": "We never compromise on work quality. Every job meets our high standards." },
+        { "title": "Integrity", "description": "Honest pricing, transparent communication, and reliable service." },
+        { "title": "Customer Focus", "description": "Your satisfaction is our priority. We listen and deliver." },
+        { "title": "Reliability", "description": "We show up on time, every time. Your time is valuable." }
+      ],
+      "designHints": {
+        "layout": "grid",
+        "columns": 2,
+        "style": "cards"
+      }
+    },
+
+    "team": {
+      "title": "Meet Our Team",
+      "subtitle": "The licensed plumbers serving Nairobi",
+      "members": [
+        {
+          "name": "John Mwangi",
+          "role": "Founder & Master Plumber",
+          "bio": "20+ years experience in plumbing. Founded Nairobi Plumbing Solutions in 2005.",
+          "photo": "/images/plumbing-team.jpg"
+        },
+        {
+          "name": "Mary Wanjiku",
+          "role": "Operations Manager",
+          "bio": "Ensures smooth scheduling and quality control across all service calls.",
+          "photo": "/images/plumbing-team.jpg"
+        },
+        {
+          "name": "David Ochieng",
+          "role": "Lead Technician",
+          "bio": "Specializes in emergency repairs and complex installations. 15+ years experience.",
+          "photo": "/images/plumbing-team.jpg"
+        }
+      ],
+      "designHints": {
+        "layout": "grid",
+        "columns": 2,
+        "style": "detailed"
+      }
+    },
+
+    "gallery": {
+      "title": "Our Work",
+      "items": [
+        "/images/plumbing-gallery-1.jpg",
+        "/images/plumbing-gallery-2.jpg",
+        "/images/plumbing-gallery-3.jpg",
+        "/images/plumbing-gallery-4.jpg",
+        "/images/plumbing-gallery-5.jpg",
+        "/images/plumbing-gallery-6.jpg",
+        "/images/plumbing-gallery-7.jpg",
+        "/images/plumbing-gallery-8.jpg"
+      ],
+      "designHints": {
+        "layout": "grid",
+        "columns": 4,
+        "style": "minimal"
+      }
+    },
+
+    "community": {
+      "title": "Community Involvement",
+      "text": "We believe in giving back to the Nairobi community that has supported us since 2005. We provide free plumbing services to elderly residents, sponsor local school programs, and participate in community clean-up initiatives.",
+      "metrics": [
+        { "value": "500+", "label": "Free repairs for elderly" },
+        { "value": "20+", "label": "School sponsorships" },
+        { "value": "1000+", "label": "Community volunteer hours" }
+      ],
+      "testimonials": [
+        { "name": "Karen Elderly Care", "text": "Thank you for the free repairs for our residents.", "location": "Karen" },
+        { "name": "Ngong Primary School", "text": "Your sponsorship helps our students learn trade skills.", "location": "Ngong" }
+      ],
+      "designHints": {
+        "layout": "list",
+        "style": "detailed"
+      }
+    },
+
+    "footer": {
+      "company": "Nairobi Plumbing Solutions",
+      "year": "2024",
+      "links": [
+        { "text": "Services", "href": "#services" },
+        { "text": "About", "href": "#story" },
+        { "text": "Contact", "href": "#contact" }
+      ]
+    }
+  }
+}
+

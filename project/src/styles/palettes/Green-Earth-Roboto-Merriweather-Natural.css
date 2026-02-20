@@ -1,0 +1,76 @@
+/**
+ * FILENAME: Green-Earth-Roboto-Merriweather-Natural.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 🎨 VISUAL SUMMARY:
+ * Organic and grounded palette using Forest Green and Earth tones.
+ * Conveys nature, growth, and environmental consciousness.
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Landscaping Services
+ * - Garden Centers
+ * - Tree Care Services
+ * - Eco-Friendly Businesses
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+:root {
+  /* BACKGROUNDS (RGB) */
+  --color-background: 250 250 245;
+  --color-background-secondary: 243 244 241;
+  --color-background-tertiary: 229 231 225;
+
+  /* TEXT COLORS (RGB) */
+  --color-foreground: 55 65 81;
+  --color-foreground-muted: 87 101 119;
+  --color-foreground-subtle: 148 163 184;
+
+  /* PRIMARY BRANDING (Forest Green) */
+  --color-primary: 34 197 94;
+  --color-primary-foreground: 255 255 255;
+  --color-primary-hover: 22 163 74;
+  --color-primary-active: 21 128 61;
+
+  /* SECONDARY / ACCENTS (Earth Brown) */
+  --color-secondary: 120 113 108;
+  --color-secondary-foreground: 255 255 255;
+  --color-secondary-hover: 87 83 78;
+  --color-accent: 245 158 11;
+  --color-accent-hover: 217 119 6;
+
+  /* UI ELEMENTS */
+  --color-border: 217 217 215;
+  --color-border-light: 243 244 241;
+  --color-border-focus: 34 197 94;
+
+  /* SURFACE */
+  --color-surface: 250 250 245;
+  --color-surface-hover: 243 244 241;
+  --color-surface-muted: 243 244 241;
+  --color-surface-variant: 229 231 225;
+
+  /* CARD */
+  --color-card: 255 255 255;
+  --color-card-foreground: 55 65 81;
+
+  /* MUTED */
+  --color-muted: 243 244 241;
+  --color-muted-foreground: 120 113 108;
+
+  /* SEMANTIC */
+  --color-success: 34 197 94;
+  --color-success-background: 209 250 229;
+  --color-warning: 245 158 11;
+  --color-warning-background: 254 243 199;
+  --color-error: 239 68 68;
+  --color-error-background: 254 226 226;
+  --color-info: 59 130 246;
+  --color-info-background: 219 234 254;
+
+  /* FONTS */
+  --font-heading: 'Merriweather', serif;
+  --font-body: 'Roboto', sans-serif;
+  --font-ui: 'Roboto', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

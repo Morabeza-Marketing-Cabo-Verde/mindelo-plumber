@@ -1,0 +1,33 @@
+/**
+ * FILENAME: Void-Matrix-Source.css
+ * 🎨 VISUAL SUMMARY:
+ * High-fidelity Cyberpunk palette from the original source. 
+ * Features Matrix Neon Green as the primary active state.
+ */
+
+:root {
+  /* BACKGROUNDS */
+  --color-background: 3 3 5;                 /* #030305 - Deep Void */
+  --color-background-secondary: 10 10 15;
+  
+  /* TEXT */
+  --color-foreground: 255 255 255;           /* Pure White */
+  --color-foreground-muted: 100 116 139;     /* Slate-500 */
+  
+  /* PRIMARY BRANDING (Neon Green) */
+  --color-primary: 0 255 136;                /* #00FF88 */
+  --color-primary-foreground: 0 0 0;
+  --color-primary-hover: 50 255 170;
+  
+  /* SECONDARY / ACCENTS (Glitch Colors) */
+  --color-secondary: 255 0 255;              /* #FF00FF - Magenta */
+  --color-accent: 0 212 255;                 /* #00D4FF - Cyan */
+  
+  /* UI ELEMENTS */
+  --color-border: 30 41 59;                  /* Slate-800 */
+  --color-border-focus: 0 255 136;
+
+  /* FONTS */
+  --font-heading: 'Orbitron', sans-serif;
+  --font-body: 'JetBrains Mono', monospace;
+}

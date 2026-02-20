@@ -1,0 +1,113 @@
+/**
+ * FILENAME: Corporate-Structured-Trust.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ * 
+ * 📐 VISUAL SUMMARY:
+ * A theme built on Stability and Hierarchy. It avoids trends in favor of 
+ * established patterns. It uses a structured grid, modest corner rounding, 
+ * and varying levels of "elevation" (shadows) to create a sense of layering 
+ * and organization. It feels secure, professional, and reliable.
+ *
+ * 🛠️ SHAPE & STRUCTURE:
+ * - Corners: Modest (4px to 8px). Not too sharp, not too round.
+ * - Spacing: Dense but Organized (16px/24px base).
+ * - Depth: Material-inspired elevation system (Level 1, 2, 3 shadows).
+ * - Borders: Used frequently for separation (Dividers, Input borders).
+ *
+ * 🎬 MOTION PHILOSOPHY:
+ * - Speed: 200ms - 300ms (Brisk and efficient).
+ * - Type: SlideDown (Menus) and Standard Fades.
+ * - Interaction: Color shifts and Focus Rings (predictable feedback).
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Banking & Financial Services
+ * - Insurance Agencies
+ * - B2B Enterprise Software
+ * - Government & Municipal Sites
+ * - Large Scale Manufacturing
+ *
+ * 🏷️ VIBE KEYWORDS:
+ * Stable, Secure, Organized, Hierarchical, Traditional, Professional.
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+:root {
+  /* ═════════════════════════════════════════════════════
+   * 1. BORDER RADIUS (Conservative)
+   * ═════════════════════════════════════════════════════ */
+  --radius-sm: 2px;       /* Inputs */
+  --radius: 4px;          /* Standard Buttons (DEFAULT) */
+  --radius-md: 6px;       /* Cards */
+  --radius-lg: 8px;       /* Modals */
+  --radius-xl: 8px;       
+  --radius-2xl: 12px;     /* Large containers */
+  --radius-3xl: 16px;     
+  --radius-full: 9999px;  /* Avatar/Badge */
+
+  /* ═════════════════════════════════════════════════════
+   * 2. SHADOWS (Material-like Elevation)
+   * ═════════════════════════════════════════════════════ */
+  /* Level 1: Buttons/Inputs */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  
+  /* Level 2: Cards/Content Sections */
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  
+  /* Level 3: Dropdowns/Hover States */
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  
+  /* Level 4: Modals */
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  
+  /* Level 5: Highest priority */
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+
+  /* ═════════════════════════════════════════════════════
+   * 3. BORDERS (Defined Structure)
+   * ═════════════════════════════════════════════════════ */
+  --border-width: 1px;          /* Standard */
+  --border-width-sm: 1px;
+  --border-width-md: 2px;       /* Focus Rings */
+  --border-width-lg: 4px;       /* Active Tabs */
+  
+  /* Minimal Blur - Keep things sharp */
+  --backdrop-blur-sm: blur(2px);
+  --backdrop-blur-md: blur(4px);
+  --backdrop-blur-lg: blur(8px);
+  
+  /* ═════════════════════════════════════════════════════
+   * 4. SPACING SCALE (Consistent 8px multiples)
+   * ═════════════════════════════════════════════════════ */
+  --spacing-0: 0;
+  --spacing-px: 1px;
+  --spacing-1: 0.25rem;   /* 4px */
+  --spacing-2: 0.5rem;    /* 8px */
+  --spacing-3: 0.75rem;   /* 12px */
+  --spacing-4: 1rem;      /* 16px */
+  --spacing-5: 1.25rem;   /* 20px */
+  --spacing-6: 1.5rem;    /* 24px */
+  --spacing-8: 2rem;      /* 32px */
+  --spacing-10: 2.5rem;   /* 40px */
+  --spacing-12: 3rem;     /* 48px */
+  --spacing-16: 4rem;     /* 64px */
+  --spacing-20: 5rem;     /* 80px */
+  --spacing-24: 6rem;     /* 96px */
+  --spacing-32: 8rem;     /* 128px */
+
+  /* ═════════════════════════════════════════════════════
+   * 5. TRANSITIONS (Efficient & Standard)
+   * ═════════════════════════════════════════════════════ */
+  --transition-fast: 150ms;
+  --transition-normal: 200ms;   /* Brisk */
+  --transition-slow: 300ms;
+  
+  /* Standard Ease Out */
+  --transition-ease: ease-out;
+  
+  /* ═════════════════════════════════════════════════════
+   * 6. SCALING & INTERACTION
+   * ═════════════════════════════════════════════════════ */
+  /* No scaling on hover - just color shifts */
+  --scale-hover: 1;    
+  --scale-active: 0.98; /* Very subtle press */
+}

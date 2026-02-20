@@ -1,0 +1,1021 @@
+/**
+ * KINETIC THEME
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 📝 INSTRUCTIONS:
+ * Brutalist kinetic typography theme with relentless motion and aggressive scale.
+ * Nothing is ever still - marquees scroll, text transforms, cards flood with color.
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 🎨 THEMES PROVIDE:
+ * - Visual patterns (radius, spacing, shadows)
+ * - Animation definitions (keyframes, classes, timing)
+ * - SVG backgrounds and patterns
+ * - Icon styles and behaviors
+ * - Component-specific overrides
+ * - Special effects (3D, hover, transitions)
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 🚀 ACTIVE EFFECTS:
+ * 1. Infinite marquees (linear, no gradients)
+ * 2. Hard color inversions (black → yellow floods)
+ * 3. Scroll-triggered parallax and scale
+ * 4. Aggressive hover transforms (scale 1.05, translate)
+ * 5. Opacity reveals on hover
+ * 6. Sharp borders (2px, 0px radius)
+ * 7. Noise texture overlay
+ * 8. Massive background numbers
+ *
+ * 🎯 BEST SUITED FOR:
+ * - Music festivals and events
+ * - Creative agencies and studios
+ * - Startup launches
+ * - Street art and urban culture
+ * - Underground publications
+ * - Experimental fashion
+ *
+ * ⚠️ COMPATIBILITY:
+ * - Best paired with: acid-yellow-black-spacegrotesk palette
+ * - Works with: Dark mode only
+ * - Requires: Space Grotesk font
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+:root {
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * ICON VARIABLES
+   * Acid yellow icons with sharp strokes
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --icon-color: var(--color-primary);
+  --icon-hover-color: var(--color-primary);
+  --icon-stroke: 2;
+  --icon-stroke-hover: 2.5;
+  --icon-fill: none;
+  --icon-fill-hover: none;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * MOTION VARIABLES
+   * Snappy, aggressive motion for kinetic energy
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --motion-distance: 32px;
+  --motion-distance-lg: 64px;
+  --motion-duration: 0.3s;
+  --motion-duration-fast: 0.2s;
+  --motion-duration-slow: 0.5s;
+  --motion-timing: ease-in-out;
+  --motion-timing-sharp: cubic-bezier(0.4, 0, 0.6, 1);
+  --motion-delay: 0s;
+
+  /* Marquee Speeds */
+  --marquee-speed-fast: 80;
+  --marquee-speed-medium: 40;
+  --marquee-speed-slow: 20;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * RADIUS SYSTEM
+   * Brutalist sharp corners - NO rounding
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --radius-none: 0;
+  --radius-sm: 0;
+  --radius-md: 0;
+  --radius-lg: 0;
+  --radius-xl: 0;
+  --radius-2xl: 0;
+  --radius-3xl: 0;
+  --radius-full: 9999px;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * SPACING SYSTEM
+   * Generous spacing for dramatic impact
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+  --space-4xl: 8rem;
+  --space-5xl: 12rem;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * SHADOW SYSTEM
+   * NO SHADOWS - brutalist flat design
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --shadow-none: 0 0 0 0 rgba(0, 0, 0, 0);
+  --shadow-sm: 0 0 0 0 rgba(0, 0, 0, 0);
+  --shadow-md: 0 0 0 0 rgba(0, 0, 0, 0);
+  --shadow-lg: 0 0 0 0 rgba(0, 0, 0, 0);
+  --shadow-xl: 0 0 0 0 rgba(0, 0, 0, 0);
+  --shadow-2xl: 0 0 0 0 rgba(0, 0, 0, 0);
+  --shadow-inner: inset 0 0 0 0 rgba(0, 0, 0, 0);
+  --shadow-glow: 0 0 20px rgba(var(--color-primary), 0.5);
+  --shadow-glow-lg: 0 0 40px rgba(var(--color-primary), 0.6);
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * BORDER SYSTEM
+   * Sharp 2px borders for brutalist structure
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --border-width: 2px;
+  --border-width-thin: 1px;
+  --border-width-thick: 2px;
+  --border-style: solid;
+  --border-style-dashed: solid;
+  --border-style-dotted: solid;
+  --border-color: rgb(var(--color-border));
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * TRANSITION SYSTEM
+   * Snappy 300ms transitions for kinetic feel
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --transition-none: none;
+  --transition-all: all 0.3s ease-in-out;
+  --transition-colors: color 0.3s ease-in-out;
+  --transition-opacity: opacity 0.3s ease-in-out;
+  --transition-transform: transform 0.3s ease-in-out;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * Z-INDEX SYSTEM
+   * Layering for proper stacking context
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --z-base: 0;
+  --z-dropdown: 10;
+  --z-sticky: 20;
+  --z-fixed: 30;
+  --z-modal-backdrop: 40;
+  --z-modal: 50;
+  --z-popover: 60;
+  --z-tooltip: 70;
+  --z-noise: 999;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * KEYFRAME ANIMATIONS
+ * Kinetic, relentless animations for motion-driven design
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* Marquee Animations */
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes marqueeReverse {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* Fade Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(var(--motion-distance-lg));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(calc(-1 * var(--motion-distance-lg)));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeLeft {
+  from {
+    opacity: 0;
+    transform: translateX(var(--motion-distance));
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeRight {
+  from {
+    opacity: 0;
+    transform: translateX(calc(-1 * var(--motion-distance)));
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Scale Animations */
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes scaleOut {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Pulse Animations */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+@keyframes pulseScale {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.02); }
+}
+
+/* Bounce Animations */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+    animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+  }
+  50% {
+    transform: translateY(-10px);
+    animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+  }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+  20%, 40%, 60%, 80% { transform: translateX(5px); }
+}
+
+/* Shimmer Animations */
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+/* Slide Animations */
+@keyframes slideUp {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-100%); }
+  to { transform: translateY(0); }
+}
+
+@keyframes slideLeft {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+@keyframes slideRight {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(0); }
+}
+
+/* 3D Animations */
+@keyframes flipX {
+  from { transform: perspective(1000px) rotateX(90deg); }
+  to { transform: perspective(1000px) rotateX(0deg); }
+}
+
+@keyframes flipY {
+  from { transform: perspective(1000px) rotateY(90deg); }
+  to { transform: perspective(1000px) rotateY(0deg); }
+}
+
+/* Special Kinetic Animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+@keyframes drift {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(20px); }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+@keyframes ripple {
+  from {
+    transform: scale(0);
+    opacity: 1;
+  }
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+@keyframes parallaxZoom {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.2);
+    opacity: 0;
+  }
+}
+
+@keyframes colorFlood {
+  0%, 100% {
+    background-color: rgb(var(--color-background));
+    color: rgb(var(--color-foreground));
+  }
+  50% {
+    background-color: rgb(var(--color-primary));
+    color: rgb(var(--color-primary-foreground));
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * ANIMATION UTILITY CLASSES
+ * Apply these classes to elements for kinetic animations
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* Fade Animations */
+.animate-fade-in {
+  animation: fadeIn var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-fade-out {
+  animation: fadeOut var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-fade-up {
+  animation: fadeUp var(--motion-duration-slow) var(--motion-timing) both;
+}
+
+.animate-fade-down {
+  animation: fadeDown var(--motion-duration-slow) var(--motion-timing) both;
+}
+
+.animate-fade-left {
+  animation: fadeLeft var(--motion-duration-slow) var(--motion-timing) both;
+}
+
+.animate-fade-right {
+  animation: fadeRight var(--motion-duration-slow) var(--motion-timing) both;
+}
+
+/* Scale Animations */
+.animate-scale-in {
+  animation: scaleIn var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-scale-out {
+  animation: scaleOut var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-pop-in {
+  animation: popIn var(--motion-duration) cubic-bezier(0.68, -0.55, 0.265, 1.55) both;
+}
+
+/* Marquee Animations */
+.animate-marquee {
+  animation: marquee var(--marquee-duration, 20s) linear infinite;
+}
+
+.animate-marquee-reverse {
+  animation: marqueeReverse var(--marquee-duration, 20s) linear infinite;
+}
+
+/* Pulse Animations */
+.animate-pulse {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.animate-pulse-scale {
+  animation: pulseScale 3s ease-in-out infinite;
+}
+
+/* Bounce Animations */
+.animate-bounce {
+  animation: bounce 1s ease-in-out infinite;
+}
+
+.animate-shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+/* Shimmer Animations */
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(var(--color-primary), 0.2) 0%,
+    rgba(var(--color-primary), 0.4) 50%,
+    rgba(var(--color-primary), 0.2) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 3s ease-in-out infinite;
+}
+
+/* Slide Animations */
+.animate-slide-up {
+  animation: slideUp var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-slide-down {
+  animation: slideDown var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-slide-left {
+  animation: slideLeft var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-slide-right {
+  animation: slideRight var(--motion-duration) var(--motion-timing) both;
+}
+
+/* 3D Animations */
+.animate-flip-x {
+  animation: flipX var(--motion-duration-slow) var(--motion-timing) both;
+}
+
+.animate-flip-y {
+  animation: flipY var(--motion-duration-slow) var(--motion-timing) both;
+}
+
+/* Special Kinetic Animations */
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}
+
+.animate-drift {
+  animation: drift 4s ease-in-out infinite;
+}
+
+.animate-blink {
+  animation: blink 1s ease-in-out infinite;
+}
+
+.animate-parallax-zoom {
+  animation: parallaxZoom 0.8s linear both;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * HOVER EFFECTS
+ * Aggressive, hard state changes for kinetic feedback
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* Lift Effect */
+.hover-lift {
+  transition: transform var(--motion-duration) var(--motion-timing);
+}
+
+.hover-lift:hover {
+  transform: translateY(-8px);
+}
+
+/* Scale Effects */
+.hover-scale {
+  transition: transform var(--motion-duration) var(--motion-timing);
+}
+
+.hover-scale:hover {
+  transform: scale(1.05);
+}
+
+.hover-scale-sm:hover {
+  transform: scale(1.02);
+}
+
+.hover-scale-lg:hover {
+  transform: scale(1.1);
+}
+
+/* Glow Effect (rare use - brutalist prefers flat) */
+.hover-glow {
+  transition: box-shadow var(--motion-duration) var(--motion-timing);
+}
+
+.hover-glow:hover {
+  box-shadow: var(--shadow-glow);
+}
+
+/* Border Effect */
+.hover-border {
+  transition: border-color var(--motion-duration) var(--motion-timing);
+}
+
+.hover-border:hover {
+  border-color: rgb(var(--color-primary));
+}
+
+/* Background Color Flood Effect */
+.hover-bg-flood {
+  transition: all var(--motion-duration) var(--motion-timing);
+}
+
+.hover-bg-flood:hover {
+  background-color: rgb(var(--color-primary));
+  color: rgb(var(--color-primary-foreground));
+}
+
+/* Text Translate Effect */
+.hover-translate-x {
+  transition: transform var(--motion-duration) var(--motion-timing);
+}
+
+.hover-translate-x:hover {
+  transform: translateX(8px);
+}
+
+.hover-translate-y {
+  transition: transform var(--motion-duration) var(--motion-timing);
+}
+
+.hover-translate-y:hover {
+  transform: translateY(8px);
+}
+
+/* Opacity Reveal Effect */
+.hover-opacity-reveal {
+  opacity: 0;
+  transition: opacity var(--motion-duration) var(--motion-timing);
+}
+
+.hover-opacity-reveal:hover {
+  opacity: 1;
+}
+
+/* Hard Flip Effect (color inversion) */
+.hover-hard-flip {
+  transition: all var(--motion-duration) var(--motion-timing);
+}
+
+.hover-hard-flip:hover {
+  background-color: rgb(var(--color-primary));
+  color: rgb(var(--color-primary-foreground));
+  border-color: rgb(var(--color-primary));
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * SVG BACKGROUNDS
+ * Noise texture for brutalist print aesthetic
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* Noise Texture Overlay - Kinetic Brutalist Signature */
+.noise-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: var(--z-noise);
+  opacity: 0.03;
+  mix-blend-mode: overlay;
+}
+
+.noise-overlay::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  animation: float 20s ease-in-out infinite;
+}
+
+/* Grid Pattern - Brutalist Structure */
+.bg-grid {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cpath d='M60 60V0H0' stroke='rgb(var(--color-border))' stroke-width='1'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 60px 60px;
+}
+
+/* Dot Pattern - Minimal Brutalist */
+.bg-dots {
+  background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='rgb(var(--color-primary))' fill-opacity='0.1'%3E%3Ccircle cx='1' cy='1' r='1'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 20px 20px;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * ICON STYLES
+ * Sharp, geometric icons with acid yellow accent
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+.icon {
+  width: 24px;
+  height: 24px;
+  stroke: rgb(var(--icon-color));
+  stroke-width: var(--icon-stroke);
+  fill: var(--icon-fill);
+  stroke-linecap: square;
+  stroke-linejoin: miter;
+  transition: all var(--motion-duration) var(--motion-timing);
+}
+
+.icon:hover {
+  stroke: rgb(var(--icon-hover-color));
+  stroke-width: var(--icon-stroke-hover);
+  fill: var(--icon-fill-hover);
+}
+
+/* Icon Sizes */
+.icon-xs { width: 12px; height: 12px; }
+.icon-sm { width: 16px; height: 16px; }
+.icon-md { width: 20px; height: 20px; }
+.icon-lg { width: 28px; height: 28px; }
+.icon-xl { width: 36px; height: 36px; }
+.icon-2xl { width: 48px; height: 48px; }
+
+/* Icon Variants */
+.icon-solid {
+  fill: rgb(var(--icon-color));
+  stroke: none;
+}
+
+.icon-outline {
+  fill: none;
+  stroke: rgb(var(--icon-color));
+  stroke-width: 2;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * 3D TRANSFORMS
+ * Perspective effects for kinetic depth
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+.perspective {
+  perspective: 1000px;
+}
+
+.perspective-lg {
+  perspective: 1500px;
+}
+
+.transform-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.rotate-x {
+  transition: transform var(--motion-duration) var(--motion-timing);
+}
+
+.rotate-x:hover {
+  transform: rotateX(5deg);
+}
+
+.rotate-y {
+  transition: transform var(--motion-duration) var(--motion-timing);
+}
+
+.rotate-y:hover {
+  transform: rotateY(5deg);
+}
+
+.rotate-z {
+  transition: transform var(--motion-duration) var(--motion-timing);
+}
+
+.rotate-z:hover {
+  transform: rotateZ(2deg);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * COMPONENT OVERRIDES
+ * Brutalist styling for key UI components
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* Hero Section - Kinetic Parallax */
+section#hero {
+  position: relative;
+}
+
+section#hero h1 {
+  animation: fadeUp 0.8s var(--motion-timing) both;
+}
+
+section#hero h2 {
+  animation: fadeUp 0.8s var(--motion-timing) 0.1s both;
+}
+
+section#hero p {
+  animation: fadeUp 0.8s var(--motion-timing) 0.2s both;
+}
+
+section#hero button,
+section#hero a[class*="bg-primary"] {
+  animation: fadeUp 0.8s var(--motion-timing) 0.3s both;
+}
+
+/* Cards - Brutalist with Hard Color Inversion */
+.bg-surface,
+.bg-card {
+  background-color: rgb(var(--color-card));
+  border: var(--border-width) solid rgb(var(--color-border));
+  border-radius: var(--radius-none);
+  box-shadow: var(--shadow-none);
+  transition: all var(--motion-duration) var(--motion-timing);
+}
+
+.bg-surface:hover,
+.bg-card:hover {
+  background-color: rgb(var(--color-card-hover));
+  border-color: rgb(var(--color-border-hover));
+  color: rgb(var(--color-card-active) == rgb(var(--color-card-hover)) ? rgb(var(--color-primary-foreground)) : inherit);
+  transform: translateY(0);
+}
+
+/* Buttons - Kinetic with Sharp Edges */
+button,
+a[class*="bg-primary"] {
+  border-radius: var(--radius-none);
+  border: var(--border-width) solid transparent;
+  box-shadow: var(--shadow-none);
+  transition: all var(--motion-duration) var(--motion-timing);
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+button:hover,
+a[class*="bg-primary"]:hover {
+  transform: scale(1.05);
+  box-shadow: var(--shadow-none);
+}
+
+button:active,
+a[class*="bg-primary"]:active {
+  transform: scale(0.95);
+}
+
+/* Inputs - Brutalist Bottom Border Only */
+input,
+textarea,
+select {
+  border-radius: var(--radius-none);
+  border: none;
+  border-bottom: var(--border-width) solid rgb(var(--color-border));
+  background: transparent;
+  transition: border-color var(--motion-duration-fast) var(--motion-timing);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: rgb(var(--color-border-focus));
+}
+
+/* Marquee Container */
+.marquee-container {
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.marquee-content {
+  display: inline-block;
+  animation: marquee var(--marquee-duration, 20s) linear infinite;
+}
+
+/* Stats Marquee - High Energy */
+.stats-marquee .marquee-content {
+  animation-duration: calc(var(--marquee-speed-fast) * 1s);
+}
+
+/* Testimonials Marquee - Medium Rhythm */
+.testimonials-marquee .marquee-content {
+  animation-duration: calc(var(--marquee-speed-medium) * 1s);
+}
+
+/* Massive Background Numbers */
+.mbg-number {
+  position: absolute;
+  font-size: clamp(8rem, 15vw, 12rem);
+  font-weight: var(--font-weight-bold);
+  color: rgb(var(--color-muted));
+  opacity: 0.3;
+  pointer-events: none;
+  z-index: var(--z-base);
+  line-height: var(--line-height-none);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-tighter);
+}
+
+/* Sticky Cards for Features */
+.sticky-card {
+  position: sticky;
+  top: 8rem;
+  background-color: rgb(var(--color-card));
+  border: var(--border-width) solid rgb(var(--color-border));
+  border-radius: var(--radius-none);
+  transition: all var(--motion-duration) var(--motion-timing);
+}
+
+.sticky-card:hover {
+  background-color: rgb(var(--color-card-hover));
+  border-color: rgb(var(--color-border-hover));
+  color: rgb(var(--color-primary-foreground));
+}
+
+/* Testimonials with Staggered Animation */
+section#testimonials .bg-surface:nth-child(1) {
+  animation: fadeUp 0.6s var(--motion-timing) 0.1s both;
+}
+
+section#testimonials .bg-surface:nth-child(2) {
+  animation: fadeUp 0.6s var(--motion-timing) 0.2s both;
+}
+
+section#testimonials .bg-surface:nth-child(3) {
+  animation: fadeUp 0.6s var(--motion-timing) 0.3s both;
+}
+
+section#testimonials .bg-surface:nth-child(4) {
+  animation: fadeUp 0.6s var(--motion-timing) 0.4s both;
+}
+
+/* Pricing Highlight */
+.bg-surface[class*="ring"] {
+  border-color: rgb(var(--color-primary));
+}
+
+/* Footer - Acid Yellow Background */
+footer {
+  background-color: rgb(var(--color-primary));
+  color: rgb(var(--color-primary-foreground));
+  border-top: var(--border-width) solid rgb(var(--color-primary));
+}
+
+/* Nav - Transparent Brutalist */
+nav {
+  background: transparent;
+  border-bottom: var(--border-width) solid rgb(var(--color-border));
+}
+
+/* Section Dividers - Full Width Border */
+section {
+  border-top: none;
+  border-bottom: var(--border-width) solid rgb(var(--color-border));
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * ACCESSIBILITY: REDUCED MOTION
+ * Respect user preferences for reduced motion
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+   scroll-behavior: auto !important;
+}
+
+/* Footer Contact Text - Half Size for Kinetic Theme */
+.footer-contact-text {
+  font-size: 0.75rem;
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-normal);
+}
+
+/* Viewport Width Typography - Kinetic Signature */
+.vw-hero-text {
+  font-size: clamp(3rem, 12vw, 14rem);
+}
+
+.vw-section-heading {
+  font-size: clamp(2.5rem, 8vw, 10rem);
+}
+
+/* Massive Numbers */
+.massive-number {
+  font-size: clamp(6rem, 12vw, 12rem);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-none);
+}
+
+.massive-number-sm {
+  font-size: clamp(4rem, 8vw, 8rem);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-none);
+}
+
+/* Hairline Grid Dividers */
+.hairline-grid {
+  display: grid;
+  gap: 1px;
+  background-color: rgb(var(--color-border));
+}
+
+.hairline-grid > * {
+  background-color: rgb(var(--color-background));
+}
+
+/* Full Bleed */
+.full-bleed {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  margin-right: calc(-50vw + 50%);
+}
+
+/* Text Treatment - Uppercase */
+.text-uppercase {
+  text-transform: uppercase;
+}
+
+.text-uppercase-tighter {
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-tighter);
+}
+
+/* Color Inversion on Hover */
+.color-invert:hover {
+  filter: invert(1);
+}
+
+/* Sharp Borders */
+.border-sharp {
+  border-radius: var(--radius-none);
+}
+
+.border-2px {
+  border-width: 2px;
+}
+
+/* Large Padding */
+.p-kinetic {
+  padding: var(--space-xl);
+}
+
+.p-kinetic-lg {
+  padding: var(--space-2xl);
+}
+
+.p-kinetic-xl {
+  padding: var(--space-3xl);
+}

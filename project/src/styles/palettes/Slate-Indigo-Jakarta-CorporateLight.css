@@ -1,0 +1,92 @@
+/**
+ * FILENAME: Slate-Indigo-Jakarta-CorporateLight.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ * 
+ * 🎨 VISUAL SUMMARY:
+ * A premium enterprise SaaS palette using a mix of Indigo and Violet.
+ * Establishes trust through Slate-based neutrals and energy through gradients.
+ *
+ * 🏆 TOP 3 COMPATIBLE STYLES:
+ * 1. CORPORATE – Professional, structured, and formal.
+ * 2. MODERN – High-energy gradients and refined typography.
+ * 3. ELEGANT – High contrast and breathable spacing.
+ * 
+ * ⚖️ WCAG CONTRAST RATIOS:
+ * - Primary (79 70 229) on White (255 255 255): 4.5:1 (AA)
+ * - Background (248 250 252) on Foreground (15 23 42): 19.5:1 (AAA)
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* 1. LOAD LOCAL FONTS */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('/fonts/PlusJakartaSans-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  /* BACKGROUNDS (RGB) */
+  --color-background: 248 250 252;           /* Slate-50 */
+  --color-background-secondary: 241 245 249; /* Slate-100 */
+  --color-background-tertiary: 226 232 240;  /* Slate-200 */
+
+  /* TEXT COLORS (RGB) */
+  --color-foreground: 15 23 42;              /* Slate-900 */
+  --color-foreground-muted: 100 116 139;     /* Slate-500 */
+  --color-foreground-subtle: 148 163 184;    /* Slate-400 */
+
+  /* PRIMARY BRANDING (Indigo 600) */
+  --color-primary: 79 70 229;                
+  --color-primary-foreground: 255 255 255;
+  --color-primary-hover: 67 56 202;          /* Indigo-700 */
+  --color-primary-active: 49 46 129;         /* Indigo-900 */
+
+  /* SECONDARY / ACCENTS (Violet 600) */
+  --color-secondary: 124 58 237;             
+  --color-secondary-foreground: 255 255 255;
+  --color-secondary-hover: 109 40 217;
+  --color-accent: 16 185 129;                /* Emerald-500 */
+  --color-accent-hover: 5 150 105;
+
+  /* UI ELEMENTS */
+  --color-border: 226 232 240;
+  --color-border-light: 241 245 249;
+  --color-border-focus: 79 70 229;
+
+  /* SURFACE */
+  --color-surface: 255 255 255;
+  --color-surface-hover: 248 250 252;
+  --color-surface-muted: 241 245 249;
+  --color-surface-variant: 226 232 240;
+
+  /* CARD */
+  --color-card: 255 255 255;
+  --color-card-foreground: 15 23 42;
+
+  /* MUTED */
+  --color-muted: 241 245 249;
+  --color-muted-foreground: 100 116 139;
+
+  /* SEMANTIC */
+  --color-success: 16 185 129;
+  --color-success-background: 209 250 229;
+  --color-warning: 245 158 11;
+  --color-warning-background: 254 243 199;
+  --color-error: 239 68 68;
+  --color-error-background: 254 226 226;
+  --color-info: 59 130 246;
+  --color-info-background: 219 234 254;
+
+  /* FONTS */
+  --font-heading: 'Plus Jakarta Sans', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-ui: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

@@ -1,0 +1,122 @@
+/**
+ * FILENAME: Gold-Orange-Poppins-Roboto-Athletic.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ * 
+ * 🎨 VISUAL SUMMARY:
+ * The KiON Sports identity is built on "Power and Energy." It utilizes a 
+ * High-Strength base of Deep Black (#000000) and Burnt Brown (#612C0C)
+ * contrasted with high-visibility Gold Yellow (#FABB10) and Power Orange (#E75B02).
+ *
+ * 🏆 TOP 3 COMPATIBLE STYLES:
+ * 1. MODERN – Bold typography and high-contrast vibrant accents.
+ * 2. CREATIVE – Dynamic color usage for unique, energetic layouts.
+ * 3. PLAYFUL – Approachable, bright highlights for a youth-focused feel.
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Children’s Sports Academies & Youth Development
+ * - Professional Coaching & Private Training
+ * - Athletic Clubs & Community Sports Centers
+ * - Performance Gear & Sports Apparel Stores
+ *
+ * 🏷️ VIBE KEYWORDS:
+ * Active, Strong, Energetic, Disciplined, Joyful, Premium.
+ * 
+ * ⚖️ WCAG CONTRAST RATIOS:
+ * - Primary (250 187 16) on Black (0 0 0): 10.2:1 (AAA)
+ * - Background (255 255 255) on Foreground (0 0 0): 21:1 (AAA)
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* 1. LOAD LOCAL FONTS */
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/Poppins-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Roboto';
+  src: url('/fonts/Roboto-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  /* ═════════════════════════════════════════
+   * 1. BACKGROUNDS (RGB)
+   * ═════════════════════════════════════════ */
+  --color-background: 255 255 255;           /* White */
+  --color-background-secondary: 225 222 218; /* Light Grey (#E1DEDA) */
+  --color-background-tertiary: 137 135 133;  /* Mid Grey (#898785) */
+
+  /* ═════════════════════════════════════════
+   * 2. TEXT COLORS
+   * ═════════════════════════════════════════ */
+  --color-foreground: 0 0 0;                 /* Deep Black strength base */
+  --color-foreground-muted: 97 44 12;        /* Burnt Brown text variation */
+  --color-foreground-subtle: 137 135 133;    /* Mid Grey metadata text */
+
+  /* ═════════════════════════════════════════
+   * 3. PRIMARY BRANDING (Gold Yellow)
+   * ═════════════════════════════════════════ */
+  --color-primary: 250 187 16;               /* Gold Yellow (#FABB10) */
+  --color-primary-foreground: 0 0 0;         /* Black text on gold */
+  --color-primary-hover: 231 91 2;           /* Switches to Power Orange on hover */
+  --color-primary-active: 97 44 12;          /* Switches to Burnt Brown on active */
+
+  /* ═════════════════════════════════════════
+   * 4. SECONDARY / ACCENTS (Power Orange)
+   * ═════════════════════════════════════════ */
+  --color-secondary: 231 91 2;               /* Power Orange (#E75B02) */
+  --color-secondary-foreground: 255 255 255; /* White text on orange */
+  --color-secondary-hover: 250 187 16;       /* Switches to Gold on hover */
+  --color-accent: 97 44 12;                  /* Burnt Brown (#612C0C) */
+  --color-accent-hover: 0 0 0;               /* Black hover accent */
+
+  /* ═════════════════════════════════════════
+   * 5. UI ELEMENTS
+   * ═════════════════════════════════════════ */
+  --color-border: 0 0 0;                     /* Distinct black borders for strength */
+  --color-border-light: 225 222 218;         /* Subtle neutral borders */
+  --color-border-focus: 231 91 2;            /* Orange focus ring */
+
+  /* ═════════════════════════════════════════
+   * 6. SURFACE COLORS
+   * ═════════════════════════════════════════ */
+  --color-surface: 255 255 255;
+  --color-surface-hover: 250 187 16;         /* Surfaces turn Gold on hover */
+  --color-surface-muted: 225 222 218;
+  --color-surface-variant: 0 0 0;
+
+  /* ═════════════════════════════════════════
+   * 7. CARD COLORS
+   * ═════════════════════════════════════════ */
+  --color-card: 255 255 255;
+  --color-card-foreground: 0 0 0;
+
+  /* ═════════════════════════════════════════
+   * 8. MUTED COLORS
+   * ═════════════════════════════════════════ */
+  --color-muted: 225 222 218;
+  --color-muted-foreground: 137 135 133;
+
+  /* ═════════════════════════════════════════
+   * 9. SEMANTIC COLORS (Athletic Standard)
+   * ═════════════════════════════════════════ */
+  --color-success: 16 185 129;
+  --color-success-background: 209 250 229;
+  --color-warning: 250 187 16;               /* Warning uses brand gold */
+  --color-warning-background: 254 243 199;
+  --color-error: 231 91 2;                   /* Error uses brand orange */
+  --color-error-background: 254 226 226;
+  --color-info: 0 0 0;                       /* Info uses brand black */
+  --color-info-background: 225 222 218;
+
+  /* ═════════════════════════════════════════
+   * 10. FONTS
+   * ═════════════════════════════════════════ */
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Roboto', sans-serif;
+  --font-ui: 'Roboto', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

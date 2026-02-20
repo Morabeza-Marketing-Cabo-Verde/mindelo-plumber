@@ -1,0 +1,104 @@
+/**
+ * FILENAME: GlossyWhite-InkBlack-Inter-Manrope-Minimal-lighttheme.css
+ * 
+ * 🎨 VISUAL SUMMARY:
+ * A strict architectural monochrome palette inspired by high-end gallery 
+ * aesthetic and brutalist minimalism. It relies on pure white backgrounds, 
+ * paper-grey transitions, and deep ink-black accents for razor-sharp clarity.
+ *
+ * 🏆 TOP 3 COMPATIBLE STYLES:
+ * 1. Minimal – Zero distractions, focusing entirely on white space and layout.
+ * 2. Elegant – High-contrast ratios and refined typography create a luxury feel.
+ * 3. Modern – Bold headings and clean lines suited for contemporary brands.
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Architectural Firms & Structural Engineers
+ * - High-End Real Estate Photography & Art Galleries
+ * - Boutique Law Firms & Independent Notaries
+ * - Luxury Tailors & Bespoke Furniture Makers
+ * - High-End Landscaping & Modern Masonry Services
+ *
+ * WCAG Contrast Ratios:
+ * - Primary (0 0 0) on Background (255 255 255): 21:1 (AAA)
+ * - Muted Foreground (107 114 128) on Background: 4.5:1 (AA)
+ */
+
+:root {
+  /* ═════════════════════════════════════════════════════
+   * 1. BACKGROUNDS
+   * ═════════════════════════════════════════════════════ */
+  --color-background: 255 255 255;           /* Pure White */
+  --color-background-secondary: 249 249 249; /* Paper Grey */
+  --color-background-tertiary: 243 244 246;  /* Soft Divider Grey */
+
+  /* ═════════════════════════════════════════════════════
+   * 2. TEXT COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-foreground: 10 10 10;              /* Ink Black */
+  --color-foreground-muted: 107 114 128;     /* Graphite */
+  --color-foreground-subtle: 156 163 175;    /* Silver */
+
+  /* ═════════════════════════════════════════════════════
+   * 3. PRIMARY BRANDING
+   * ═════════════════════════════════════════════════════ */
+  --color-primary: 0 0 0;                    /* Solid Black */
+  --color-primary-foreground: 255 255 255;   /* White text on Primary */
+  --color-primary-hover: 38 38 38;           /* Off-black hover */
+  --color-primary-active: 64 64 64;          /* Deep grey active */
+
+  /* ═════════════════════════════════════════════════════
+   * 4. SECONDARY / ACCENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-secondary: 243 244 246;            /* Light Grey Button */
+  --color-secondary-foreground: 10 10 10;    /* Black text on Secondary */
+  --color-secondary-hover: 229 231 235;      /* Medium Grey hover */
+  --color-accent: 0 0 0;                     /* Monochrome accent */
+  --color-accent-hover: 38 38 38;
+
+  /* ═════════════════════════════════════════════════════
+   * 5. UI ELEMENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-border: 229 231 235;               /* Defining lines */
+  --color-border-light: 243 244 246;         /* Subtle separators */
+  --color-border-focus: 0 0 0;               /* Strong focus ring */
+
+  /* ═════════════════════════════════════════════════════
+   * 6. SURFACE COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-surface: 255 255 255;              /* Clean white cards */
+  --color-surface-hover: 252 252 252;
+  --color-surface-muted: 249 249 249;
+  --color-surface-variant: 243 244 246;
+
+  /* ═════════════════════════════════════════════════════
+   * 7. CARD COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-card: 255 255 255;
+  --color-card-foreground: 10 10 10;
+
+  /* ═════════════════════════════════════════════════════
+   * 8. MUTED COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-muted: 249 249 249;
+  --color-muted-foreground: 107 114 128;
+
+  /* ═════════════════════════════════════════════════════
+   * 9. SEMANTIC COLORS (Subtle Integration)
+   * ═════════════════════════════════════════════════════ */
+  --color-success: 22 163 74;                
+  --color-success-background: 240 253 244;
+  --color-warning: 217 119 6;                
+  --color-warning-background: 255 251 235;
+  --color-error: 220 38 38;                  
+  --color-error-background: 254 242 242;
+  --color-info: 37 99 235;                   
+  --color-info-background: 239 246 255;
+
+  /* ═════════════════════════════════════════════════════
+   * 10. FONTS
+   * ═════════════════════════════════════════════════════ */
+  --font-heading: 'Manrope', 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-ui: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

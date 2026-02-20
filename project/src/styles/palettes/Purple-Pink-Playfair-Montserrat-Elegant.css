@@ -1,0 +1,76 @@
+/**
+ * FILENAME: Purple-Pink-Playfair-Montserrat-Elegant.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 🎨 VISUAL SUMMARY:
+ * Sophisticated and modern palette using Purple and Pink accents.
+ * Conveys elegance, creativity, and premium service quality.
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Business Consultants
+ * - Marketing Agencies
+ * - Professional Services
+ * - Luxury Services
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+:root {
+  /* BACKGROUNDS (RGB) */
+  --color-background: 255 255 255;
+  --color-background-secondary: 250 245 255;
+  --color-background-tertiary: 245 243 255;
+
+  /* TEXT COLORS (RGB) */
+  --color-foreground: 49 46 129;
+  --color-foreground-muted: 71 85 105;
+  --color-foreground-subtle: 148 163 184;
+
+  /* PRIMARY BRANDING (Purple) */
+  --color-primary: 124 58 237;
+  --color-primary-foreground: 255 255 255;
+  --color-primary-hover: 109 40 217;
+  --color-primary-active: 91 33 182;
+
+  /* SECONDARY / ACCENTS (Pink) */
+  --color-secondary: 236 72 153;
+  --color-secondary-foreground: 255 255 255;
+  --color-secondary-hover: 219 39 119;
+  --color-accent: 244 114 182;
+  --color-accent-hover: 225 29 72;
+
+  /* UI ELEMENTS */
+  --color-border: 226 232 240;
+  --color-border-light: 250 245 255;
+  --color-border-focus: 124 58 237;
+
+  /* SURFACE */
+  --color-surface: 255 255 255;
+  --color-surface-hover: 250 245 255;
+  --color-surface-muted: 250 245 255;
+  --color-surface-variant: 245 243 255;
+
+  /* CARD */
+  --color-card: 255 255 255;
+  --color-card-foreground: 49 46 129;
+
+  /* MUTED */
+  --color-muted: 250 245 255;
+  --color-muted-foreground: 100 116 139;
+
+  /* SEMANTIC */
+  --color-success: 16 185 129;
+  --color-success-background: 209 250 229;
+  --color-warning: 245 158 11;
+  --color-warning-background: 254 243 199;
+  --color-error: 239 68 68;
+  --color-error-background: 254 226 226;
+  --color-info: 59 130 246;
+  --color-info-background: 219 234 254;
+
+  /* FONTS */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Montserrat', sans-serif;
+  --font-ui: 'Montserrat', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

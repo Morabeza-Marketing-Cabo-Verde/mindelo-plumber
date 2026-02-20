@@ -1,0 +1,492 @@
+/**
+ * KINETIC TYPOGRAPHY PALETTE
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 📝 DESCRIPTION:
+ * High-energy brutalism meets kinetic poster design. Rich black (#09090B) creates depth,
+ * while acid yellow (#DFE104) provides explosive contrast. Off-white (#FAFAFA) text
+ * ensures maximum readability at extreme scales. Space Grotesk delivers geometric boldness
+ * that screams confidence across massive typographic displays.
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 🎨 VISUAL SUMMARY:
+ * Deep dark canvas with electric yellow accents. Typography dominates the visual
+ * hierarchy at scales 8-10x larger than typical. Every element feels alive through
+ * aggressive motion, hard color inversions, and brutalist geometry. This palette
+ * transforms standard web layouts into kinetic poster art.
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Music festivals and entertainment events
+ * - Creative agencies and design studios
+ * - Startup product launches with bold messaging
+ * - Street art and urban culture brands
+ * - Underground zines and alternative publications
+ * - High-end fashion with experimental aesthetics
+ *
+ * ⚠️ COMPATIBILITY:
+ * - Best paired with: kinetic theme (brutalist motion system)
+ * - Works with: Dark mode only (built for contrast)
+ * - Requires: Space Grotesk font for optimal display
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 🚀 ACTIVE EFFECTS:
+ * 1. Massive viewport-based typography (12vw+ scaling)
+ * 2. Acid yellow flood inversions on hover
+ * 3. Infinite marquee motion (no gradients)
+ * 4. Scroll-triggered parallax and scale
+ * 5. Hard color flips (black ↔ yellow)
+ * 6. Uppercase display treatments
+ * 7. Sharp borders with 0px radius
+ * 8. Noise texture overlays
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+:root {
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * BACKGROUND COLORS
+   * Deep foundation for maximum contrast and brutalist depth
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-background: 9 9 11;
+  --color-background-secondary: 39 39 42;
+  --color-background-tertiary: 24 24 27;
+  --color-background-muted: 9 9 11;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * FOREGROUND / TEXT COLORS
+   * Off-white provides softer contrast than pure white
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-foreground: 250 250 250;
+  --color-foreground-secondary: 245 245 245;
+  --color-foreground-muted: 161 161 170;
+  --color-foreground-subtle: 113 113 122;
+  --color-foreground-tertiary: 63 63 70;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * PRIMARY BRANDING COLOR (ACID YELLOW)
+   * High-energy accent for explosive visual impact
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-primary: 223 225 4;
+  --color-primary-foreground: 0 0 0;
+  --color-primary-hover: 254 253 2;
+  --color-primary-active: 223 225 4;
+  --color-primary-light: 240 242 120;
+  --color-primary-lighter: 247 248 180;
+  --color-primary-dark: 180 182 3;
+  --color-primary-darker: 145 146 3;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * SECONDARY BRANDING COLOR (OFF-WHITE)
+   * Subtle secondary for variety while maintaining high contrast
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-secondary: 250 250 250;
+  --color-secondary-foreground: 0 0 0;
+  --color-secondary-hover: 255 255 255;
+  --color-secondary-active: 245 245 245;
+  --color-secondary-light: 252 252 252;
+  --color-secondary-lighter: 254 254 254;
+  --color-secondary-dark: 240 240 240;
+  --color-secondary-darker: 229 229 229;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * ACCENT COLORS
+   * Limited accents maintain brutalist purity
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  /* Acid Yellow (same as primary - intentional for brutalist simplicity) */
+  --color-accent: 223 225 4;
+  --color-accent-foreground: 0 0 0;
+  --color-accent-hover: 254 253 2;
+  --color-accent-active: 223 225 4;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * BORDER COLORS
+   * Zinc-700 provides subtle structural lines without breaking contrast
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-border: 63 63 70;
+  --color-border-light: 82 82 91;
+  --color-border-muted: 39 39 42;
+  --color-border-focus: 223 225 4;
+  --color-border-active: 254 253 2;
+  --color-border-hover: 223 225 4;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * SURFACE COLORS
+   * Rich black maintains brutalist depth and contrast
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-surface: 9 9 11;
+  --color-surface-hover: 39 39 42;
+  --color-surface-active: 24 24 27;
+  --color-surface-muted: 9 9 11;
+  --color-surface-variant: 39 39 42;
+  --color-surface-elevated: 9 9 11;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * CARD COLORS
+   * Cards invert to acid yellow on hover - signature kinetic effect
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-card: 9 9 11;
+  --color-card-foreground: 250 250 250;
+  --color-card-muted: 39 39 42;
+  --color-card-hover: 223 225 4;
+  --color-card-active: 223 225 4;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * MUTED COLORS
+   * Dark gray for depth and secondary surfaces
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-muted: 39 39 42;
+  --color-muted-foreground: 161 161 170;
+  --color-muted-hover: 63 63 70;
+  --color-muted-active: 24 24 27;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * SEMANTIC COLORS
+   * High-contrast status colors adapted to dark brutalist theme
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+
+  /* Success (Green - bright for visibility on dark) */
+  --color-success: 34 197 94;
+  --color-success-foreground: 255 255 255;
+  --color-success-background: 22 163 74;
+  --color-success-border: 74 222 128;
+
+  /* Warning (Yellow - matches acid accent) */
+  --color-warning: 234 179 8;
+  --color-warning-foreground: 0 0 0;
+  --color-warning-background: 250 204 21;
+  --color-warning-border: 253 224 71;
+
+  /* Error/Danger (Red - bright red) */
+  --color-error: 239 68 68;
+  --color-error-foreground: 255 255 255;
+  --color-error-background: 220 38 38;
+  --color-error-border: 248 113 113;
+
+  /* Info (Cyan - electric for contrast) */
+  --color-info: 34 211 238;
+  --color-info-foreground: 0 0 0;
+  --color-info-background: 6 182 212;
+  --color-info-border: 103 232 249;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * GRAYSCALE COLORS (ZINC SCALE)
+   * Neutral tones adapted for dark brutalist theme
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-gray-50: 250 250 250;
+  --color-gray-100: 244 244 245;
+  --color-gray-200: 228 228 231;
+  --color-gray-300: 212 212 216;
+  --color-gray-400: 161 161 170;
+  --color-gray-500: 113 113 122;
+  --color-gray-600: 82 82 91;
+  --color-gray-700: 63 63 70;
+  --color-gray-800: 39 39 42;
+  --color-gray-900: 24 24 27;
+  --color-gray-950: 9 9 11;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * TYPOGRAPHY - FONTS
+   * Space Grotesk is primary for bold geometric impact
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-body: 'Space Grotesk', sans-serif;
+  --font-ui: 'Space Grotesk', sans-serif;
+  --font-mono: 'Inter', monospace;
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-code: 'Inter', monospace;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * TYPOGRAPHY - FONT SIZES
+   * Aggressive scale - 8-10x difference between body and hero
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1.125rem;
+  --font-size-lg: 1.5rem;
+  --font-size-xl: 1.875rem;
+  --font-size-2xl: 2.5rem;
+  --font-size-3xl: 3.5rem;
+  --font-size-4xl: 4.5rem;
+  --font-size-5xl: 6rem;
+  --font-size-6xl: 8rem;
+  --font-size-7xl: 10rem;
+  --font-size-8xl: 12rem;
+  --font-size-9xl: 14rem;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * TYPOGRAPHY - FONT WEIGHTS
+   * Bold is the default for kinetic impact
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --font-weight-thin: 300;
+  --font-weight-extralight: 300;
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 700;
+  --font-weight-black: 700;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * TYPOGRAPHY - LINE HEIGHTS
+   * Tight leading for graphic impact on large text
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --line-height-none: 0.8;
+  --line-height-tight: 1.25;
+  --line-height-snug: 1.375;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.625;
+  --line-height-loose: 2;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * TYPOGRAPHY - LETTER SPACING
+   * Tighter tracking on large text for kinetic lockups
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --letter-spacing-tighter: -0.08em;
+  --letter-spacing-tight: -0.04em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.025em;
+  --letter-spacing-wider: 0.05em;
+  --letter-spacing-widest: 0.1em;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * LINK COLORS
+   * Acid yellow links provide high visibility
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-link: 223 225 4;
+  --color-link-hover: 254 253 2;
+  --color-link-active: 223 225 4;
+  --color-link-visited: 180 182 3;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * INPUT COLORS
+   * Transparent backgrounds with acid yellow focus
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-input: 9 9 11;
+  --color-input-foreground: 250 250 250;
+  --color-input-border: 63 63 70;
+  --color-input-placeholder: 39 39 42;
+  --color-input-disabled: 39 39 42;
+  --color-input-disabled-foreground: 161 161 170;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * NAVIGATION COLORS
+   * Transparent brutalist navigation
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-nav: 9 9 11;
+  --color-nav-foreground: 250 250 250;
+  --color-nav-hover: 223 225 4;
+  --color-nav-active: 223 225 4;
+  --color-nav-border: 63 63 70;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * FOOTER COLORS
+   * Rich black footer with acid yellow accents
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-footer: 9 9 11;
+  --color-footer-foreground: 161 161 170;
+  --color-footer-hover: 223 225 4;
+  --color-footer-border: 63 63 70;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * HERO COLORS
+   * Pure brutalist foundation
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-hero: 9 9 11;
+  --color-hero-foreground: 250 250 250;
+  --color-hero-secondary: 39 39 42;
+  --color-hero-accent: 223 225 4;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * OVERLAY COLORS
+   * No overlays - brutalist transparency
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-overlay: 0 0 0;
+  --color-overlay-light: 0 0 0;
+  --color-overlay-dark: 0 0 0;
+  --color-overlay-opacity: 0.9;
+  --color-overlay-light-opacity: 0.3;
+  --color-overlay-dark-opacity: 0.95;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * SHADOW COLORS
+   * NO SHADOWS - brutalist flat design
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --shadow-color: 0 0 0;
+  --shadow-color-primary: 223 225 4;
+  --shadow-color-secondary: 250 250 250;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * DIVIDER COLORS
+   * Hairline zinc dividers for structural clarity
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-divider: 63 63 70;
+  --color-divider-light: 82 82 91;
+  --color-divider-muted: 39 39 42;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * RING COLORS
+   * Acid yellow focus rings for visibility
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-ring: 223 225 4;
+  --color-ring-offset: 9 9 11;
+  --color-ring-offset-width: 2px;
+  --color-ring-width: 2px;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * SCROLLBAR COLORS
+   * Minimalist zinc scrollbar
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --scrollbar-width: 8px;
+  --scrollbar-track: 9 9 11;
+  --scrollbar-thumb: 63 63 70;
+  --scrollbar-thumb-hover: 223 225 4;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * SPECIAL EFFECTS
+   * NO GRADIENTS - solid colors only (brutalist rule)
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --gradient-from: 223 225 4;
+  --gradient-to: 250 250 250;
+  --gradient-via: 39 39 42;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * BRAND SPECIFIC COLORS
+   * Limited brand colors maintain brutalist purity
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-brand-1: 223 225 4;
+  --color-brand-2: 250 250 250;
+  --color-brand-3: 9 9 11;
+  --color-brand-4: 39 39 42;
+  --color-brand-5: 161 161 170;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * CUSTOM SCROLLBAR STYLING
+ * Minimalist zinc scrollbar with acid yellow hover
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+::-webkit-scrollbar {
+  width: var(--scrollbar-width);
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(var(--scrollbar-track));
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--scrollbar-thumb));
+  border-radius: 0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--scrollbar-thumb-hover));
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * BASE TYPOGRAPHY STYLES
+ * Space Grotesk with aggressive uppercase display
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-tight);
+  letter-spacing: var(--letter-spacing-normal);
+  color: rgb(var(--color-foreground));
+  background-color: rgb(var(--color-background));
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-none);
+  color: rgb(var(--color-foreground));
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-tighter);
+}
+
+h1 {
+  font-size: clamp(3rem, 12vw, 14rem);
+  letter-spacing: var(--letter-spacing-tighter);
+}
+
+h2 {
+  font-size: clamp(2.5rem, 8vw, 10rem);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+h3 {
+  font-size: clamp(2rem, 6vw, 6rem);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+h4 {
+  font-size: var(--font-size-4xl);
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+h5 {
+  font-size: var(--font-size-3xl);
+  letter-spacing: var(--letter-spacing-normal);
+}
+
+h6 {
+  font-size: var(--font-size-2xl);
+  letter-spacing: var(--letter-spacing-normal);
+}
+
+a {
+  color: rgb(var(--color-link));
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-tight);
+  font-weight: var(--font-weight-bold);
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: rgb(var(--color-link-hover));
+}
+
+code, pre {
+  font-family: var(--font-mono);
+  background-color: rgb(var(--color-background-secondary));
+  padding: 0.125rem 0.375rem;
+  border-radius: 0;
+}

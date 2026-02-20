@@ -1,0 +1,116 @@
+/**
+ * FILENAME: Modern-Glass-Smooth-Motion.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ * 
+ * 📐 VISUAL SUMMARY:
+ * A contemporary design language built for fluid interaction and depth. 
+ * This theme moves away from flat design by utilizing "Glassmorphism" 
+ * (blur filters), smooth rounded scaling, and sophisticated shadows.
+ * It emphasizes motion and tactile feedback over static borders.
+ *
+ * 🛠️ SHAPE & STRUCTURE:
+ * - Corners: Generous rounding (12px to 24px) for a friendly, modern feel.
+ * - Spacing: Airy, 8px-grid based spacing that allows content to breathe.
+ * - Depth: Heavy use of backdrop-blur and layered elevation shadows.
+ *
+ * 🎬 MOTION PHILOSOPHY:
+ * - Speed: 300ms standard duration (Smooth, not instant).
+ * - Ease: Cubic-bezier(0.4, 0, 0.2, 1) for natural momentum.
+ * - Behaviors: Buttons scale up 5% on hover; Interactive elements float.
+ *
+ * 🏢 BEST SUITED FOR:
+ * - SaaS Dashboards & Tech Products
+ * - Modern Marketing Landing Pages
+ * - Mobile App Websites
+ * - Creative Agencies & Portfolios
+ * - Web3 & Crypto Projects
+ *
+ * 🏷️ VIBE KEYWORDS:
+ * Fluid, Glassy, Tactile, Animated, Depth, Premium, Smooth.
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+:root {
+  /* ═════════════════════════════════════════════════════
+   * 1. BORDER RADIUS (Friendly & Round)
+   * ═════════════════════════════════════════════════════ */
+  --radius-sm: 6px;       /* Small inputs/tags */
+  --radius: 12px;         /* Standard buttons/cards (DEFAULT) */
+  --radius-md: 16px;      /* Large cards */
+  --radius-lg: 24px;      /* Modals/Heroes */
+  --radius-xl: 32px;      /* Special highlights */
+  --radius-2xl: 48px;     /* Floating elements */
+  --radius-3xl: 64px;     /* Pill shapes */
+  --radius-full: 9999px;  /* Circle/Pill */
+
+  /* ═════════════════════════════════════════════════════
+   * 2. SHADOWS (Elevation & Depth)
+   * ═════════════════════════════════════════════════════ */
+  /* Subtle lift for cards */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.05);
+  
+  /* Standard functional depth */
+  --shadow-md: 0 8px 16px -4px rgba(0, 0, 0, 0.08);
+  
+  /* Floating elements (Hovers/Dropdowns) */
+  --shadow-lg: 0 12px 24px -6px rgba(0, 0, 0, 0.12), 0 4px 8px -4px rgba(0, 0, 0, 0.04);
+  
+  /* Modals/Popovers (High elevation) */
+  --shadow-xl: 0 24px 48px -12px rgba(0, 0, 0, 0.18);
+  
+  /* Deepest level for dramatic moments */
+  --shadow-2xl: 0 32px 64px -12px rgba(0, 0, 0, 0.25);
+
+  /* ═════════════════════════════════════════════════════
+   * 3. BORDERS & GLASS (Tactile Feel)
+   * ═════════════════════════════════════════════════════ */
+  --border-width: 1px;
+  --border-width-sm: 1px;
+  --border-width-md: 2px;       /* Focus rings */
+  --border-width-lg: 4px;       /* Active states */
+  
+  /* Modern Glass Effect Variables */
+  --backdrop-blur-sm: blur(4px);
+  --backdrop-blur-md: blur(10px); /* Standard Glass */
+  --backdrop-blur-lg: blur(16px);
+  
+  /* ═════════════════════════════════════════════════════
+   * 4. SPACING SCALE (8px Grid)
+   * ═════════════════════════════════════════════════════ */
+  --spacing-0: 0;
+  --spacing-px: 1px;
+  --spacing-1: 0.25rem;   /* 4px */
+  --spacing-2: 0.5rem;    /* 8px */
+  --spacing-3: 0.75rem;   /* 12px */
+  --spacing-4: 1rem;      /* 16px */
+  --spacing-5: 1.25rem;   /* 20px */
+  --spacing-6: 1.5rem;    /* 24px */
+  --spacing-8: 2rem;      /* 32px */
+  --spacing-10: 2.5rem;   /* 40px */
+  --spacing-12: 3rem;     /* 48px */
+  --spacing-16: 4rem;     /* 64px */
+  --spacing-20: 5rem;     /* 80px */
+  --spacing-24: 6rem;     /* 96px */
+  --spacing-32: 8rem;     /* 128px */
+
+  /* ═════════════════════════════════════════════════════
+   * 5. TRANSITIONS (Smooth & Fluid)
+   * ═════════════════════════════════════════════════════ */
+  /* Used for icon reveals/stagger */
+  --transition-fast: 150ms;
+  
+  /* Standard UI interaction (Hover/Active) */
+  --transition-normal: 300ms;
+  
+  /* Page transitions/Modals */
+  --transition-slow: 400ms;
+  
+  /* Smooth Momentum Easing */
+  --transition-ease: cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* ═════════════════════════════════════════════════════
+   * 6. SCALING & INTERACTION (Micro-interactions)
+   * ═════════════════════════════════════════════════════ */
+  --scale-hover: 1.05;    /* 5% scale up on hover */
+  --scale-active: 0.98;   /* Slight press on click */
+}

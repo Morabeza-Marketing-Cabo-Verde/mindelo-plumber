@@ -1,0 +1,119 @@
+/**
+ * FILENAME: DeepNavy-BrightBlue-Poppins-OpenSans-Corporate.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ * 
+ * 🎨 VISUAL SUMMARY:
+ * A blend of deep, authoritative navy blues (#1E3A5F) paired with vibrant, 
+ * tech-forward accent blues (#2E86DE). The background is a crisp, clean 
+ * off-white/gray system that reduces eye strain compared to pure white.
+ *
+ * 🔤 TYPOGRAPHY:
+ * - Headlines: Poppins (Geometric, Modern, Friendly but Professional)
+ * - Body: Open Sans (Neutral, Highly Readable, Standard)
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Professional Services (Law Firms, Accounting, Consulting)
+ * - Corporate & B2B Tech Startups
+ * - Financial Institutions & Insurance Agencies
+ * - Healthcare Clinics & Dental Studios
+ * - High-End Real Estate Agencies
+ * - Educational Platforms & Schools
+ *
+ * 🏷️ VIBE KEYWORDS:
+ * Trust, Stability, Intelligence, Cleanliness, Authority, Tech-Forward.
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* 1. LOAD LOCAL FONTS */
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/Poppins-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Open Sans';
+  src: url('/fonts/OpenSans-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  /* ═════════════════════════════════════════════════════
+   * 1. BACKGROUNDS
+   * ═════════════════════════════════════════════════════ */
+  --color-background: 247 250 252;           
+  --color-background-secondary: 236 242 247; 
+  --color-background-tertiary: 220 228 235;
+
+  /* ═════════════════════════════════════════════════════
+   * 2. TEXT COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-foreground: 30 58 95;           
+  --color-foreground-muted: 86 102 126;    
+  --color-foreground-subtle: 147 160 178;  
+
+  /* ═════════════════════════════════════════════════════
+   * 3. PRIMARY BRANDING
+   * ═════════════════════════════════════════════════════ */
+  --color-primary: 30 58 95;              
+  --color-primary-foreground: 255 255 255;   
+  --color-primary-hover: 23 48 77;           
+  --color-primary-active: 16 38 61;          
+
+  /* ═════════════════════════════════════════════════════
+   * 4. SECONDARY / ACCENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-secondary: 46 134 222;            
+  --color-secondary-foreground: 255 255 255; 
+  --color-secondary-hover: 36 106 177;      
+  --color-accent: 78 152 225;                
+  --color-accent-hover: 61 119 177;          
+
+  /* ═════════════════════════════════════════════════════
+   * 5. UI ELEMENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-border: 220 228 235;              
+  --color-border-light: 236 242 247;         
+  --color-border-focus: 78 152 225;          
+
+  /* ═════════════════════════════════════════════════════
+   * 6. SURFACE COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-surface: 255 255 255;            
+  --color-surface-hover: 247 250 252;        
+  --color-surface-muted: 236 242 247;        
+  --color-surface-variant: 220 228 235;      
+
+  /* ═════════════════════════════════════════════════════
+   * 7. CARD COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-card: 255 255 255;                
+  --color-card-foreground: 30 58 95;         
+
+  /* ═════════════════════════════════════════════════════
+   * 8. MUTED COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-muted: 236 242 247;               
+  --color-muted-foreground: 147 160 178;    
+
+  /* ═════════════════════════════════════════════════════
+   * 9. SEMANTIC COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-success: 34 197 94;               
+  --color-success-background: 240 253 244;  
+  --color-warning: 234 179 8;              
+  --color-warning-background: 254 252 232;  
+  --color-error: 239 68 68;                 
+  --color-error-background: 254 242 242;    
+  --color-info: 59 130 246;                 
+  --color-info-background: 239 246 255;     
+
+  /* ═════════════════════════════════════════════════════
+   * 10. FONTS
+   * ═════════════════════════════════════════════════════ */
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+  --font-ui: 'Open Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

@@ -1,0 +1,166 @@
+/**
+ * Test Background Theme - Dynamic Wave Canvas Background
+ * This theme focuses on canvas-based wave animation background
+ * Compatible with existing components and Tailwind CSS
+ */
+
+/* Dynamic Wave Canvas Container */
+.wave-background-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.wave-background-container canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Content Overlay to ensure readability */
+.wave-content-overlay {
+  position: relative;
+  z-index: 1;
+}
+
+/* Optional: Blur effect on content for better text readability */
+.wave-blur-backdrop {
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+}
+
+/* Gradient overlay to enhance the wave effect */
+.wave-gradient-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.3) 0%,
+    transparent 30%,
+    transparent 70%,
+    rgba(0, 0, 0, 0.3) 100%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .wave-background-container {
+    display: none;
+  }
+}
+
+/* Dark mode specific adjustments */
+.dark .wave-gradient-overlay {
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.5) 0%,
+    transparent 30%,
+    transparent 70%,
+    rgba(0, 0, 0, 0.5) 100%
+  );
+}
+
+/* Light mode specific adjustments */
+.light .wave-gradient-overlay {
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.3) 0%,
+    transparent 30%,
+    transparent 70%,
+    rgba(255, 255, 255, 0.3) 100%
+  );
+}
+
+/* Shine Border Animation Background Size */
+.before\:bg-shine-size::before {
+  background-size: 200% 200%;
+}
+
+/* Enhanced shine effect for buttons and cards */
+.shine-enhanced::before {
+  background-size: 400% 400%;
+}
+
+/* Gradient text fallback for browsers that don't support background-clip */
+.gradient-text-fallback {
+  background: linear-gradient(135deg, #5E6AD2, #A07CFE, #FE8FB5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+
+.wave-background-container canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Content Overlay to ensure readability */
+.wave-content-overlay {
+  position: relative;
+  z-index: 1;
+}
+
+/* Optional: Blur effect on content for better text readability */
+.wave-blur-backdrop {
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+}
+
+/* Gradient overlay to enhance the wave effect */
+.wave-gradient-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.3) 0%,
+    transparent 30%,
+    transparent 70%,
+    rgba(0, 0, 0, 0.3) 100%
+  );
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .wave-background-container {
+    display: none;
+  }
+}
+
+/* Dark mode specific adjustments */
+.dark .wave-gradient-overlay {
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.5) 0%,
+    transparent 30%,
+    transparent 70%,
+    rgba(0, 0, 0, 0.5) 100%
+  );
+}
+
+/* Light mode specific adjustments */
+.light .wave-gradient-overlay {
+  background: linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.3) 0%,
+    transparent 30%,
+    transparent 70%,
+    rgba(255, 255, 255, 0.3) 100%
+  );
+}

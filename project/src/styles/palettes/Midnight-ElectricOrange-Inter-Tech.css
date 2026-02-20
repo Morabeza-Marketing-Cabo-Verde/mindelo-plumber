@@ -1,0 +1,119 @@
+/**
+ * FILENAME: Midnight-ElectricOrange-Inter-Tech.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ * 
+ * 🎨 VISUAL SUMMARY:
+ * A high-energy, premium dark theme inspired by modern Fintech and DeFi 
+ * applications. It features a "Near-Black" charcoal background (#0A0A0A) 
+ * paired with a vibrant, glowing Safety Orange (#FF8A00). 
+ * This palette creates a sense of "Active Energy" and high-tech urgency.
+ *
+ * 🔤 TYPOGRAPHY:
+ * - Headlines: Inter (Extra Bold, tight tracking, clean and authoritative)
+ * - Body: Inter (The gold standard for modern interface readability)
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Crypto & Blockchain Startups
+ * - High-speed Trading Platforms
+ * - Fitness & Performance Brands
+ * - Tech SaaS (Landing Pages)
+ * - Energy & Solar Companies
+ *
+ * 🏷️ VIBE KEYWORDS:
+ * Electric, Kinetic, Financial, Precision, Modern, High-Contrast.
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* 1. LOAD LOCAL FONTS */
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  /* ═════════════════════════════════════════════════════
+   * 1. BACKGROUNDS
+   * ═════════════════════════════════════════════════════ */
+  --color-background: 10 10 10;              /* #0A0A0A - Deep Charcoal */
+  --color-background-secondary: 18 18 18;    /* Slightly lighter for sections */
+  --color-background-tertiary: 28 28 28;     /* Defined areas */
+
+  /* ═════════════════════════════════════════════════════
+   * 2. TEXT COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-foreground: 255 255 255;           /* Pure White */
+  --color-foreground-muted: 160 160 160;     /* Silver/Gray */
+  --color-foreground-subtle: 100 100 100;    /* Dark Gray */
+
+  /* ═════════════════════════════════════════════════════
+   * 3. PRIMARY BRANDING (The Electric Orange)
+   * ═════════════════════════════════════════════════════ */
+  --color-primary: 255 138 0;                /* #FF8A00 - Safety Orange */
+  --color-primary-foreground: 0 0 0;         /* Black text on orange */
+  --color-primary-hover: 255 160 40;         /* Lighter orange */
+  --color-primary-active: 220 110 0;         /* Deep orange */
+
+  /* ═════════════════════════════════════════════════════
+   * 4. SECONDARY / ACCENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-secondary: 35 35 35;               /* Dark Gray button background */
+  --color-secondary-foreground: 255 255 255; /* White text */
+  --color-secondary-hover: 45 45 45;         
+  --color-accent: 255 138 0;                 /* Orange */
+  --color-accent-hover: 255 160 40;
+
+  /* ═════════════════════════════════════════════════════
+   * 5. UI ELEMENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-border: 40 40 40;                  /* Subtle dark borders */
+  --color-border-light: 60 60 60;            /* More visible borders */
+  --color-border-focus: 255 138 0;           /* Orange focus ring */
+
+  /* ═════════════════════════════════════════════════════
+   * 6. SURFACE COLORS (Glassmorphism inspired)
+   * ═════════════════════════════════════════════════════ */
+  --color-surface: 20 20 20;                 /* Elevated panel */
+  --color-surface-hover: 25 25 25; 
+  --color-surface-muted: 15 15 15;
+  --color-surface-variant: 35 35 35;
+
+  /* ═════════════════════════════════════════════════════
+   * 7. CARD COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-card: 18 18 18;                    /* Standard Card */
+  --color-card-foreground: 255 255 255;      
+
+  /* ═════════════════════════════════════════════════════
+   * 8. MUTED COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-muted: 25 25 25;                   
+  --color-muted-foreground: 140 140 140;
+
+  /* ═════════════════════════════════════════════════════
+   * 9. SEMANTIC COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-success: 0 230 118;                /* Neon Green */
+  --color-success-background: 0 40 20;
+  --color-warning: 255 214 0;                /* Yellow */
+  --color-warning-background: 50 40 0;
+  --color-error: 255 82 82;                  /* Red */
+  --color-error-background: 60 10 10;
+  --color-info: 0 176 255;                   /* Blue */
+  --color-info-background: 0 30 50;
+
+  /* ═════════════════════════════════════════════════════
+   * 10. FONTS
+   * ═════════════════════════════════════════════════════ */
+  --font-heading: 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-ui: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

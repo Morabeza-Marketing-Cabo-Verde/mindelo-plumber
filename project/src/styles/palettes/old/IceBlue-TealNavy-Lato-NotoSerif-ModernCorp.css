@@ -1,0 +1,121 @@
+/**
+ * FILENAME: IceBlue-TealNavy-Lato-NotoSerif-ModernCorp.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ * 
+ * 🎨 VISUAL SUMMARY:
+ * A crisper, fresher take on corporate design. Instead of gray, the background 
+ * is "Ice Blue" (#F2F6FB), creating a sanitary and modern feeling perfectly 
+ * suited for healthcare and technology. The text is a unique Teal-Navy (#003D5C)
+ * which feels more innovative than standard black/navy. The Primary Button 
+ * is a trustworthy calming Ocean Blue (#004B87).
+ *
+ * 🔤 TYPOGRAPHY:
+ * - Headlines: Lato (Modern, "Transparent", Humanistic Sans)
+ * - Body: Noto Serif (Highly readable, Universal, Detailed)
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Hospitals, Clinics & Telehealth
+ * - Biotech & Life Sciences
+ * - Clean Energy & Solar Companies
+ * - Insurance Agencies (Health/Life)
+ * - Water/Sanitation Services
+ * - Modern Dentistry
+ *
+ * 🏷️ VIBE KEYWORDS:
+ * Sanitary, Healthy, Innovative, Clear, Calm, Fresh, Human-Centric.
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* 1. LOAD LOCAL FONTS */
+@font-face {
+  font-family: 'Lato';
+  src: url('/fonts/Lato-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Noto Serif';
+  src: url('/fonts/NotoSerif-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  /* ═════════════════════════════════════════════════════
+   * 1. BACKGROUNDS
+   * ═════════════════════════════════════════════════════ */
+  --color-background: 242 246 251;           /* #F2F6FB - Ice Blue */
+  --color-background-secondary: 230 238 245; /* Deeper Ice */
+  --color-background-tertiary: 218 230 240;  /* Structural Ice */
+
+  /* ═════════════════════════════════════════════════════
+   * 2. TEXT COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-foreground: 0 61 92;               /* #003D5C - Teal Navy */
+  --color-foreground-muted: 70 100 120;      /* Muted Teal */
+  --color-foreground-subtle: 110 135 150;    /* Light Teal */
+
+  /* ═════════════════════════════════════════════════════
+   * 3. PRIMARY BRANDING (Mapped to the Ocean Blue Button)
+   * ═════════════════════════════════════════════════════ */
+  --color-primary: 0 75 135;                 /* #004B87 - Ocean Blue */
+  --color-primary-foreground: 255 255 255;   /* White Text */
+  --color-primary-hover: 0 60 110;           /* Darker Ocean */
+  --color-primary-active: 0 45 90;           /* Deepest Ocean */
+
+  /* ═════════════════════════════════════════════════════
+   * 4. SECONDARY / ACCENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-secondary: 218 230 240;            /* Ice secondary button */
+  --color-secondary-foreground: 0 61 92;     /* Teal Navy text */
+  --color-secondary-hover: 200 220 235;      /* Hover */
+  --color-accent: 0 75 135;                  /* Ocean Blue */
+  --color-accent-hover: 0 60 110;            /* Hover */
+
+  /* ═════════════════════════════════════════════════════
+   * 5. UI ELEMENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-border: 218 230 240;               /* Ice borders */
+  --color-border-light: 230 238 245;         /* Subtle borders */
+  --color-border-focus: 0 75 135;            /* Ocean focus */
+
+  /* ═════════════════════════════════════════════════════
+   * 6. SURFACE COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-surface: 255 255 255;              /* Pure white cards */
+  --color-surface-hover: 248 250 255;        /* Ice white hover */
+  --color-surface-muted: 242 246 251;        /* Match background */
+  --color-surface-variant: 230 238 245;      
+
+  /* ═════════════════════════════════════════════════════
+   * 7. CARD COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-card: 255 255 255;                 /* White card */
+  --color-card-foreground: 0 61 92;          /* Teal Navy text */
+
+  /* ═════════════════════════════════════════════════════
+   * 8. MUTED COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-muted: 230 238 245;                /* Muted Ice */
+  --color-muted-foreground: 100 120 140;     /* Muted Teal */
+
+  /* ═════════════════════════════════════════════════════
+   * 9. SEMANTIC COLORS (Clean & Fresh)
+   * ═════════════════════════════════════════════════════ */
+  --color-success: 16 120 80;                /* Teal Green */
+  --color-success-background: 235 250 245;
+  --color-warning: 200 120 0;                /* Amber */
+  --color-warning-background: 255 250 235;
+  --color-error: 200 50 50;                  /* Rose Red */
+  --color-error-background: 255 240 240;
+  --color-info: 0 75 135;                    /* Ocean Info */
+  --color-info-background: 235 245 255;
+
+  /* ═════════════════════════════════════════════════════
+   * 10. FONTS
+   * ═════════════════════════════════════════════════════ */
+  --font-heading: 'Lato', sans-serif;
+  --font-body: 'Noto Serif', serif;
+  --font-ui: 'Lato', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

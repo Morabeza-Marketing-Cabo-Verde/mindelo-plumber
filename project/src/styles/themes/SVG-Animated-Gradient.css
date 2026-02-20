@@ -1,0 +1,291 @@
+/**
+ * FILENAME: SVG-Animated-Gradient.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 🎨 VISUAL SUMMARY:
+ * Dynamic theme with SVG patterns, animated gradients, and fluid motion effects.
+ * Perfect for creative agencies, design portfolios, and innovative brands.
+ *
+ * 🚀 ACTIVE EFFECTS:
+ * 1. SVG BLOB BACKGROUND: Animated blob patterns with gradient fills
+ * 2. ANIMATED GRADIENTS: Smooth color transitions on hover
+ * 3. FLUID MOTION: Organic animations with easing curves
+ *
+ * 🎯 BEST SUITED FOR:
+ * - Creative agencies
+ * - Design portfolios
+ * - Fashion and lifestyle brands
+ * - Innovative startups
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+:root {
+  /* ICON VARIABLES */
+  --icon-color: var(--color-primary);
+  --icon-hover-color: var(--color-secondary);
+  --icon-stroke: 2;
+  --icon-stroke-hover: 2.5;
+
+  /* MOTION VARIABLES */
+  --motion-distance: 30px;
+  --motion-duration: 0.6s;
+  --motion-timing: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* RADIUS */
+  --radius: 20px;
+  --radius-lg: 28px;
+  --radius-full: 9999px;
+
+  /* SHADOWS */
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.15);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.2);
+
+  --border-width: 2px;
+}
+
+/* ═════════════════════════════════════════════════════
+ * SVG BACKGROUND - BLOBS & GRADIENTS
+ * ═════════════════════════════════════════════════════ */
+body {
+  position: relative;
+  overflow-x: hidden;
+  background: rgb(var(--color-background));
+}
+
+/* Animated blobs */
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  width: 600px;
+  height: 600px;
+  border-radius: 50%;
+  filter: blur(100px);
+  z-index: -1;
+  opacity: 0.15;
+  pointer-events: none;
+  animation: float 20s ease-in-out infinite;
+}
+
+body::before {
+  top: -200px;
+  right: -200px;
+  background: radial-gradient(circle, rgb(var(--color-primary)), transparent);
+  animation-delay: 0s;
+}
+
+body::after {
+  bottom: -200px;
+  left: -200px;
+  background: radial-gradient(circle, rgb(var(--color-secondary)), transparent);
+  animation-delay: -10s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  25% {
+    transform: translate(30px, -30px) scale(1.05);
+  }
+  50% {
+    transform: translate(0, 50px) scale(0.95);
+  }
+  75% {
+    transform: translate(-30px, -20px) scale(1.02);
+  }
+}
+
+/* SVG Grid Pattern */
+.bg-background-secondary {
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='rgb(var(--color-primary))' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  background-size: 60px 60px;
+}
+
+/* ═════════════════════════════════════════════════════
+ * CSS ANIMATIONS
+ * ═════════════════════════════════════════════════════ */
+
+/* Fade Up with Scale */
+@keyframes fadeUpScale {
+  from {
+    opacity: 0;
+    transform: translateY(var(--motion-distance)) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Scale In */
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Rotate In */
+@keyframes rotateIn {
+  from {
+    opacity: 0;
+    transform: rotate(-5deg) translateY(var(--motion-distance));
+  }
+  to {
+    opacity: 1;
+    transform: rotate(0) translateY(0);
+  }
+}
+
+/* Shimmer */
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* ═════════════════════════════════════════════════════
+ * ANIMATION CLASSES
+ * ═════════════════════════════════════════════════════ */
+.animate-fade-up-scale {
+  animation: fadeUpScale var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-scale-in {
+  animation: scaleIn var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-rotate-in {
+  animation: rotateIn var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(var(--color-primary), 0.1) 0%,
+    rgba(var(--color-primary), 0.3) 50%,
+    rgba(var(--color-primary), 0.1) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2s ease-in-out infinite;
+}
+
+/* ═════════════════════════════════════════════════════
+ * ICON STYLES
+ * ═════════════════════════════════════════════════════ */
+.icon {
+  width: 24px;
+  height: 24px;
+  stroke: rgb(var(--icon-color));
+  stroke-width: var(--icon-stroke);
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: all var(--motion-duration) var(--motion-timing);
+}
+
+.icon:hover {
+  stroke: rgb(var(--icon-hover-color));
+  stroke-width: var(--icon-stroke-hover);
+  transform: scale(1.1);
+}
+
+/* Icon sizes */
+.icon-sm {
+  width: 16px;
+  height: 16px;
+}
+
+.icon-md {
+  width: 20px;
+  height: 20px;
+}
+
+.icon-lg {
+  width: 28px;
+  height: 28px;
+}
+
+.icon-xl {
+  width: 40px;
+  height: 40px;
+}
+
+/* ═════════════════════════════════════════════════════
+ * COMPONENT OVERRIDES
+ * ═════════════════════════════════════════════════════ */
+
+/* Hero section */
+section#hero h1 {
+  animation: fadeUpScale 0.8s var(--motion-timing) both;
+}
+
+section#hero p {
+  animation: fadeUpScale 0.8s var(--motion-timing) 0.2s both;
+}
+
+section#hero a[class*="bg-primary"] {
+  animation: scaleIn 0.8s var(--motion-timing) 0.4s both;
+}
+
+section#hero img {
+  animation: rotateIn 1s var(--motion-timing) 0.6s both;
+}
+
+/* Cards */
+.bg-surface, .bg-card {
+  box-shadow: var(--shadow-sm) !important;
+  transition: all var(--motion-duration) var(--motion-timing) !important;
+  animation: fadeUpScale 0.6s var(--motion-timing) both;
+  border-radius: var(--radius) !important;
+}
+
+.bg-surface:hover, .bg-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: var(--shadow-lg) !important;
+}
+
+/* Buttons */
+button, a[class*="bg-primary"] {
+  box-shadow: var(--shadow-md) !important;
+  transition: all var(--motion-duration) var(--motion-timing) !important;
+  border-radius: var(--radius-full) !important;
+}
+
+button:hover, a[class*="bg-primary"]:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: var(--shadow-lg) !important;
+}
+
+/* Service items */
+.bg-surface .icon {
+  animation: scaleIn 0.6s var(--motion-timing) both;
+}
+
+/* Testimonial cards */
+section#testimonials .bg-surface:nth-child(1) {
+  animation: fadeUpScale 0.6s var(--motion-timing) 0.2s both;
+}
+
+section#testimonials .bg-surface:nth-child(2) {
+  animation: fadeUpScale 0.6s var(--motion-timing) 0.4s both;
+}
+
+section#testimonials .bg-surface:nth-child(3) {
+  animation: fadeUpScale 0.6s var(--motion-timing) 0.6s both;
+}
+
+/* Pricing cards highlight */
+.bg-surface[class*="ring"] {
+  animation: shimmer 3s ease-in-out infinite;
+}

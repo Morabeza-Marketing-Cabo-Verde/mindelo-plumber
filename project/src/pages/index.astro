@@ -1,0 +1,161 @@
+---
+// Astro Page Manager: Logic & Injection only
+// Reads project.json and CSS files via Node.js filesystem during build
+
+import fs from 'node:fs';
+import path from 'node:path';
+
+// Read project data from JSON file
+const projectDataPath = path.join(process.cwd(), 'src', 'data', 'project.json');
+const projectData = JSON.parse(fs.readFileSync(projectDataPath, 'utf-8'));
+
+// 1. Static Imports (Add all templates here)
+import HomeV1 from '../templates/home/HomeV1.jsx';
+import HomeV2 from '../templates/home/HomeV2.jsx';
+import HomeV3 from '../templates/home/HomeV3.jsx';
+import HomeV4 from '../templates/home/HomeV4.jsx';
+import HomeV5 from '../templates/home/HomeV5.jsx';
+
+// 2. Template Map
+const TEMPLATES = {
+  'HomeV1': HomeV1,
+  'HomeV2': HomeV2,
+  'HomeV3': HomeV3,
+  'HomeV4': HomeV4,
+  'HomeV5': HomeV5,
+};
+
+// 3. Selection with Safety Fallback
+// If config.template is missing or typo'd, default to HomeV1
+const templateKey = projectData.config?.template || 'HomeV1';
+
+// 4. Resolve & Read CSS Paths (commented out - now using direct imports)
+// const paletteName = projectData.config?.palette || 'ocean';
+// const themeName = projectData.config?.theme || 'minimal';
+//
+// // Build absolute paths
+// const palettePath = path.resolve(process.cwd(), 'src/styles/palettes', `${paletteName}.css`);
+// const themePath = path.resolve(process.cwd(), 'src/styles/themes', `${themeName}.css`);
+//
+// // Log paths for debugging
+// console.log('=== CSS File Paths ===');
+// console.log('Palette path:', palettePath);
+// console.log('Theme path:', themePath);
+// console.log('File exists (palette):', fs.existsSync(palettePath));
+// console.log('File exists (theme):', fs.existsSync(themePath));
+//
+// let paletteCSS = '';
+// let themeCSS = '';
+//
+// try {
+//   paletteCSS = fs.readFileSync(palettePath, 'utf-8');
+//   console.log('Palette CSS loaded successfully, length:', paletteCSS.length);
+// } catch (err) {
+//   const error = err as Error;
+//   console.error('Failed to load palette CSS:', error.message);
+//   console.error('Error details:', error);
+//   paletteCSS = '';
+// }
+//
+// try {
+//   themeCSS = fs.readFileSync(themePath, 'utf-8');
+//   console.log('Theme CSS loaded successfully, length:', themeCSS.length);
+// } catch (err) {
+//   const error = err as Error;
+//   console.error('Failed to load theme CSS:', error.message);
+//   console.error('Error details:', error);
+//   themeCSS = '';
+// }
+
+// Import global styles
+import '../styles/global.css';
+import WhatsAppButton from '../components/ui/WhatsAppButton.jsx';
+
+// 4. Resolve & Read CSS Paths
+const paletteName = projectData.config?.palette || 'Blue-Teal-Inter-Poppins-Fresh';
+const themeName = projectData.config?.theme || 'Corporate-Trust-Luxe';
+
+const palettePath = path.resolve(process.cwd(), 'src/styles/palettes', `${paletteName}.css`);
+const themePath = path.resolve(process.cwd(), 'src/styles/themes', `${themeName}.css`);
+
+let paletteCSS = '';
+let themeCSS = '';
+
+try {
+  paletteCSS = fs.readFileSync(palettePath, 'utf-8');
+} catch (e) {
+  paletteCSS = '';
+}
+
+try {
+  themeCSS = fs.readFileSync(themePath, 'utf-8');
+} catch (e) {
+  themeCSS = '';
+}
+
+// JSON Schema for Home Page
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  'name': projectData.meta?.client || 'Company',
+  'url': import.meta.env.SITE_URL || '',
+  'description': projectData.meta?.description,
+  'potentialAction': {
+    '@type': 'SearchAction',
+    'target': `${import.meta.env.SITE_URL || ''}/?s={search_term_string}`,
+    'query-input': 'required name=search_term_string',
+  },
+  'publisher': {
+    '@type': 'Organization',
+    'name': projectData.meta?.client || 'Company',
+    'telephone': projectData.content?.contact?.phone || '',
+    'email': projectData.content?.contact?.email || '',
+  },
+};
+---
+
+  <!doctype html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="description" content={projectData.meta.description || ''} />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+      <meta name="generator" content={Astro.generator} />
+      <title>{projectData.title || 'Site'}</title>
+
+       {/* Preload fonts based on palette - Kinetic uses Space Grotesk or Inter fallback */}
+       <link rel="preconnect" href="https://fonts.googleapis.com" />
+       <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+       <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+      {/* Open Graph Meta Tags */}
+      <meta property="og:type" content="website" />
+      <meta property="og:title" content={projectData.meta?.title || 'Home'} />
+      <meta property="og:description" content={projectData.meta?.description || ''} />
+      <meta property="og:image" content={`${import.meta.env.SITE_URL || ''}/og-home.jpg`} />
+      <meta property="og:url" content={`${import.meta.env.SITE_URL || ''}/`} />
+
+      {/* Twitter Card Meta Tags */}
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:title" content={projectData.meta?.title || 'Home'} />
+      <meta name="twitter:description" content={projectData.meta?.description || ''} />
+      <meta name="twitter:image" content={`${import.meta.env.SITE_URL || ''}/og-home.jpg`} />
+
+      {/* JSON Schema */}
+      <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
+    </head>
+  <body>
+    <style set:html={paletteCSS + themeCSS}></style>
+
+      <!-- Render Template - Direct component rendering -->
+      {templateKey === 'HomeV2' && <HomeV2 content={projectData.content} meta={projectData.meta} client:load />}
+      {templateKey === 'HomeV3' && <HomeV3 content={projectData.content} meta={projectData.meta} client:load />}
+      {templateKey === 'HomeV4' && <HomeV4 content={projectData.content} meta={projectData.meta} client:load />}
+      {templateKey === 'HomeV5' && <HomeV5 content={projectData.content} meta={projectData.meta} client:load />}
+      {(!templateKey || templateKey === 'HomeV1') && <HomeV1 content={projectData.content} meta={projectData.meta} client:load />}
+
+    <!-- WhatsApp Floating Button -->
+    <WhatsAppButton phoneNumber={projectData.content.contact?.phone || ''} />
+  </body>
+</html>

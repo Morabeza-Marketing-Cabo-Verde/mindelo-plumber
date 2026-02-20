@@ -1,0 +1,130 @@
+---
+// Astro Page: Contact
+// Reads project.json and renders Contact template based on config
+
+import fs from 'node:fs';
+import path from 'node:path';
+
+// Read project data from JSON file
+const projectDataPath = path.join(process.cwd(), 'src', 'data', 'project.json');
+const projectData = JSON.parse(fs.readFileSync(projectDataPath, 'utf-8'));
+
+// 1. Static Imports
+import ContactV1 from '../templates/contact/ContactV1.jsx';
+import ContactV2 from '../templates/contact/ContactV2.jsx';
+import ContactV3 from '../templates/contact/ContactV3.jsx';
+import ContactV4 from '../templates/contact/ContactV4.jsx';
+
+// 2. Template Map
+const TEMPLATES = {
+  'ContactV1': ContactV1,
+  'ContactV2': ContactV2,
+  'ContactV3': ContactV3,
+  'ContactV4': ContactV4,
+};
+
+// 3. Selection - Default to ContactV1
+  const templateKey = projectData.config?.template?.replace('HomeV', 'ContactV') || 'ContactV1';
+
+// 4. Resolve & Read CSS Paths
+const paletteName = projectData.config?.palette || 'Blue-Teal-Inter-Poppins-Fresh';
+const themeName = projectData.config?.theme || 'corporate-Trust-Luxe';
+
+const palettePath = path.resolve(process.cwd(), 'src/styles/palettes', `${paletteName}.css`);
+const themePath = path.resolve(process.cwd(), 'src/styles/themes', `${themeName}.css`);
+
+let paletteCSS = '';
+let themeCSS = '';
+
+try {
+  paletteCSS = fs.readFileSync(palettePath, 'utf-8');
+} catch (e) {
+  paletteCSS = '';
+}
+
+try {
+  themeCSS = fs.readFileSync(themePath, 'utf-8');
+} catch (e) {
+  themeCSS = '';
+}
+
+// Import global styles
+import '../styles/global.css';
+import WhatsAppButton from '../components/ui/WhatsAppButton.jsx';
+
+// JSON Schema for Contact Page
+const schema = {
+  '@context': 'https://schema.org',
+  '@type': 'ContactPage',
+  'name': projectData.meta?.client || 'Company',
+  'description': projectData.meta?.description,
+  'url': `${import.meta.env.SITE_URL || ''}/contact`,
+  'mainEntity': {
+    '@type': 'Organization',
+    'name': projectData.meta?.client || 'Company',
+    'url': import.meta.env.SITE_URL || '',
+    'telephone': projectData.content?.contact?.phone || '',
+    'email': projectData.content?.contact?.email || '',
+    'address': {
+      '@type': 'PostalAddress',
+      'streetAddress': projectData.content?.contact?.address || '',
+      'addressLocality': '',
+      'addressRegion': '',
+      'postalCode': '',
+      'addressCountry': '',
+    },
+    'contactPoint': {
+      '@type': 'ContactPoint',
+      'telephone': projectData.content?.contact?.phone || '',
+      'contactType': 'customer service',
+      'areaServed': projectData.content?.contact?.address || '',
+      'availableLanguage': ['English'],
+    },
+  },
+};
+---
+
+  <!doctype html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="description" content={projectData.meta.description || ''} />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+      <meta name="generator" content={Astro.generator} />
+      <title>Contact Us - {projectData.meta?.client || 'Company'}</title>
+
+       {/* Preload fonts based on palette - Kinetic uses Space Grotesk or Inter fallback */}
+       <link rel="preconnect" href="https://fonts.googleapis.com" />
+       <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+       <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+      {/* Open Graph Meta Tags */}
+      <meta property="og:type" content="website" />
+      <meta property="og:title" content={`Contact Us - ${projectData.meta?.client || 'Company'}`} />
+      <meta property="og:description" content={projectData.meta?.description || ''} />
+      <meta property="og:image" content={`${import.meta.env.SITE_URL || ''}/og-contact.jpg`} />
+      <meta property="og:url" content={`${import.meta.env.SITE_URL || ''}/contact`} />
+
+      {/* Twitter Card Meta Tags */}
+      <meta name="twitter:card" content="summary_large_image" />
+      <meta name="twitter:title" content={`Contact Us - ${projectData.meta?.client || 'Company'}`} />
+      <meta name="twitter:description" content={projectData.meta?.description || ''} />
+      <meta name="twitter:image" content={`${import.meta.env.SITE_URL || ''}/og-contact.jpg`} />
+
+      {/* JSON Schema */}
+      <script type="application/ld+json" set:html={JSON.stringify(schema)}></script>
+    </head>
+  <body>
+    <style set:html={paletteCSS + themeCSS}></style>
+
+     {/* Render Template */}
+     {templateKey === 'ContactV2' && <ContactV2 content={projectData.content} meta={projectData.meta} client:load />}
+     {templateKey === 'ContactV3' && <ContactV3 content={projectData.content} meta={projectData.meta} client:load />}
+     {templateKey === 'ContactV4' && <ContactV4 content={projectData.content} meta={projectData.meta} client:load />}
+     {(!templateKey || templateKey === 'ContactV1') && <ContactV1 content={projectData.content} meta={projectData.meta} client:load />}
+
+    <!-- WhatsApp Floating Button -->
+    <WhatsAppButton phoneNumber={projectData.content.contact?.phone || ''} />
+  </body>
+</html>

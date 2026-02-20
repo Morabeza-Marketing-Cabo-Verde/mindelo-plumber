@@ -1,0 +1,120 @@
+/**
+ * FILENAME: White-Black-Poppins-Libre-Minimal.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ * 
+ * 🎨 VISUAL SUMMARY:
+ * A pure, honest minimalist theme. The background is nearly pure white (#FCFCFC),
+ * creating a gallery-like atmosphere. Text is a soft black (#333333) for 
+ * readability. The typography pairs a geometric sans (Poppins) for UI/Headings
+ * with a literary serif (Libre Baskerville) for body text, creating a beautiful
+ * tension between modern and classic. Anchored by a trustworthy Blue (#3B5998).
+ *
+ * 🔤 TYPOGRAPHY:
+ * - Headlines: Poppins (Clean, Geometric, Modern)
+ * - Body: Libre Baskerville (Literary, Classic, High Readability)
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Publishing & Medical Journals
+ * - University & Academic Websites
+ * - Personal Writers' Blogs
+ * - Minimalist E-Commerce (Books, Ceramics, Art)
+ * - Legal Consultancies
+ *
+ * 🏷️ VIBE KEYWORDS:
+ * Academic, Clean, Literary, Trustworthy, Simple, gallery, airy.
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* 1. LOAD LOCAL FONTS */
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/Poppins-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Libre Baskerville';
+  src: url('/fonts/LibreBaskerville-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  /* ═════════════════════════════════════════════════════
+   * 1. BACKGROUNDS
+   * ═════════════════════════════════════════════════════ */
+  --color-background: 252 252 252;           /* #FCFCFC - Pure White */
+  --color-background-secondary: 247 247 247; /* Very subtle separation */
+  --color-background-tertiary: 240 240 240;  /* Defined areas */
+
+  /* ═════════════════════════════════════════════════════
+   * 2. TEXT COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-foreground: 51 51 51;              /* #333333 - Soft Black */
+  --color-foreground-muted: 102 102 102;     /* Gray */
+  --color-foreground-subtle: 153 153 153;    /* Light Gray */
+
+  /* ═════════════════════════════════════════════════════
+   * 3. PRIMARY BRANDING (Mapped to the Blue Button)
+   * ═════════════════════════════════════════════════════ */
+  --color-primary: 59 89 152;                /* #3B5998 - Facebook/Trust Blue */
+  --color-primary-foreground: 255 255 255;   /* White text */
+  --color-primary-hover: 45 68 120;          /* Darker blue */
+  --color-primary-active: 35 55 95;          /* Deepest blue */
+
+  /* ═════════════════════════════════════════════════════
+   * 4. SECONDARY / ACCENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-secondary: 240 240 240;            /* Light gray button */
+  --color-secondary-foreground: 51 51 51;    /* Dark text */
+  --color-secondary-hover: 230 230 230;      /* Hover */
+  --color-accent: 59 89 152;                 /* Blue accent */
+  --color-accent-hover: 45 68 120;           /* Hover */
+
+  /* ═════════════════════════════════════════════════════
+   * 5. UI ELEMENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-border: 230 230 230;               /* Light borders */
+  --color-border-light: 245 245 245;         /* Very subtle */
+  --color-border-focus: 59 89 152;           /* Blue focus ring */
+
+  /* ═════════════════════════════════════════════════════
+   * 6. SURFACE COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-surface: 255 255 255;              /* White surface */
+  --color-surface-hover: 252 252 252;        /* Off white */
+  --color-surface-muted: 247 247 247;        /* Light gray */
+  --color-surface-variant: 240 240 240;      /* Middle gray */
+
+  /* ═════════════════════════════════════════════════════
+   * 7. CARD COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-card: 255 255 255;                 /* White Cards */
+  --color-card-foreground: 51 51 51;         /* Dark Text */
+
+  /* ═════════════════════════════════════════════════════
+   * 8. MUTED COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-muted: 247 247 247;                /* Light Gray */
+  --color-muted-foreground: 120 120 120;     /* Gray Text */
+
+  /* ═════════════════════════════════════════════════════
+   * 9. SEMANTIC COLORS (Calm & Trustworthy)
+   * ═════════════════════════════════════════════════════ */
+  --color-success: 31 135 60;                /* Green */
+  --color-success-background: 240 253 244;
+  --color-warning: 200 120 20;               /* Orange */
+  --color-warning-background: 255 251 235;
+  --color-error: 200 40 40;                  /* Red */
+  --color-error-background: 254 242 242;
+  --color-info: 59 89 152;                   /* Blue */
+  --color-info-background: 239 246 255;
+
+  /* ═════════════════════════════════════════════════════
+   * 10. FONTS
+   * ═════════════════════════════════════════════════════ */
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Libre Baskerville', serif;
+  --font-ui: 'Poppins', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

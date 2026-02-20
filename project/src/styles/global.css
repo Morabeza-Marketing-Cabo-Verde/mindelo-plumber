@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/**
+ * ANIMATION STRATEGY
+ * ═════════════════════════════════════════════════════════════════
+ *
+ * HYBRID APPROACH: Motion Library + CSS Animations
+ *
+ * Use CSS animations for:
+ * - Simple transitions (hover states, focus states)
+ * - Entry animations (fade-in, slide-up on page load)
+ * - UI feedback (button press, menu toggle)
+ * - Zero JavaScript overhead, works without hydration
+ *
+ * Use Motion library for:
+ * - Scroll-triggered animations (elements animate when entering viewport)
+ * - Staggered effects (cascading delays across lists/grids)
+ * - Spring physics (bouncy, natural-feeling interactions)
+ * - Gesture-driven interactions (drag, press, hover with complex effects)
+ *
+ * IMPORT STRATEGY:
+ * - import { animate } from "motion/mini"  // 2.3kb for simple animations
+ * - import { animate, scroll, stagger } from "motion"  // 18kb for full features
+ *
+ * ACCESSIBILITY:
+ * - All animations respect prefers-reduced-motion media query
+ * - Motion useReducedMotion() hook for React components with client:load
+ *
+ * ═════════════════════════════════════════════════════════════════
+ */
+
+/* Accessibility: Respect user's motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Theme and palette CSS with effect classes are injected via Astro's <style set:html> directive in index.astro */
+
+/* Reset HTML and body */
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+/* Let palette/theme handle body background */
+/* Don't override it here */
+
+/* Remove first section margin to prevent white line */
+section:first-of-type {
+  margin-top: 0;
+}
+
+/* Remove any default borders */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+

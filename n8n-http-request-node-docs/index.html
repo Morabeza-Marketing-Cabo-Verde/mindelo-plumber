@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>n8n HTTP Request Node Documentation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+        h1 { color: #2c3e50; margin-bottom: 20px; }
+        h2 { color: #3498db; margin-top: 30px; margin-bottom: 15px; border-bottom: 1px solid #e0e0e0; padding-bottom: 10px; }
+        h3 { color: #007acc; margin-top: 20px; margin-bottom: 10px; font-size: 18px; }
+        p { margin-bottom: 15px; }
+        code { background: #f4f4f5; color: #333; padding: 20px; border-radius: 4px; display: block; overflow-x: auto; }
+        pre { background: #f8f8fa; color: #333; padding: 15px; border-radius: 4px; overflow-x: auto; }
+        .note { background: #fff3cd; border-left: 4px solid #ffd600; padding: 15px; margin: 20px 0; }
+        .param { background: #e8f0fe; color: #c7254e; padding: 2px 6px; border-radius: 3px; }
+        .example { background: #f6f8ff; border: 1px solid #e0e0e0; padding: 15px; margin: 10px 0; }
+        nav { margin-top: 40px; padding-top: 20px; border-top: 1px solid #e0e0e0; }
+        nav a { color: #007acc; text-decoration: none; margin-right: 20px; }
+        nav a:hover { color: #0056b3; text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>n8n HTTP Request Node Documentation</h1>
+        <p>Complete guide for configuring and using the n8n HTTP Request node to make HTTP requests in workflows.</p>
+    <nav>
+            <a href="#overview">Overview</a>
+            <a href="#configuration">Configuration</a>
+            <a href="#authentication">Authentication</a>
+            <a href="#making-requests">Making Requests</a>
+            <a href="#response-handling">Response Handling</a>
+            <a href="#best-practices">Best Practices</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="overview">
+            <h2>Overview</h2>
+            <p>The <strong>HTTP Request</strong> node allows you to make HTTP requests to any REST API from within your n8n workflows.</p>
+            <div class="note">
+                <strong>Note:</strong> This documentation is a local version created for offline access.
+            </div>
+            <ul>
+                <li>Compatible with most REST APIs (JSON, XML, HTML, etc.)</li>
+                <li>Supports all HTTP methods (GET, POST, PUT, PATCH, DELETE)</li>
+                <li>Built-in authentication (Predefined Credential, HTTP Headers)</li>
+                <li>Request/Response body configuration</li>
+                <li>Error handling and retry logic</li>
+            </ul>
+        </section>
+
+        <section id="configuration">
+            <h2>Configuration</h2>
+            <h3>Basic Properties</h3>
+            <table>
+                <tr>
+                    <td class="param">Method</td>
+                    <td>HTTP method to use (<span class="example">GET</span>, <span class="example">POST</span>, <span class="example">PUT</span>, <span class="example">DELETE</span>, <span class="example">PATCH</span>)</td>
+                    <td>Required field</td>
+                    <td>Choose from dropdown menu</td>
+                </tr>
+                <tr>
+                    <td class="param">URL</td>
+                    <td>The full API endpoint URL (<span class="example">https://api.example.com/users</span>)</td>
+                    <td>Required</td>
+                </tr>
+                <tr>
+                    <td class="param">Send Query Parameters</td>
+                    <td>Enable to add URL query parameters (<span class="param">sendQuery</span>)</td>
+                    <td>Optional</td>
+                </tr>
+                <tr>
+                    <td class="param">Send Body</td>
+                    <td>Enable to include request body (<span class="param">sendBody</span>)</td>
+                    <td>Optional (disabled by default)</td>
+                </tr>
+                <tr>
+                    <td class="param">Content Type</td>
+                    <td>Format of request body: <span class="example">JSON</span>, <span class="example">Form</span>, <span class="example">Text</span></td>
+                    <td>Required when Send Body enabled</td>
+                </tr>
+                <tr>
+                    <td class="param">Request Body Content</td>
+                    <td>Request body to send (when Content Type is JSON or Form)</td>
+                    <td>Required when Send Body enabled</td>
+                </tr>
+            </table>
+
+            <h3>Authentication</h3>
+            <table>
+                <tr>
+                    <td class="param">Authentication</td>
+                    <td>Choose how to authenticate (<span class="example">None</span>, <span class="example">Predefined Credential</span>, <span class="example">HTTP Header Auth</span>)</td>
+                    <td>Required</td>
+                </tr>
+                <tr>
+                    <td class="param">Credential Type</td>
+                    <td>For Predefined Credential: Choose from dropdown</td>
+                    <td>Conditional</td>
+                </tr>
+                <tr>
+                    <td class="param">Node Credential</td>
+                    <td>Select a n8n credential (created in Credentials section)</td>
+                    <td>Required when Predefined Credential</td>
+                </tr>
+                <tr>
+                    <td class="param">Custom Header</td>
+                    <td>Enable to add custom HTTP headers</td>
+                    <td>Optional</td>
+                </tr>
+            </table>
+
+            <h3>Advanced Properties</h3>
+            <table>
+                <tr>
+                    <td class="param">Response Format</td>
+                    <td>How to parse response (<span class="example">JSON</span>, <span class="example">String</span>, <span class="example">File</span>)</td>
+                    <td>Required</td>
+                </tr>
+                <tr>
+                    <td class="param">Response Property</td>
+                    <td>Set output property to store response data</td>
+                    <td>Optional</td>
+                </tr>
+                <tr>
+                    <td class="param">Response Code to Data</td>
+                    <td>Path to Data node that processes response</td>
+                    <td>Optional</td>
+                </tr>
+                <tr>
+                    <td class="param">Continue On Fail</td>
+                    <td>What to do when request fails (<span class="example">Continue Output</span>, <span class="example">Stop Workflow</span>)</td>
+                    <td>Optional (default: Continue Output)</td>
+                </tr>
+                <tr>
+                    <td class="param">Error Output</td>
+                    <td>Where to send error data (<span class="example">Response</span>, <span class="example">Separate Node</span>)</td>
+                    <td>Optional (default: Response)</td>
+                </tr>
+                <tr>
+                    <td class="param">Options</td>
+                    <td>Additional options (see node documentation)</td>
+                    <td>Optional</td>
+                </tr>
+                <tr>
+                    <td class="param">Timeout</td>
+                    <td>Request timeout in seconds (<span class="example">6000</span> = 10 minutes)</td>
+                    <td>Optional (default: 120000)</td>
+                </tr>
+                <tr>
+                    <td class="param">Bail on 4xx/5xx</td>
+                    <td>Stop workflow on HTTP error response (400 or 500)</td>
+                    <td>Optional (default: false)</td>
+                </tr>
+            </table>
+        </section>
+
+        <section id="authentication">
+            <h2>Authentication</h2>
+            <h3>None (Public APIs)</h3>
+            <p>Use for public APIs that don't require authentication.</p>
+
+            <h3>Predefined Credential</h3>
+            <p>Use credentials stored in n8n Credentials section. Select from dropdown.</p>
+            <div class="example">
+                <p><strong>Setup:</strong> Go to n8n Dashboard → Credentials → Create New</p>
+                <pre><code>{"name": "My API", "type": "basic", "data": {"api_key": "sk-..."}}</code></pre>
+            </div>
+
+            <h3>HTTP Header Auth</h3>
+            <p>Authenticate via custom HTTP header. Enable "Custom Header" option and add header.</p>
+            <div class="example">
+                <p><strong>Setup:</strong> Enable Custom Header → Add Header → Name: <span class="param">Authorization</span> → Value: <span class="example">Bearer YOUR_TOKEN</span></p>
+            </div>
+        </section>
+
+        <section id="making-requests">
+            <h2>Making Requests</h2>
+
+            <h3>GET Request</h3>
+            <p>Retrieve data from an API endpoint.</p>
+            <div class="example">
+                <pre><code>GET https://api.example.com/users</code></pre>
+                <p><strong>Configuration:</strong></p>
+                <ul>
+                    <li>Method: <span class="param">GET</span></li>
+                    <li>URL: <span class="example">https://api.example.com/users</span></li>
+                <li>Send Query Parameters: <span class="param">false</span></li>
+                    <li>Send Body: <span class="param">false</span></li>
+                    <li>Content Type: <span class="param">JSON</span></li>
+                    <li>Response Format: <span class="param">JSON</span></li>
+                </ul>
+                <p><strong>Accessing Response:</strong></p>
+                <pre><code>const response = $node["HTTP Request"].json;</code></pre>
+                <pre><code>const users = response.data.items;</code></pre>
+                <p><strong>Response Structure:</strong></p>
+                <pre><code>{
+  "data": {
+    "items": [
+      {"id": 1, "name": "Alice"},
+      {"id": 2, "name": "Bob"}
+    ]
+  }
+}</code></pre>
+            </div>
+
+            <h3>POST Request (JSON Body)</h3>
+            <p>Send data to create a new resource.</p>
+            <div class="example">
+                <p><strong>Configuration:</strong></p>
+                <ul>
+                    <li>Method: <span class="param">POST</span></li>
+                    <li>URL: <span class="example">https://api.example.com/users</span></li>
+                    <li>Send Body: <span class="param">true</span></li>
+                    <li>Content Type: <span class="param">JSON</span></li>
+                    <li>Request Body Content: <span class="param">{ "name": "{{ $json.body.name }}", "email": "{{ $json.body.email }}" }</span></li>
+                    <li>Response Format: <span class="param">JSON</span></li>
+                </ul>
+                <pre><code>POST https://api.example.com/users</code></pre>
+                <pre><code>{
+  "name": "{{ $json.body.name }}",
+  "email": "{{ $json.body.email }}"
+}</code></pre>
+                <p><strong>Workflow JSON:</strong></p>
+                <pre><code>{
+  "method": "POST",
+  "url": "https://api.example.com/users",
+  "sendBody": true,
+  "body": {
+    "contentType": "json",
+    "content": {
+      "name": "={{ $json.body.name }}",
+      "email": "={{ $json.body.email }}"
+    }
+  }
+}</code></pre>
+            </div>
+
+            <h3>POST Request (Form)</h3>
+            <p>Send data using form encoding (application/x-www-form-urlencoded).</p>
+            <div class="example">
+                <p><strong>Configuration:</strong></p>
+                <ul>
+                    <li>Method: <span class="param">POST</span></li>
+                    <li>URL: <span class="example">https://api.example.com/submit</span></li>
+                    <li>Send Body: <span class="param">true</span></li>
+                    <li>Content Type: <span class="param">Form</span></li>
+                    <li>Request Body Content: <span class="param">{ "field1": "{{ $json.field1 }}", "field2": "{{ $json.field2 }}" }</span></li>
+                </ul>
+                <pre><code>POST https://api.example.com/submit</code></pre>
+                <pre><code>{
+  "method": "POST",
+  "url": "https://api.example.com/submit",
+  "sendBody": true,
+  "body": {
+    "contentType": "form",
+    "content": {
+      "field1": "={{ $json.field1 }}",
+      "field2": "={{ $json.field2 }}"
+    }
+  }
+}</code></pre>
+            </div>
+
+            <h3>PATCH Request</h3>
+            <p>Partially update a resource.</p>
+            <div class="example">
+                <p><strong>Configuration:</strong></p>
+                <ul>
+                    <li>Method: <span class="param">PATCH</span></li>
+                    <li>URL: <span class="example">https://api.example.com/users/123</span></li>
+                    <li>Send Body: <span class="param">true</span></li>
+                    <li>Content Type: <span class="param">JSON</span></li>
+                    <li>Request Body Content: <span class="param">{ "email": "{{ $json.body.email }}" }</span></li>
+                </ul>
+                <pre><code>PATCH https://api.example.com/users/123</code></pre>
+                <pre><code>{
+  "method": "PATCH",
+  "url": "https://api.example.com/users/123",
+  "sendBody": true,
+  "body": {
+    "contentType": "json",
+    "content": {
+      "email": "{{ $json.body.email }}"
+    }
+  }
+}</code></pre>
+            </div>
+
+            <h3>DELETE Request</h3>
+            <p>Remove a resource.</p>
+            <div class="example">
+                <pre><code>DELETE https://api.example.com/users/123</code></pre>
+            </div>
+        </section>
+
+        <section id="response-handling">
+            <h2>Response Handling</h2>
+
+            <h3>Accessing Response Data</h3>
+            <p>The response from the HTTP Request node can be accessed in subsequent nodes.</p>
+            <div class="example">
+                <pre><code>const response = $node["HTTP Request"].json;</code></pre>
+                <pre><code>const statusCode = response.statusCode;</code></pre>
+                <pre><code>const data = response.data;</code></pre>
+                <pre><code>const headers = response.headers;</code></pre>
+                <p><strong>Response Structure:</strong></p>
+                <pre><code>{
+  "statusCode": 200,
+  "data": { ... },
+  "headers": { ... },
+  "executionTime": "1.2s"
+}</code></pre>
+            </div>
+
+            <h3>Error Handling</h3>
+            <p>Configure error handling using "Continue On Fail" and "Error Output" properties.</p>
+            <div class="example">
+                <pre><code>// Workflow configuration
+{
+  "continueOnFail": "continueRegularOutput",
+  "errorOutput": "response"
+}
+
+// On error
+const response = $node["HTTP Request"].json;
+if (response.statusCode >= 400) {
+  $node["Log"].json({
+    level: "error",
+    message: "API request failed: {{ $node["HTTP Request"].json.statusCode }}",
+    data: response
+  });
+}</code></pre>
+            </div>
+        </section>
+
+        <section id="best-practices">
+            <h2>Best Practices</h2>
+            <ul>
+                <li><strong>Use Response Format = JSON</strong> for structured data access in subsequent nodes</li>
+                <li><strong>Enable Continue On Fail</strong> for production workflows to continue execution on errors</li>
+                <li><strong>Set Timeouts Appropriately</strong> - Set timeout based on expected API response time</li>
+                <li><strong>Handle Authentication</strong> - Store API keys securely in n8n Credentials, not in node configuration</li>
+                <li><strong>Test Requests Locally</strong> - Use tools like curl or Postman to test API endpoints before building workflows</li>
+                <li><strong>Use Environment Variables</strong> - Store API base URLs in environment variables and reference them with <span class="param">{{$env.API_URL}}</span></li>
+                <li><strong>Validate Response Schema</strong> - Check API response structure matches expected format before accessing properties</li>
+                <li><strong>Use Error Handling</strong> - Implement proper error handling with logging and retry logic</li>
+                <li><strong>Rate Limiting</strong> - Respect API rate limits, implement delays between requests if needed</li>
+                <li><strong>Send Minimal Headers</strong> - Only include necessary authentication headers to avoid CORS issues</li>
+            </ul>
+        </section>
+
+        <section id="additional-resources">
+            <h2>Additional Resources</h2>
+            <ul>
+                <li><strong>n8n Documentation</strong> - <a href="https://docs.n8n.io/nodes-http-request/" target="_blank">HTTP Request node official docs</a></li>
+                <li><strong>n8n-skills Repository</strong> - <a href="https://github.com/czlonkowski/n8n-skills" target="_blank">GitHub repository with n8n skills</a></li>
+                <li><strong>MDN Documentation</strong> - <a href="https://developer.mozilla.org/en-US/docs/Web/HTTP" target="_blank">HTTP/1.1 documentation</a></li>
+                <li><strong>REST API Design</strong> - <a href="https://restfulapi.net/" target="_blank">RESTful API design best practices</a></li>
+            </ul>
+        </section>
+
+        <footer>
+            <p><strong>Generated:</strong> Local documentation site for n8n HTTP Request node</p>
+            <p><em>Last updated: January 30, 2025</em></p>
+        </footer>
+    </main>
+</body>
+</html>

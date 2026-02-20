@@ -1,0 +1,77 @@
+/**
+ * FILENAME: Rose-Indigo-Rounded-Playful.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 🎨 VISUAL SUMMARY:
+ * Playful and vibrant palette combining warm Rose tones with cool Indigo accents.
+ * Conveys creativity, energy, and friendliness.
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Children's services
+ * - Playful brands
+ * - Creative agencies
+ * - Lifestyle and entertainment
+ * - Food and beverage
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+:root {
+  /* BACKGROUNDS (RGB) */
+  --color-background: 255 251 253;
+  --color-background-secondary: 251 242 245;
+  --color-background-tertiary: 244 238 244;
+
+  /* TEXT COLORS (RGB) */
+  --color-foreground: 88 28 135;
+  --color-foreground-muted: 71 85 105;
+  --color-foreground-subtle: 148 163 184;
+
+  /* PRIMARY BRANDING (Rose) */
+  --color-primary: 244 63 94;
+  --color-primary-foreground: 255 255 255;
+  --color-primary-hover: 225 29 72;
+  --color-primary-active: 190 18 60;
+
+  /* SECONDARY / ACCENTS (Indigo) */
+  --color-secondary: 99 102 241;
+  --color-secondary-foreground: 255 255 255;
+  --color-secondary-hover: 79 70 229;
+  --color-accent: 251 146 60;
+  --color-accent-hover: 249 115 22;
+
+  /* UI ELEMENTS */
+  --color-border: 251 207 232;
+  --color-border-light: 255 241 242;
+  --color-border-focus: 244 63 94;
+
+  /* SURFACE */
+  --color-surface: 255 255 255;
+  --color-surface-hover: 255 241 242;
+  --color-surface-muted: 253 242 248;
+  --color-surface-variant: 251 242 245;
+
+  /* CARD */
+  --color-card: 255 255 255;
+  --color-card-foreground: 88 28 135;
+
+  /* MUTED */
+  --color-muted: 251 242 245;
+  --color-muted-foreground: 136 58 93;
+
+  /* SEMANTIC */
+  --color-success: 34 197 94;
+  --color-success-background: 220 252 231;
+  --color-warning: 234 179 8;
+  --color-warning-background: 254 249 195;
+  --color-error: 239 68 68;
+  --color-error-background: 254 226 226;
+  --color-info: 99 102 241;
+  --color-info-background: 237 233 254;
+
+  /* FONTS */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-ui: 'Outfit', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

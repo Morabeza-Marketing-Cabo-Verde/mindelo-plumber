@@ -1,0 +1,120 @@
+
+ * FILENAME: Void-MatrixGreen-Orbitron-JetBrains-Cyberpunk.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ * 
+ * 🎨 VISUAL SUMMARY:
+ * A gritty, high-tech noir palette. The background is a "Blue-Void" Black (#0A0A0F) 
+ * that serves as a canvas for Electric Neon Green (#00FF88) HUD elements. 
+ * Interactive states utilize Hot Magenta (#FF00FF) and Cyan (#00D4FF) to simulate 
+ * chromatic aberration and signal data corruption.
+ *
+ * 🔤 TYPOGRAPHY:
+ * - Headlines: Orbitron (Geometric, robotic, futuristic)
+ * - Body: JetBrains Mono (Terminal style, code-centric, precise)
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Cybersecurity & Hacking firms
+ * - AI & Machine Learning labs
+ * - Hard Science Fiction Portfolios
+ * - Nightclubs & Kinetic Events
+ * - Web3 / Underground Tech
+ *
+ * 🏷️ VIBE KEYWORDS:
+ * Dystopian, Hacked, Matrix, HUD, Terminal, Reactive, Volatile.
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* 1. LOAD LOCAL FONTS */
+@font-face {
+  font-family: 'Orbitron';
+  src: url('/fonts/Orbitron-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  src: url('/fonts/JetBrainsMono-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  /* ═════════════════════════════════════════════════════
+   * 1. BACKGROUNDS
+   * ═════════════════════════════════════════════════════ */
+  --color-background: 10 10 15;              /* #0A0A0F - Deep Void Black */
+  --color-background-secondary: 18 18 26;    /* Dark Purple-Black for cards */
+  --color-background-tertiary: 28 28 46;     /* Elevated HUD panels */
+
+  /* ═════════════════════════════════════════════════════
+   * 2. TEXT COLORS (Matrix Inspired)
+   * ═════════════════════════════════════════════════════ */
+  --color-foreground: 224 224 224;           /* Soft Silver (Primary Text) */
+  --color-foreground-muted: 107 114 128;     /* Dim Metal gray */
+  --color-foreground-subtle: 55 65 81;       /* Deep slate for timestamps */
+
+  /* ═════════════════════════════════════════════════════
+   * 3. PRIMARY BRANDING (Electric Matrix Green)
+   * ═════════════════════════════════════════════════════ */
+  --color-primary: 0 255 136;                /* #00FF88 - Neon Green */
+  --color-primary-foreground: 0 0 0;         /* Black text on neon green */
+  --color-primary-hover: 50 255 170;         /* Glowing/Brighter green */
+  --color-primary-active: 0 200 100;         /* Deep digital green */
+
+  /* ═════════════════════════════════════════════════════
+   * 4. SECONDARY / ACCENTS (Chromatic Aberration)
+   * ═════════════════════════════════════════════════════ */
+  --color-secondary: 255 0 255;              /* #FF00FF - Glitch Magenta */
+  --color-secondary-foreground: 255 255 255;
+  --color-secondary-hover: 255 80 255;       
+  --color-accent: 0 212 255;                 /* #00D4FF - Electric Cyan */
+  --color-accent-hover: 80 230 255;
+
+  /* ═════════════════════════════════════════════════════
+   * 5. UI ELEMENTS (Technical HUD)
+   * ═════════════════════════════════════════════════════ */
+  --color-border: 42 42 58;                  /* Dull purple-border */
+  --color-border-light: 60 60 85;            /* Active border */
+  --color-border-focus: 0 255 136;           /* Green focus glow */
+
+  /* ═════════════════════════════════════════════════════
+   * 6. SURFACE COLORS (Terminal Aesthetic)
+   * ═════════════════════════════════════════════════════ */
+  --color-surface: 10 10 15;                 /* Deep Terminal BG */
+  --color-surface-hover: 15 15 25; 
+  --color-surface-muted: 5 5 10;
+  --color-surface-variant: 30 30 45;
+
+  /* ═════════════════════════════════════════════════════
+   * 7. CARD COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-card: 18 18 26;                    /* Submerged Purple-Black */
+  --color-card-foreground: 224 224 224;      
+
+  /* ═════════════════════════════════════════════════════
+   * 8. MUTED COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-muted: 28 28 46;                   
+  --color-muted-foreground: 100 116 139;
+
+  /* ═════════════════════════════════════════════════════
+   * 9. SEMANTIC COLORS (Volatile / Signal)
+   * ═════════════════════════════════════════════════════ */
+  --color-success: 0 255 136;                /* Primary green is success */
+  --color-success-background: 0 40 25;
+  --color-warning: 255 170 0;                /* Amber Alert */
+  --color-warning-background: 45 30 0;
+  --color-error: 255 51 102;                 /* #FF3366 - Data Corruption Red */
+  --color-error-background: 50 10 20;
+  --color-info: 0 212 255;                   /* Information Cyan */
+  --color-info-background: 0 30 45;
+
+  /* ═════════════════════════════════════════════════════
+   * 10. FONTS
+   * ═════════════════════════════════════════════════════ */
+  --font-heading: 'Orbitron', monospace;
+  --font-body: 'JetBrains Mono', monospace;
+  --font-ui: 'JetBrains Mono', monospace;
+  --font-mono: 'JetBrains Mono', monospace;
+}
+```

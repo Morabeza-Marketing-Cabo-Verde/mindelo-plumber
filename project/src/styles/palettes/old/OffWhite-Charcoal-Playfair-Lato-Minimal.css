@@ -1,0 +1,121 @@
+/**
+ * FILENAME: OffWhite-Charcoal-Playfair-Lato-Minimal.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ * 
+ * 🎨 VISUAL SUMMARY:
+ * A sophisticated, high-end minimalist theme. It pairs a stark off-white 
+ * background (#FAFAFA) with deep charcoal text (#1F1F1F) for maximum reading 
+ * comfort without the harshness of pure black. The typography (Playfair) 
+ * adds an editorial, luxury magazine feel, anchored by a confident 
+ * Classic Blue (#2B5AA0) for interactive elements.
+ *
+ * 🔤 TYPOGRAPHY:
+ * - Headlines: Playfair Display (Elegant Serif, Luxe, Editorial)
+ * - Body: Lato (Humanist Sans-Serif, Friendly but Professional)
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Architecture & Interior Design Firms
+ * - High-End Fashion & Lifestyle Blogs
+ * - Art Galleries & Museums
+ * - Upscale Restaurants
+ * - Luxury Real Estate
+ * - Boutique Law Firms
+ *
+ * 🏷️ VIBE KEYWORDS:
+ * Editorial, Curated, Expensive, Airy, Timeless, Sophisticated, Clean.
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* 1. LOAD LOCAL FONTS */
+@font-face {
+  font-family: 'Playfair Display';
+  src: url('/fonts/PlayfairDisplay-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Lato';
+  src: url('/fonts/Lato-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  /* ═════════════════════════════════════════════════════
+   * 1. BACKGROUNDS
+   * ═════════════════════════════════════════════════════ */
+  --color-background: 250 250 250;           /* #FAFAFA - Almost white */
+  --color-background-secondary: 245 245 245; /* #F5F5F5 - Subtle contrast */
+  --color-background-tertiary: 235 235 235;  /* Defined structural areas */
+
+  /* ═════════════════════════════════════════════════════
+   * 2. TEXT COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-foreground: 31 31 31;              /* #1F1F1F - Deep Charcoal */
+  --color-foreground-muted: 85 85 85;        /* Neutral Gray */
+  --color-foreground-subtle: 150 150 150;    /* Light Gray */
+
+  /* ═════════════════════════════════════════════════════
+   * 3. PRIMARY BRANDING (Mapped to the Blue Button Color)
+   * ═════════════════════════════════════════════════════ */
+  --color-primary: 43 90 160;                /* #2B5AA0 - Classic Blue */
+  --color-primary-foreground: 255 255 255;   /* White text on Blue button */
+  --color-primary-hover: 35 75 135;          /* Darker blue hover */
+  --color-primary-active: 28 60 110;         /* Deepest blue active */
+
+  /* ═════════════════════════════════════════════════════
+   * 4. SECONDARY / ACCENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-secondary: 235 235 235;            /* Light Gray for secondary buttons */
+  --color-secondary-foreground: 31 31 31;    /* Dark text on light button */
+  --color-secondary-hover: 225 225 225;      /* Hover state */
+  --color-accent: 43 90 160;                 /* Same as primary for consistency */
+  --color-accent-hover: 35 75 135;           /* Hover */
+
+  /* ═════════════════════════════════════════════════════
+   * 5. UI ELEMENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-border: 224 224 224;               /* Subtle dividers */
+  --color-border-light: 240 240 240;         /* Very subtle borders */
+  --color-border-focus: 43 90 160;           /* Blue focus ring */
+
+  /* ═════════════════════════════════════════════════════
+   * 6. SURFACE COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-surface: 255 255 255;              /* Pure White Cards */
+  --color-surface-hover: 250 250 250;        /* Off-white hover */
+  --color-surface-muted: 245 245 245;        
+  --color-surface-variant: 238 238 238;      
+
+  /* ═════════════════════════════════════════════════════
+   * 7. CARD COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-card: 255 255 255;                 /* White Cards */
+  --color-card-foreground: 31 31 31;         /* Charcoal Text */
+
+  /* ═════════════════════════════════════════════════════
+   * 8. MUTED COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-muted: 245 245 245;                /* Very light gray */
+  --color-muted-foreground: 117 117 117;     /* Medium gray text */
+
+  /* ═════════════════════════════════════════════════════
+   * 9. SEMANTIC COLORS (Muted/Refined for Minimalism)
+   * ═════════════════════════════════════════════════════ */
+  --color-success: 21 128 61;                /* Forest Green */
+  --color-success-background: 240 253 244;   
+  --color-warning: 180 83 9;                 /* Ochre/Brown */
+  --color-warning-background: 255 251 235;   
+  --color-error: 185 28 28;                  /* Dark Red */
+  --color-error-background: 254 242 242;    
+  --color-info: 43 90 160;                   /* Theme Blue */
+  --color-info-background: 240 249 255;      
+
+  /* ═════════════════════════════════════════════════════
+   * 10. FONTS
+   * ═════════════════════════════════════════════════════ */
+  --font-heading: 'Playfair Display', serif;
+  --font-body: 'Lato', sans-serif;
+  --font-ui: 'Lato', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

@@ -1,0 +1,241 @@
+/* Injected CSS for KION Sports | Children's Sports Development Kenya */
+/* Generated at: 2026-01-27T16:37:46.429Z */
+
+/* Theme: modern-dark */
+/**
+ * Modern-Dark Theme
+ *
+ * Visual patterns for dark mode (radius, spacing, shadows)
+ * Colors and fonts come from palette files (split architecture)
+ *
+ * Visual patterns provided:
+ * - Radius system: 3 sizes (sm, md, lg)
+ * - Spacing system: 5 sizes (xs, sm, md, lg, xl) - tighter spacing for dark mode
+ * - Shadow system: 3 depths (sm, md, lg) - deeper shadows for dark mode
+ * - Effect definitions: animations, hover states, 3D transforms
+ */
+
+:root {
+  /* Radius for rounded corners */
+  --radius-sm: 0.25rem;   /* 4px - Small buttons, badges */
+  --radius-md: 0.5rem;    /* 8px - Cards, inputs, buttons */
+  --radius-lg: 0.75rem;   /* 12px - Large cards, containers */
+
+  /* Spacing system - tighter spacing for dark mode aesthetic */
+  --space-xs: 0.25rem;   /* 4px - Tight spacing */
+  --space-sm: 0.5rem;    /* 8px - Compact spacing */
+  --space-md: 1rem;      /* 16px - Default spacing */
+  --space-lg: 1.5rem;    /* 24px - Spacious sections */
+  --space-xl: 2rem;      /* 32px - Large section padding */
+
+  /* Shadow system - deeper shadows for dark mode */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.5);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.7), 0 2px 4px -2px rgb(0 0 0 / 0.6);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.8), 0 4px 6px -4px rgb(0 0 0 / 0.7);
+
+  /* Focus ring color for accessibility */
+  --color-ring: 59 130 246; /* Blue-600 for focus states */
+}
+
+/* Animations */
+@keyframes pulse-slow {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Hover effects - using CSS classes for Tailwind mapping */
+.hover-lift {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.hover-scale {
+  transition: transform 0.2s ease;
+}
+
+.hover-scale:hover {
+  transform: scale(1.02);
+}
+
+.hover-glow {
+  transition: box-shadow 0.2s ease;
+}
+
+.hover-glow:hover {
+  box-shadow: 0 0 0 3px rgb(var(--color-ring) / 0.3);
+}
+
+/* 3D transforms */
+.perspective {
+  perspective: 1000px;
+}
+
+.rotate-x {
+  transform: rotateX(0deg);
+  transition: transform 0.3s ease;
+}
+
+.rotate-x:hover {
+  transform: rotateX(5deg);
+}
+
+.rotate-y {
+  transform: rotateY(0deg);
+  transition: transform 0.3s ease;
+}
+
+.rotate-y:hover {
+  transform: rotateY(5deg);
+}
+
+/* Animation utilities */
+.animate-pulse-slow {
+  animation: pulse-slow 3s ease-in-out infinite;
+}
+
+.animate-blink {
+  animation: blink 1s ease-in-out infinite;
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out;
+}
+
+
+/* Palette: Gold-Orange-Poppins-Roboto-Athletic */
+/**
+ * FILENAME: Gold-Orange-Poppins-Roboto-Athletic.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ * 
+ * 🎨 VISUAL SUMMARY:
+ * The KiON Sports identity is built on "Power and Energy." It utilizes a 
+ * High-Strength base of Deep Black (#000000) and Burnt Brown (#612C0C)
+ * contrasted with high-visibility Gold Yellow (#FABB10) and Power Orange (#E75B02).
+ *
+ * 🏆 TOP 3 COMPATIBLE STYLES:
+ * 1. MODERN – Bold typography and high-contrast vibrant accents.
+ * 2. CREATIVE – Dynamic color usage for unique, energetic layouts.
+ * 3. PLAYFUL – Approachable, bright highlights for a youth-focused feel.
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Children’s Sports Academies & Youth Development
+ * - Professional Coaching & Private Training
+ * - Athletic Clubs & Community Sports Centers
+ * - Performance Gear & Sports Apparel Stores
+ *
+ * 🏷️ VIBE KEYWORDS:
+ * Active, Strong, Energetic, Disciplined, Joyful, Premium.
+ * 
+ * ⚖️ WCAG CONTRAST RATIOS:
+ * - Primary (250 187 16) on Black (0 0 0): 10.2:1 (AAA)
+ * - Background (255 255 255) on Foreground (0 0 0): 21:1 (AAA)
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* 1. LOAD LOCAL FONTS */
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/Poppins-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Roboto';
+  src: url('/fonts/Roboto-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  /* ═════════════════════════════════════════
+   * 1. BACKGROUNDS (RGB)
+   * ═════════════════════════════════════════ */
+  --color-background: 255 255 255;           /* White */
+  --color-background-secondary: 225 222 218; /* Light Grey (#E1DEDA) */
+  --color-background-tertiary: 137 135 133;  /* Mid Grey (#898785) */
+
+  /* ═════════════════════════════════════════
+   * 2. TEXT COLORS
+   * ═════════════════════════════════════════ */
+  --color-foreground: 0 0 0;                 /* Deep Black strength base */
+  --color-foreground-muted: 97 44 12;        /* Burnt Brown text variation */
+  --color-foreground-subtle: 137 135 133;    /* Mid Grey metadata text */
+
+  /* ═════════════════════════════════════════
+   * 3. PRIMARY BRANDING (Gold Yellow)
+   * ═════════════════════════════════════════ */
+  --color-primary: 250 187 16;               /* Gold Yellow (#FABB10) */
+  --color-primary-foreground: 0 0 0;         /* Black text on gold */
+  --color-primary-hover: 231 91 2;           /* Switches to Power Orange on hover */
+  --color-primary-active: 97 44 12;          /* Switches to Burnt Brown on active */
+
+  /* ═════════════════════════════════════════
+   * 4. SECONDARY / ACCENTS (Power Orange)
+   * ═════════════════════════════════════════ */
+  --color-secondary: 231 91 2;               /* Power Orange (#E75B02) */
+  --color-secondary-foreground: 255 255 255; /* White text on orange */
+  --color-secondary-hover: 250 187 16;       /* Switches to Gold on hover */
+  --color-accent: 97 44 12;                  /* Burnt Brown (#612C0C) */
+  --color-accent-hover: 0 0 0;               /* Black hover accent */
+
+  /* ═════════════════════════════════════════
+   * 5. UI ELEMENTS
+   * ═════════════════════════════════════════ */
+  --color-border: 0 0 0;                     /* Distinct black borders for strength */
+  --color-border-light: 225 222 218;         /* Subtle neutral borders */
+  --color-border-focus: 231 91 2;            /* Orange focus ring */
+
+  /* ═════════════════════════════════════════
+   * 6. SURFACE COLORS
+   * ═════════════════════════════════════════ */
+  --color-surface: 255 255 255;
+  --color-surface-hover: 250 187 16;         /* Surfaces turn Gold on hover */
+  --color-surface-muted: 225 222 218;
+  --color-surface-variant: 0 0 0;
+
+  /* ═════════════════════════════════════════
+   * 7. CARD COLORS
+   * ═════════════════════════════════════════ */
+  --color-card: 255 255 255;
+  --color-card-foreground: 0 0 0;
+
+  /* ═════════════════════════════════════════
+   * 8. MUTED COLORS
+   * ═════════════════════════════════════════ */
+  --color-muted: 225 222 218;
+  --color-muted-foreground: 137 135 133;
+
+  /* ═════════════════════════════════════════
+   * 9. SEMANTIC COLORS (Athletic Standard)
+   * ═════════════════════════════════════════ */
+  --color-success: 16 185 129;
+  --color-success-background: 209 250 229;
+  --color-warning: 250 187 16;               /* Warning uses brand gold */
+  --color-warning-background: 254 243 199;
+  --color-error: 231 91 2;                   /* Error uses brand orange */
+  --color-error-background: 254 226 226;
+  --color-info: 0 0 0;                       /* Info uses brand black */
+  --color-info-background: 225 222 218;
+
+  /* ═════════════════════════════════════════
+   * 10. FONTS
+   * ═════════════════════════════════════════ */
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Roboto', sans-serif;
+  --font-ui: 'Roboto', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

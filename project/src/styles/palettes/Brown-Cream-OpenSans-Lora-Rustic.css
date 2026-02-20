@@ -1,0 +1,76 @@
+/**
+ * FILENAME: Brown-Cream-OpenSans-Lora-Rustic.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 🎨 VISUAL SUMMARY:
+ * Warm and inviting palette using Brown and Cream tones.
+ * Conveys craftsmanship, tradition, and personal touch.
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Craftsmen & Artisans
+ * - Woodworking Services
+ * - Restoration Services
+ * - Custom Furniture Makers
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+:root {
+  /* BACKGROUNDS (RGB) */
+  --color-background: 254 252 237;
+  --color-background-secondary: 250 245 235;
+  --color-background-tertiary: 245 235 220;
+
+  /* TEXT COLORS (RGB) */
+  --color-foreground: 82 59 38;
+  --color-foreground-muted: 120 113 108;
+  --color-foreground-subtle: 168 162 158;
+
+  /* PRIMARY BRANDING (Warm Brown) */
+  --color-primary: 141 80 43;
+  --color-primary-foreground: 255 255 255;
+  --color-primary-hover: 113 64 32;
+  --color-primary-active: 82 45 21;
+
+  /* SECONDARY / ACCENTS (Cream) */
+  --color-secondary: 245 245 220;
+  --color-secondary-foreground: 82 59 38;
+  --color-secondary-hover: 235 235 210;
+  --color-accent: 194 65 12;
+  --color-accent-hover: 217 119 6;
+
+  /* UI ELEMENTS */
+  --color-border: 225 219 210;
+  --color-border-light: 250 245 235;
+  --color-border-focus: 141 80 43;
+
+  /* SURFACE */
+  --color-surface: 254 252 237;
+  --color-surface-hover: 250 245 235;
+  --color-surface-muted: 250 245 235;
+  --color-surface-variant: 245 235 220;
+
+  /* CARD */
+  --color-card: 255 255 255;
+  --color-card-foreground: 82 59 38;
+
+  /* MUTED */
+  --color-muted: 250 245 235;
+  --color-muted-foreground: 120 113 108;
+
+  /* SEMANTIC */
+  --color-success: 16 185 129;
+  --color-success-background: 209 250 229;
+  --color-warning: 245 158 11;
+  --color-warning-background: 254 243 199;
+  --color-error: 239 68 68;
+  --color-error-background: 254 226 226;
+  --color-info: 59 130 246;
+  --color-info-background: 219 234 254;
+
+  /* FONTS */
+  --font-heading: 'Lora', serif;
+  --font-body: 'Open Sans', sans-serif;
+  --font-ui: 'Open Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

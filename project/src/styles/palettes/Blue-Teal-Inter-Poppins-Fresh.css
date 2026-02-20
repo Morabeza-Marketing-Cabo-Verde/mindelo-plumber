@@ -1,0 +1,76 @@
+/**
+ * FILENAME: Blue-Teal-Inter-Poppins-Fresh.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 🎨 VISUAL SUMMARY:
+ * Fresh and trustworthy palette using Blue and Teal.
+ * Conveys cleanliness, professionalism, and reliability.
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Cleaning Services (residential/commercial)
+ * - Laundry & Dry Cleaning
+ * - Maid Services
+ * - Sanitization Services
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+:root {
+  /* BACKGROUNDS (RGB) */
+  --color-background: 255 255 255;
+  --color-background-secondary: 240 249 255;
+  --color-background-tertiary: 224 242 254;
+
+  /* TEXT COLORS (RGB) */
+  --color-foreground: 30 58 138;
+  --color-foreground-muted: 71 85 105;
+  --color-foreground-subtle: 148 163 184;
+
+  /* PRIMARY BRANDING (Teal) */
+  --color-primary: 20 184 166;
+  --color-primary-foreground: 255 255 255;
+  --color-primary-hover: 15 118 110;
+  --color-primary-active: 13 148 136;
+
+  /* SECONDARY / ACCENTS (Blue) */
+  --color-secondary: 59 130 246;
+  --color-secondary-foreground: 255 255 255;
+  --color-secondary-hover: 37 99 235;
+  --color-accent: 6 182 212;
+  --color-accent-hover: 8 145 178;
+
+  /* UI ELEMENTS */
+  --color-border: 203 213 225;
+  --color-border-light: 241 245 249;
+  --color-border-focus: 20 184 166;
+
+  /* SURFACE */
+  --color-surface: 255 255 255;
+  --color-surface-hover: 240 249 255;
+  --color-surface-muted: 241 245 249;
+  --color-surface-variant: 224 242 254;
+
+  /* CARD */
+  --color-card: 255 255 255;
+  --color-card-foreground: 30 58 138;
+
+  /* MUTED */
+  --color-muted: 241 245 249;
+  --color-muted-foreground: 100 116 139;
+
+  /* SEMANTIC */
+  --color-success: 16 185 129;
+  --color-success-background: 209 250 229;
+  --color-warning: 245 158 11;
+  --color-warning-background: 254 243 199;
+  --color-error: 239 68 68;
+  --color-error-background: 254 226 226;
+  --color-info: 59 130 246;
+  --color-info-background: 219 234 254;
+
+  /* FONTS */
+  --font-heading: 'Inter', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+  --font-ui: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

@@ -1,0 +1,47 @@
+{
+  "version": "1.0.0",
+  "templates": {
+    "HomeV1": {
+      "compatibleLayouts": ["Set1", "Set2", "Set3"],
+      "recommendedLayout": "Set1",
+      "reason": "HomeV1 works with all layouts - minimal default"
+    },
+    "HomeV2": {
+      "compatibleLayouts": ["Set2", "Set3"],
+      "recommendedLayout": "Set2",
+      "reason": "HomeV2 requires CTAs and social proof - Set2 provides both"
+    },
+    "HomeV3": {
+      "compatibleLayouts": ["Set3"],
+      "recommendedLayout": "Set3",
+      "reason": "HomeV3 requires full-width design - only Set3 compatible"
+    }
+  },
+  "layouts": {
+    "Set1": {
+      "name": "Minimal Navigation",
+      "header": "HeaderV1",
+      "footer": "FooterV1",
+      "characteristics": "Clean, focused, minimal navigation",
+      "bestFor": ["HomeV1", "About", "Contact"],
+      "notFor": ["HomeV3"]
+    },
+    "Set2": {
+      "name": "Conversion-Focused",
+      "header": "HeaderV2",
+      "footer": "FooterV2",
+      "characteristics": "Enhanced CTAs, contact info, grid footer",
+      "bestFor": ["HomeV1", "HomeV2", "Services", "Contact"],
+      "notFor": []
+    },
+    "Set3": {
+      "name": "Brand-Building",
+      "header": "HeaderV3",
+      "footer": "FooterV3",
+      "characteristics": "Full-width design, social proof, newsletter",
+      "bestFor": ["HomeV2", "HomeV3", "Marketing"],
+      "notFor": []
+    }
+  },
+  "defaultLayout": "Set1"
+}

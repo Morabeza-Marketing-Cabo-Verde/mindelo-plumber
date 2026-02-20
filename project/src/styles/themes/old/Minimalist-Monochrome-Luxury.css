@@ -1,0 +1,649 @@
+/**
+ * FILENAME: Minimalist-Monochrome-Luxury-claude.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ * 
+ * 📐 VISUAL SUMMARY:
+ * "Fashion Editorial meets Brutalist Architecture."
+ * A stark, high-contrast theme that relies on heavy black lines, 
+ * zero rounded corners, and oversized serif typography to create impact.
+ * It rejects "friendly" UI (rounded buttons, drop shadows) in favor of 
+ * authority and elegance.
+ *
+ * 🛠️ SHAPE & STRUCTURE:
+ * - Corners: 0px (Absolute Sharpness)
+ * - Spacing: Generous & Architectural (96px+ between sections)
+ * - Depth: Flat (Thick borders, no shadows)
+ * - Lines: Primary visual element (hairline to ultra-thick)
+ *
+ * 🎬 MOTION PHILOSOPHY:
+ * - Interaction: Color Inversion on hover
+ * - Speed: Instant (100ms maximum, no easing)
+ * - Feel: Sharp, decisive, no bouncing
+ *
+ * 🏢 BEST SUITED FOR:
+ * - Luxury Fashion & Jewelry
+ * - Architecture Firms
+ * - Art Galleries & Museums
+ * - Editorial / Magazines
+ * - High-End Professional Services
+ *
+ * 🏷️ VIBE KEYWORDS:
+ * Austere, Authoritative, Timeless, Editorial, Intellectual,
+ * Dramatic, Refined, Stark, Confident, Uncompromising.
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+:root {
+  /* ═════════════════════════════════════════════════════════════════════════
+   * 1. BORDER RADIUS - Zero Tolerance (Sharp Corners Only)
+   * ═════════════════════════════════════════════════════════════════════════ */
+  --radius-sm: 0px;
+  --radius: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --radius-2xl: 0px;
+  --radius-3xl: 0px;
+  --radius-full: 0px;
+
+  /* ═════════════════════════════════════════════════════════════════════════
+   * 2. SHADOWS - None (Flat Design, Depth via Lines)
+   * ═════════════════════════════════════════════════════════════════════════ */
+  --shadow-none: none;
+  --shadow-sm: none;
+  --shadow-base: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+  --shadow-xl: none;
+  --shadow-2xl: none;
+  --shadow-inner: none;
+
+  /* ═════════════════════════════════════════════════════════════════════════
+   * 3. BORDER WIDTHS - Line-Based Visual System
+   * ═════════════════════════════════════════════════════════════════════════ */
+  --border-width-hairline: 1px;
+  --border-width-thin: 1px;
+  --border-width-medium: 2px;
+  --border-width-thick: 4px;
+  --border-width-ultra: 8px;
+
+  /* ═════════════════════════════════════════════════════════════════════════
+   * 4. SPACING SCALE - Generous & Architectural
+   * ═════════════════════════════════════════════════════════════════════════ */
+  --spacing-0: 0px;
+  --spacing-px: 1px;
+  --spacing-1: 0.25rem;   /* 4px */
+  --spacing-2: 0.5rem;    /* 8px */
+  --spacing-3: 0.75rem;   /* 12px */
+  --spacing-4: 1rem;      /* 16px */
+  --spacing-5: 1.25rem;   /* 20px */
+  --spacing-6: 1.5rem;    /* 24px */
+  --spacing-8: 2rem;      /* 32px */
+  --spacing-10: 2.5rem;   /* 40px */
+  --spacing-12: 3rem;     /* 48px */
+  --spacing-16: 4rem;     /* 64px */
+  --spacing-20: 5rem;     /* 80px */
+  --spacing-24: 6rem;     /* 96px */
+  --spacing-32: 8rem;     /* 128px */
+  --spacing-40: 10rem;    /* 160px */
+  --spacing-48: 12rem;    /* 192px */
+
+  /* ═════════════════════════════════════════════════════════════════════════
+   * 5. TRANSITIONS - Instant & Minimal (100ms max)
+   * ═════════════════════════════════════════════════════════════════════════ */
+  --transition-instant: 0ms ease-out;
+  --transition-fast: 100ms ease-out;
+  --transition-normal: 300ms ease-out;
+  --transition-slow: 500ms ease-out;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   GLOBAL RESET - Sharp Corners Everywhere
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+* {
+  border-radius: 0px !important;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: rgb(var(--color-background));
+  color: rgb(var(--color-foreground));
+  font-family: var(--font-body);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   GLOBAL TEXTURES & PATTERNS
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+/* Global Horizontal Line Pattern */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 1px,
+    rgba(0, 0, 0, 0.015) 1px,
+    rgba(0, 0, 0, 0.015) 2px
+  );
+  background-size: 100% 4px;
+  z-index: -1;
+}
+
+/* Global Noise Texture (Paper-like) */
+body::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+  opacity: 0.02;
+  z-index: -1;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   TYPOGRAPHY
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  color: rgb(var(--color-foreground));
+  margin-bottom: var(--spacing-6);
+}
+
+h1 {
+  font-size: clamp(2rem, 8vw, 8rem);
+  letter-spacing: -0.05em;
+}
+
+h2 {
+  font-size: clamp(1.75rem, 6vw, 4.5rem);
+  letter-spacing: -0.025em;
+}
+
+h3 {
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  letter-spacing: -0.025em;
+}
+
+h4 {
+  font-size: 2rem;
+}
+
+h5 {
+  font-size: 1.5rem;
+}
+
+h6 {
+  font-size: 1.25rem;
+}
+
+p {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.75;
+  color: rgb(var(--color-foreground));
+  margin-bottom: var(--spacing-6);
+}
+
+small, .text-sm {
+  font-size: 0.875rem;
+  letter-spacing: 0.1em;
+}
+
+code, pre {
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+}
+
+pre {
+  background-color: rgb(var(--color-muted));
+  border: 1px solid rgb(var(--color-border-light));
+  padding: var(--spacing-6);
+  overflow-x: auto;
+  margin-bottom: var(--spacing-6);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   LINKS & INTERACTIVE TEXT
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+a {
+  color: rgb(var(--color-foreground));
+  text-decoration: none;
+  transition: border-bottom var(--transition-fast);
+}
+
+a:hover {
+  border-bottom: 2px solid rgb(var(--color-foreground));
+}
+
+a:focus-visible {
+  outline: 3px solid rgb(var(--color-border-focus));
+  outline-offset: 2px;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   BUTTONS - Color Inversion on Hover
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+  border: none;
+  border-radius: 0px;
+  transition: all var(--transition-fast);
+}
+
+/* PRIMARY BUTTON - Black bg, white text, invert on hover */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1rem 2rem;
+  background-color: rgb(var(--color-foreground));
+  color: rgb(var(--color-primary-foreground));
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border: 2px solid rgb(var(--color-foreground));
+}
+
+.btn-primary:hover {
+  background-color: rgb(var(--color-background));
+  color: rgb(var(--color-foreground));
+  border: 2px solid rgb(var(--color-foreground));
+}
+
+.btn-primary:focus-visible {
+  outline: 3px solid rgb(var(--color-border-focus));
+  outline-offset: 3px;
+}
+
+/* SECONDARY BUTTON - Outline, invert on hover */
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 1rem 2rem;
+  background-color: transparent;
+  color: rgb(var(--color-foreground));
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  border: 2px solid rgb(var(--color-foreground));
+}
+
+.btn-secondary:hover {
+  background-color: rgb(var(--color-foreground));
+  color: rgb(var(--color-background));
+}
+
+.btn-secondary:focus-visible {
+  outline: 3px solid rgb(var(--color-border-focus));
+  outline-offset: 3px;
+}
+
+/* GHOST BUTTON - Text only */
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background-color: transparent;
+  color: rgb(var(--color-foreground));
+  font-weight: 500;
+  border: none;
+}
+
+.btn-ghost:hover {
+  text-decoration: underline;
+}
+
+.btn-ghost:focus-visible {
+  outline: 3px solid rgb(var(--color-border-focus));
+  outline-offset: 2px;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   INPUTS & FORMS - Bottom Border Only
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+input,
+textarea {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  padding: 0.75rem 0;
+  background-color: transparent;
+  color: rgb(var(--color-foreground));
+  border: none;
+  border-bottom: 2px solid rgb(var(--color-border));
+  transition: border-width var(--transition-fast);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgb(var(--color-foreground-muted));
+  font-style: italic;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-bottom: 4px solid rgb(var(--color-border));
+}
+
+input:focus-visible,
+textarea:focus-visible {
+  border-bottom: 4px solid rgb(var(--color-border));
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   CARDS & CONTAINERS
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+.card {
+  background-color: rgb(var(--color-card));
+  border: 1px solid rgb(var(--color-border));
+  padding: var(--spacing-6);
+  transition: all var(--transition-fast);
+}
+
+.card:hover {
+  background-color: rgb(var(--color-foreground));
+  color: rgb(var(--color-background));
+  border-color: rgb(var(--color-foreground));
+}
+
+.card-inverted {
+  background-color: rgb(var(--color-foreground));
+  color: rgb(var(--color-background));
+  border: none;
+  padding: var(--spacing-6);
+}
+
+.card-inverted:hover {
+  background-color: rgb(var(--color-background));
+  color: rgb(var(--color-foreground));
+  border: 2px solid rgb(var(--color-foreground));
+}
+
+.card-borderless {
+  background-color: transparent;
+  border: none;
+  padding: var(--spacing-6);
+  border-top: 4px solid rgb(var(--color-border));
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   BORDERS & DIVIDERS - Heavy Lines
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+hr {
+  border: none;
+  border-top: 4px solid rgb(var(--color-border));
+  margin: var(--spacing-24) 0;
+}
+
+.border-hairline {
+  border: 1px solid rgb(var(--color-border));
+}
+
+.border-thin {
+  border: 1px solid rgb(var(--color-border));
+}
+
+.border-medium {
+  border: 2px solid rgb(var(--color-border));
+}
+
+.border-thick {
+  border: 4px solid rgb(var(--color-border));
+}
+
+.border-ultra {
+  border: 8px solid rgb(var(--color-border));
+}
+
+.border-light {
+  border: 1px solid rgb(var(--color-border-light));
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   SECTIONS & LAYOUTS
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+.section {
+  padding: var(--spacing-24) var(--spacing-6);
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: var(--spacing-32) var(--spacing-8);
+  }
+}
+
+@media (min-width: 1024px) {
+  .section {
+    padding: var(--spacing-40) var(--spacing-12);
+  }
+}
+
+.section-divider {
+  border-top: 4px solid rgb(var(--color-border));
+  margin: var(--spacing-24) 0;
+}
+
+.section-inverted {
+  background-color: rgb(var(--color-foreground));
+  color: rgb(var(--color-background));
+}
+
+.section-inverted::before {
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent,
+    transparent 1px,
+    rgba(255, 255, 255, 0.03) 1px,
+    rgba(255, 255, 255, 0.03) 2px
+  );
+  background-size: 4px 100%;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   IMAGES & FIGURES
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+figure {
+  margin: 0;
+}
+
+figure img {
+  border: 2px solid rgb(var(--color-border));
+  transition: all var(--transition-normal);
+}
+
+figure:hover img {
+  border: 4px solid rgb(var(--color-border));
+  transform: scale(1.05);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   LISTS & BLOCKQUOTES
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+ul, ol {
+  margin-left: var(--spacing-8);
+}
+
+li {
+  margin-bottom: var(--spacing-2);
+}
+
+blockquote {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-style: italic;
+  line-height: 1.3;
+  margin-left: var(--spacing-8);
+  padding-left: var(--spacing-8);
+  border-left: 4px solid rgb(var(--color-border));
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   BADGE / LABEL - "NOW AVAILABLE" Style
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+.badge {
+  display: inline-block;
+  border: 1px solid rgb(var(--color-border));
+  padding: var(--spacing-3) var(--spacing-4);
+  font-size: 0.75rem;
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  font-weight: 600;
+  margin-bottom: var(--spacing-6);
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   CONTAINER
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+.container {
+  width: 100%;
+  max-width: 72rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--spacing-6);
+  padding-right: var(--spacing-6);
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding-left: var(--spacing-8);
+    padding-right: var(--spacing-8);
+  }
+}
+
+@media (min-width: 1024px) {
+  .container {
+    padding-left: var(--spacing-12);
+    padding-right: var(--spacing-12);
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   RESPONSIVE DESIGN
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+@media (max-width: 768px) {
+  h1 {
+    font-size: 3.5rem;
+  }
+
+  h2 {
+    font-size: 2rem;
+  }
+
+  .section {
+    padding: var(--spacing-16) var(--spacing-4);
+  }
+
+  button, a, [role='button'] {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   ACCESSIBILITY
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: rgb(var(--color-foreground));
+  color: rgb(var(--color-background));
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+*:focus-visible {
+  outline: 3px solid rgb(var(--color-border-focus));
+  outline-offset: 2px;
+}
+
+/* Reduce motion preference */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   UTILITY CLASSES
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.mx-auto { margin-left: auto; margin-right: auto; }
+.my-auto { margin-top: auto; margin-bottom: auto; }
+
+.flex { display: flex; }
+.grid { display: grid; }
+.inline { display: inline; }
+.block { display: block; }
+
+.w-full { width: 100%; }
+.h-full { height: 100%; }
+.h-screen { height: 100vh; }
+
+/* Drop Cap */
+.drop-cap::first-letter {
+  font-size: 3em;
+  font-weight: bold;
+  float: left;
+  line-height: 1;
+  padding-right: 0.5em;
+  margin-top: 0.1em;
+  border: 2px solid rgb(var(--color-border));
+  padding: 0.2em 0.4em;
+  margin-right: 0.2em;
+}

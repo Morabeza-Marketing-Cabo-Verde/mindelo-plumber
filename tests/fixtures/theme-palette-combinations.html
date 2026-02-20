@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Theme-Palette Compatibility Matrix</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      padding: 2rem;
+      background: #f5f5f5;
+      margin: 0;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 2rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .combination-card {
+      padding: 1.5rem;
+      border-radius: 0.5rem;
+      border: 2px solid;
+      background: var(--color-background, 255 255 255);
+      color: rgb(var(--color-foreground, 0 0 0));
+      transition: all 0.2s;
+    }
+
+    .combination-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    }
+
+    .combination-card h2 {
+      font-size: 1.25rem;
+      margin: 0 0 1rem 0;
+      font-weight: 600;
+    }
+
+    .color-demo {
+      padding: 0.75rem;
+      margin: 0.5rem 0;
+      border-radius: 0.25rem;
+      border: 1px solid var(--color-border, 200 200 200);
+    }
+
+    .color-demo.bg-primary {
+      background: rgb(var(--color-primary, 59 130 246));
+      color: rgb(var(--color-primary-foreground, 255 255 255));
+    }
+
+    .color-demo.bg-secondary {
+      background: rgb(var(--color-secondary, 168 85 247));
+      color: rgb(var(--color-secondary-foreground, 255 255 255));
+    }
+
+    .color-demo.bg-accent {
+      background: rgb(var(--color-accent, 236 72 153));
+      color: rgb(var(--color-accent-foreground, 255 255 255));
+    }
+
+    .color-demo.bg-muted {
+      background: rgb(var(--color-muted, 229 229 229));
+      color: rgb(var(--color-muted-foreground, 115 115 115));
+    }
+
+    .demo-label {
+      font-size: 0.875rem;
+      opacity: 0.8;
+      margin-bottom: 0.25rem;
+    }
+
+    /* ========================================
+       Modern-Dark Theme Combinations
+       ======================================== */
+
+    /* Modern-Dark + Gold-Orange Palette */
+    [data-theme="modern-dark"][data-palette="Gold-Orange-Poppins-Roboto-Athletic"] {
+      --color-primary: 250 187 16;
+      --color-primary-foreground: 0 0 0;
+      --color-secondary: 231 91 2;
+      --color-secondary-foreground: 255 255 255;
+      --color-accent: 97 44 12;
+      --color-accent-foreground: 255 255 255;
+      --color-background: 255 255 255;
+      --color-foreground: 0 0 0;
+      --color-muted: 225 222 218;
+      --color-muted-foreground: 137 135 133;
+      --color-border: 0 0 0;
+      --border-color: var(--color-border);
+    }
+
+    /* Modern-Dark + Blue-Teal Palette */
+    [data-theme="modern-dark"][data-palette="Blue-Teal-Inter-Playfair-Bold"] {
+      --color-primary: 59 130 246;
+      --color-primary-foreground: 255 255 255;
+      --color-secondary: 20 184 166;
+      --color-secondary-foreground: 255 255 255;
+      --color-accent: 139 92 246;
+      --color-accent-foreground: 255 255 255;
+      --color-background: 255 255 255;
+      --color-foreground: 15 23 42;
+      --color-muted: 241 245 249;
+      --color-muted-foreground: 100 116 139;
+      --color-border: 226 232 240;
+      --border-color: var(--color-border);
+    }
+
+    /* Modern-Dark + Green-Earth Palette */
+    [data-theme="modern-dark"][data-palette="Green-Earth-Poppins-OpenSans-Clean"] {
+      --color-primary: 34 197 94;
+      --color-primary-foreground: 255 255 255;
+      --color-secondary: 168 85 247;
+      --color-secondary-foreground: 255 255 255;
+      --color-accent: 234 179 8;
+      --color-accent-foreground: 255 255 255;
+      --color-background: 250 250 250;
+      --color-foreground: 20 20 20;
+      --color-muted: 229 231 235;
+      --color-muted-foreground: 115 115 115;
+      --color-border: 229 231 235;
+      --border-color: var(--color-border);
+    }
+
+    /* Modern-Dark + Purple-Pink Palette */
+    [data-theme="modern-dark"][data-palette="Purple-Pink-Inter-Poppins-Medium"] {
+      --color-primary: 139 92 246;
+      --color-primary-foreground: 255 255 255;
+      --color-secondary: 236 72 153;
+      --color-secondary-foreground: 255 255 255;
+      --color-accent: 244 63 94;
+      --color-accent-foreground: 255 255 255;
+      --color-background: 255 255 255;
+      --color-foreground: 30 30 30;
+      --color-muted: 243 244 246;
+      --color-muted-foreground: 113 113 122;
+      --color-border: 241 245 249;
+      --border-color: var(--color-border);
+    }
+
+    /* Modern-Dark + Red-Gray Palette */
+    [data-theme="modern-dark"][data-palette="Red-Gray-Roboto-OpenSans-Solid"] {
+      --color-primary: 239 68 68;
+      --color-primary-foreground: 255 255 255;
+      --color-secondary: 75 85 99;
+      --color-secondary-foreground: 255 255 255;
+      --color-accent: 249 115 22;
+      --color-accent-foreground: 255 255 255;
+      --color-background: 255 255 255;
+      --color-foreground: 15 23 42;
+      --color-muted: 241 245 249;
+      --color-muted-foreground: 100 116 139;
+      --color-border: 226 232 240;
+      --border-color: var(--color-border);
+    }
+
+    /* Modern-Dark + Brown-Cream Palette */
+    [data-theme="modern-dark"][data-palette="Brown-Cream-Playfair-Poppins-Elegant"] {
+      --color-primary: 139 69 19;
+      --color-primary-foreground: 255 255 255;
+      --color-secondary: 217 119 6;
+      --color-secondary-foreground: 255 255 255;
+      --color-accent: 245 245 244;
+      --color-accent-foreground: 24 24 27;
+      --color-background: 250 250 250;
+      --color-foreground: 30 30 30;
+      --color-muted: 228 228 231;
+      --color-muted-foreground: 113 113 122;
+      --color-border: 229 231 235;
+      --border-color: var(--color-border);
+    }
+
+    /* ========================================
+       Minimal-Light Theme Combinations
+       ======================================== */
+
+    /* Minimal-Light + Gold-Orange Palette */
+    [data-theme="minimal-light"][data-palette="Gold-Orange-Poppins-Roboto-Athletic"] {
+      --color-primary: 250 187 16;
+      --color-primary-foreground: 0 0 0;
+      --color-secondary: 231 91 2;
+      --color-secondary-foreground: 255 255 255;
+      --color-accent: 97 44 12;
+      --color-accent-foreground: 255 255 255;
+      --color-background: 255 255 255;
+      --color-foreground: 0 0 0;
+      --color-muted: 245 245 245;
+      --color-muted-foreground: 113 113 113;
+      --color-border: 229 231 235;
+      --border-color: var(--color-border);
+    }
+
+    /* Minimal-Light + Blue-Teal Palette */
+    [data-theme="minimal-light"][data-palette="Blue-Teal-Inter-Playfair-Bold"] {
+      --color-primary: 59 130 246;
+      --color-primary-foreground: 255 255 255;
+      --color-secondary: 20 184 166;
+      --color-secondary-foreground: 255 255 255;
+      --color-accent: 139 92 246;
+      --color-accent-foreground: 255 255 255;
+      --color-background: 255 255 255;
+      --color-foreground: 15 23 42;
+      --color-muted: 249 250 251;
+      --color-muted-foreground: 148 163 184;
+      --color-border: 241 245 249;
+      --border-color: var(--color-border);
+    }
+
+    /* Minimal-Light + Green-Earth Palette */
+    [data-theme="minimal-light"][data-palette="Green-Earth-Poppins-OpenSans-Clean"] {
+      --color-primary: 34 197 94;
+      --color-primary-foreground: 255 255 255;
+      --color-secondary: 168 85 247;
+      --color-secondary-foreground: 255 255 255;
+      --color-accent: 234 179 8;
+      --color-accent-foreground: 255 255 255;
+      --color-background: 255 255 255;
+      --color-foreground: 20 20 20;
+      --color-muted: 250 250 250;
+      --color-muted-foreground: 115 115 115;
+      --color-border: 243 244 246;
+      --border-color: var(--color-border);
+    }
+
+    /* Minimal-Light + Purple-Pink Palette */
+    [data-theme="minimal-light"][data-palette="Purple-Pink-Inter-Poppins-Medium"] {
+      --color-primary: 139 92 246;
+      --color-primary-foreground: 255 255 255;
+      --color-secondary: 236 72 153;
+      --color-secondary-foreground: 255 255 255;
+      --color-accent: 244 63 94;
+      --color-accent-foreground: 255 255 255;
+      --color-background: 255 255 255;
+      --color-foreground: 30 30 30;
+      --color-muted: 250 250 250;
+      --color-muted-foreground: 115 115 115;
+      --color-border: 241 245 249;
+      --border-color: var(--color-border);
+    }
+
+    /* Minimal-Light + Red-Gray Palette */
+    [data-theme="minimal-light"][data-palette="Red-Gray-Roboto-OpenSans-Solid"] {
+      --color-primary: 239 68 68;
+      --color-primary-foreground: 255 255 255;
+      --color-secondary: 75 85 99;
+      --color-secondary-foreground: 255 255 255;
+      --color-accent: 249 115 22;
+      --color-accent-foreground: 255 255 255;
+      --color-background: 255 255 255;
+      --color-foreground: 15 23 42;
+      --color-muted: 249 250 251;
+      --color-muted-foreground: 148 163 184;
+      --color-border: 241 245 249;
+      --border-color: var(--color-border);
+    }
+
+    /* Minimal-Light + Brown-Cream Palette */
+    [data-theme="minimal-light"][data-palette="Brown-Cream-Playfair-Poppins-Elegant"] {
+      --color-primary: 139 69 19;
+      --color-primary-foreground: 255 255 255;
+      --color-secondary: 217 119 6;
+      --color-secondary-foreground: 255 255 255;
+      --color-accent: 245 245 244;
+      --color-accent-foreground: 24 24 27;
+      --color-background: 255 255 255;
+      --color-foreground: 30 30 30;
+      --color-muted: 250 250 250;
+      --color-muted-foreground: 115 115 115;
+      --color-border: 243 244 246;
+      --border-color: var(--color-border);
+    }
+  </style>
+</head>
+<body>
+  <h1>Theme-Palette Compatibility Matrix</h1>
+
+  <div class="grid">
+
+    <!-- Modern-Dark Combinations -->
+    <div data-theme="modern-dark" data-palette="Gold-Orange-Poppins-Roboto-Athletic" class="combination-card">
+      <h2>Modern-Dark + Gold-Orange</h2>
+      <div class="demo-label">Primary:</div>
+      <div class="color-demo bg-primary">Primary Color</div>
+      <div class="demo-label">Secondary:</div>
+      <div class="color-demo bg-secondary">Secondary Color</div>
+      <div class="demo-label">Accent:</div>
+      <div class="color-demo bg-accent">Accent Color</div>
+      <div class="demo-label">Muted:</div>
+      <div class="color-demo bg-muted">Muted Background</div>
+    </div>
+
+    <div data-theme="modern-dark" data-palette="Blue-Teal-Inter-Playfair-Bold" class="combination-card">
+      <h2>Modern-Dark + Blue-Teal</h2>
+      <div class="demo-label">Primary:</div>
+      <div class="color-demo bg-primary">Primary Color</div>
+      <div class="demo-label">Secondary:</div>
+      <div class="color-demo bg-secondary">Secondary Color</div>
+      <div class="demo-label">Accent:</div>
+      <div class="color-demo bg-accent">Accent Color</div>
+      <div class="demo-label">Muted:</div>
+      <div class="color-demo bg-muted">Muted Background</div>
+    </div>
+
+    <div data-theme="modern-dark" data-palette="Green-Earth-Poppins-OpenSans-Clean" class="combination-card">
+      <h2>Modern-Dark + Green-Earth</h2>
+      <div class="demo-label">Primary:</div>
+      <div class="color-demo bg-primary">Primary Color</div>
+      <div class="demo-label">Secondary:</div>
+      <div class="color-demo bg-secondary">Secondary Color</div>
+      <div class="demo-label">Accent:</div>
+      <div class="color-demo bg-accent">Accent Color</div>
+      <div class="demo-label">Muted:</div>
+      <div class="color-demo bg-muted">Muted Background</div>
+    </div>
+
+    <div data-theme="modern-dark" data-palette="Purple-Pink-Inter-Poppins-Medium" class="combination-card">
+      <h2>Modern-Dark + Purple-Pink</h2>
+      <div class="demo-label">Primary:</div>
+      <div class="color-demo bg-primary">Primary Color</div>
+      <div class="demo-label">Secondary:</div>
+      <div class="color-demo bg-secondary">Secondary Color</div>
+      <div class="demo-label">Accent:</div>
+      <div class="color-demo bg-accent">Accent Color</div>
+      <div class="demo-label">Muted:</div>
+      <div class="color-demo bg-muted">Muted Background</div>
+    </div>
+
+    <div data-theme="modern-dark" data-palette="Red-Gray-Roboto-OpenSans-Solid" class="combination-card">
+      <h2>Modern-Dark + Red-Gray</h2>
+      <div class="demo-label">Primary:</div>
+      <div class="color-demo bg-primary">Primary Color</div>
+      <div class="demo-label">Secondary:</div>
+      <div class="color-demo bg-secondary">Secondary Color</div>
+      <div class="demo-label">Accent:</div>
+      <div class="color-demo bg-accent">Accent Color</div>
+      <div class="demo-label">Muted:</div>
+      <div class="color-demo bg-muted">Muted Background</div>
+    </div>
+
+    <div data-theme="modern-dark" data-palette="Brown-Cream-Playfair-Poppins-Elegant" class="combination-card">
+      <h2>Modern-Dark + Brown-Cream</h2>
+      <div class="demo-label">Primary:</div>
+      <div class="color-demo bg-primary">Primary Color</div>
+      <div class="demo-label">Secondary:</div>
+      <div class="color-demo bg-secondary">Secondary Color</div>
+      <div class="demo-label">Accent:</div>
+      <div class="color-demo bg-accent">Accent Color</div>
+      <div class="demo-label">Muted:</div>
+      <div class="color-demo bg-muted">Muted Background</div>
+    </div>
+
+    <!-- Minimal-Light Combinations -->
+    <div data-theme="minimal-light" data-palette="Gold-Orange-Poppins-Roboto-Athletic" class="combination-card">
+      <h2>Minimal-Light + Gold-Orange</h2>
+      <div class="demo-label">Primary:</div>
+      <div class="color-demo bg-primary">Primary Color</div>
+      <div class="demo-label">Secondary:</div>
+      <div class="color-demo bg-secondary">Secondary Color</div>
+      <div class="demo-label">Accent:</div>
+      <div class="color-demo bg-accent">Accent Color</div>
+      <div class="demo-label">Muted:</div>
+      <div class="color-demo bg-muted">Muted Background</div>
+    </div>
+
+    <div data-theme="minimal-light" data-palette="Blue-Teal-Inter-Playfair-Bold" class="combination-card">
+      <h2>Minimal-Light + Blue-Teal</h2>
+      <div class="demo-label">Primary:</div>
+      <div class="color-demo bg-primary">Primary Color</div>
+      <div class="demo-label">Secondary:</div>
+      <div class="color-demo bg-secondary">Secondary Color</div>
+      <div class="demo-label">Accent:</div>
+      <div class="color-demo bg-accent">Accent Color</div>
+      <div class="demo-label">Muted:</div>
+      <div class="color-demo bg-muted">Muted Background</div>
+    </div>
+
+    <div data-theme="minimal-light" data-palette="Green-Earth-Poppins-OpenSans-Clean" class="combination-card">
+      <h2>Minimal-Light + Green-Earth</h2>
+      <div class="demo-label">Primary:</div>
+      <div class="color-demo bg-primary">Primary Color</div>
+      <div class="demo-label">Secondary:</div>
+      <div class="color-demo bg-secondary">Secondary Color</div>
+      <div class="demo-label">Accent:</div>
+      <div class="color-demo bg-accent">Accent Color</div>
+      <div class="demo-label">Muted:</div>
+      <div class="color-demo bg-muted">Muted Background</div>
+    </div>
+
+    <div data-theme="minimal-light" data-palette="Purple-Pink-Inter-Poppins-Medium" class="combination-card">
+      <h2>Minimal-Light + Purple-Pink</h2>
+      <div class="demo-label">Primary:</div>
+      <div class="color-demo bg-primary">Primary Color</div>
+      <div class="demo-label">Secondary:</div>
+      <div class="color-demo bg-secondary">Secondary Color</div>
+      <div class="demo-label">Accent:</div>
+      <div class="color-demo bg-accent">Accent Color</div>
+      <div class="demo-label">Muted:</div>
+      <div class="color-demo bg-muted">Muted Background</div>
+    </div>
+
+    <div data-theme="minimal-light" data-palette="Red-Gray-Roboto-OpenSans-Solid" class="combination-card">
+      <h2>Minimal-Light + Red-Gray</h2>
+      <div class="demo-label">Primary:</div>
+      <div class="color-demo bg-primary">Primary Color</div>
+      <div class="demo-label">Secondary:</div>
+      <div class="color-demo bg-secondary">Secondary Color</div>
+      <div class="demo-label">Accent:</div>
+      <div class="color-demo bg-accent">Accent Color</div>
+      <div class="demo-label">Muted:</div>
+      <div class="color-demo bg-muted">Muted Background</div>
+    </div>
+
+    <div data-theme="minimal-light" data-palette="Brown-Cream-Playfair-Poppins-Elegant" class="combination-card">
+      <h2>Minimal-Light + Brown-Cream</h2>
+      <div class="demo-label">Primary:</div>
+      <div class="color-demo bg-primary">Primary Color</div>
+      <div class="demo-label">Secondary:</div>
+      <div class="color-demo bg-secondary">Secondary Color</div>
+      <div class="demo-label">Accent:</div>
+      <div class="color-demo bg-accent">Accent Color</div>
+      <div class="demo-label">Muted:</div>
+      <div class="color-demo bg-muted">Muted Background</div>
+    </div>
+
+  </div>
+
+  <script>
+    // Log for testing that all 12 combinations are present
+    const combinations = document.querySelectorAll('.combination-card');
+    console.log(`Found ${combinations.length} theme-palette combinations`);
+
+    const themes = new Set();
+    const palettes = new Set();
+
+    combinations.forEach(card => {
+      const theme = card.getAttribute('data-theme');
+      const palette = card.getAttribute('data-palette');
+      themes.add(theme);
+      palettes.add(palette);
+    });
+
+    console.log('Themes:', Array.from(themes).sort());
+    console.log('Palettes:', Array.from(palettes).sort());
+
+    if (combinations.length === 12) {
+      console.log('✓ All 12 theme-palette combinations present');
+    } else {
+      console.error(`✗ Expected 12 combinations, found ${combinations.length}`);
+    }
+  </script>
+</body>
+</html>

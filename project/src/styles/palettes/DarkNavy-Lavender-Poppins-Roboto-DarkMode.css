@@ -1,0 +1,120 @@
+/**
+ * FILENAME: DarkNavy-Lavender-Poppins-Roboto-DarkMode.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ * 
+ * 🎨 VISUAL SUMMARY:
+ * A modern, high-contrast Dark Mode theme. The background is a deep, rich 
+ * midnight navy (#1A1F2E) that reduces eye strain, while the text provides 
+ * excellent readability in soft off-white (#E8EEF5). The "Pop" comes from 
+ * a vibrant Electric Lavender (#B084FF) used for buttons and key accents.
+ *
+ * 🔤 TYPOGRAPHY:
+ * - Headlines: Poppins (Clean, geometric, highly legible in dark mode)
+ * - Body: Roboto (The web standard for readability)
+ *
+ * 🏢 BEST SUITED FOR:
+ * - SaaS & Software Companies
+ * - Gaming & Esports
+ * - Cryptocurrency &  Web3 Startups
+ * - Nightlife, Bars & Entertainment Venues
+ * - Modern Creative Agencies
+ * - Developer Portfolios
+ *
+ * 🏷️ VIBE KEYWORDS:
+ * Cyber, Sleek, Futuristic, Deep, Electric, Developer-Friendly, Night-Mode.
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* 1. LOAD LOCAL FONTS */
+@font-face {
+  font-family: 'Poppins';
+  src: url('/fonts/Poppins-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Roboto';
+  src: url('/fonts/Roboto-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  /* ═════════════════════════════════════════════════════
+   * 1. BACKGROUNDS
+   * ═════════════════════════════════════════════════════ */
+  --color-background: 26 31 46;              /* #1A1F2E - Main Dark Deep Navy */
+  --color-background-secondary: 33 40 58;    /* Slightly lighter for sections */
+  --color-background-tertiary: 42 50 71;     /* Even lighter for nested elements */
+
+  /* ═════════════════════════════════════════════════════
+   * 2. TEXT COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-foreground: 232 238 245;           /* #E8EEF5 - High contrast off-white */
+  --color-foreground-muted: 148 163 184;     /* Slate-400 for secondary text */
+  --color-foreground-subtle: 100 116 139;    /* Slate-500 for tertiary text */
+
+  /* ═════════════════════════════════════════════════════
+   * 3. PRIMARY BRANDING (Mapped to the Lavender Accent)
+   * ═════════════════════════════════════════════════════ */
+  --color-primary: 176 132 255;              /* #B084FF - Electric Lavender */
+  --color-primary-foreground: 26 31 46;      /* Dark text on the bright button */
+  --color-primary-hover: 156 112 235;        /* Slightly darker purple */
+  --color-primary-active: 136 92 215;        /* Deep purple active state */
+
+  /* ═════════════════════════════════════════════════════
+   * 4. SECONDARY / ACCENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-secondary: 33 40 58;               /* Matches Secondary Background */
+  --color-secondary-foreground: 232 238 245; /* Light text */
+  --color-secondary-hover: 42 50 71;         /* Lighter on hover */
+  --color-accent: 176 132 255;               /* Same as primary for consistency */
+  --color-accent-hover: 196 152 255;         /* Lighter version for glow effects */
+
+  /* ═════════════════════════════════════════════════════
+   * 5. UI ELEMENTS
+   * ═════════════════════════════════════════════════════ */
+  --color-border: 51 65 85;                  /* Slate-700 - Subtle dark borders */
+  --color-border-light: 71 85 105;           /* Slate-600 */
+  --color-border-focus: 176 132 255;         /* Lavender focus rings */
+
+  /* ═════════════════════════════════════════════════════
+   * 6. SURFACE COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-surface: 33 40 58;                 /* Card background - lighter than body */
+  --color-surface-hover: 40 48 68;           /* Hover state */
+  --color-surface-muted: 26 31 46;           /* Inverse surface */
+  --color-surface-variant: 42 50 71;         /* Lighter variant */
+
+  /* ═════════════════════════════════════════════════════
+   * 7. CARD COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-card: 33 40 58;                    /* Standard Card in Dark Mode */
+  --color-card-foreground: 232 238 245;      /* Text on card */
+
+  /* ═════════════════════════════════════════════════════
+   * 8. MUTED COLORS
+   * ═════════════════════════════════════════════════════ */
+  --color-muted: 51 65 85;                   /* Slate-700 */
+  --color-muted-foreground: 148 163 184;     /* Slate-400 */
+
+  /* ═════════════════════════════════════════════════════
+   * 9. SEMANTIC COLORS (Pastels for Dark Mode visibility)
+   * ═════════════════════════════════════════════════════ */
+  --color-success: 74 222 128;               /* Bright Green */
+  --color-success-background: 6 78 59;       /* Dark Green BG */
+  --color-warning: 250 204 21;               /* Bright Yellow */
+  --color-warning-background: 113 63 18;     /* Dark Orange/Brown BG */
+  --color-error: 248 113 113;                /* Pastel Red */
+  --color-error-background: 127 29 29;       /* Dark Red BG */
+  --color-info: 96 165 250;                  /* Bright Blue */
+  --color-info-background: 30 58 138;        /* Dark Blue BG */
+
+  /* ═════════════════════════════════════════════════════
+   * 10. FONTS
+   * ═════════════════════════════════════════════════════ */
+  --font-heading: 'Poppins', sans-serif;
+  --font-body: 'Roboto', sans-serif;
+  --font-ui: 'Roboto', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+}

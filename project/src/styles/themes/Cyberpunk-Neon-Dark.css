@@ -1,0 +1,974 @@
+/**
+ * Cyberpunk-Neon-Dark Theme
+ *
+ * VISUAL: Full cyberpunk assault with neon-glitch CRT effects, raster scanlines,
+ * plasma glow, floating holographic particles, and aggressive motion.
+ *
+ * ACTIVE EFFECTS:
+ * 1. CRT SCANLINE OVERLAY - Retro monitor scanlines with flicker
+ * 2. NEON GLOW - Blinding neon glow on all interactive elements
+ * 3. GLITCH EFFECT - Text and element glitching on hover
+ * 4. RASTER BACKGROUND - Fluorescent green faded raster pattern
+ * 5. HOLOGRAPHIC PARTICLES - Floating neon particles
+ * 6. PLASMA PULSING - Background plasma pulse animation
+ * 7. NEON BORDER GLOW - Animated neon borders
+ * 8. ELECTRIC HOVER - Electric discharge on hover
+ * 9. MATRIX RAIN - Falling code effect
+ * 10. CYBER GRID - Animated perspective grid
+ *
+ * BEST SUITED FOR: Gaming platforms, tech startups, creative agencies,
+ * music/entertainment sites, cyberpunk-themed projects
+ *
+ * COMPATIBILITY: Best paired with NeonCyber-Green-Pink-Dark-Cyberpunk.css
+ * Mode: Dark only
+ */
+
+:root {
+  /* ICON VARIABLES - Neon glow icons */
+  --icon-color: var(--color-primary);
+  --icon-hover-color: var(--color-accent);
+  --icon-stroke: 2;
+  --icon-stroke-hover: 3;
+  --icon-fill: none;
+  --icon-fill-hover: none;
+
+  /* MOTION VARIABLES - Aggressive fast motion */
+  --motion-distance: 40px;
+  --motion-duration: 0.3s;
+  --motion-timing: cubic-bezier(0.4, 0, 0.2, 1);
+  --motion-delay: 0s;
+
+  /* RADIUS SYSTEM - Tech-forward sharp edges */
+  --radius-none: 0;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 20px;
+  --radius-3xl: 32px;
+  --radius-full: 9999px;
+
+  /* SPACING SYSTEM - Tech-dense spacing */
+  --space-xs: 0.3rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+  --space-4xl: 8rem;
+  --space-5xl: 12rem;
+
+  /* SHADOW SYSTEM - Neon glow shadows */
+  --shadow-none: 0 0 0 0 rgba(0, 0, 0, 0);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.8);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.9);
+  --shadow-lg: 0 8px 40px rgba(0, 0, 0, 1);
+  --shadow-xl: 0 16px 60px rgba(0, 0, 0, 1);
+  --shadow-2xl: 0 32px 80px rgba(0, 0, 0, 1);
+  --shadow-inner: inset 0 2px 8px rgba(0, 0, 0, 0.8);
+  --shadow-glow: 0 0 20px rgba(var(--color-primary), 1);
+  --shadow-glow-lg: 0 0 40px rgba(var(--color-primary), 1);
+  --shadow-glow-xl: 0 0 60px rgba(var(--color-primary), 0.8);
+  --shadow-neon-green: 0 0 10px rgba(var(--color-primary), 1), 0 0 20px rgba(var(--color-primary), 0.8), 0 0 30px rgba(var(--color-primary), 0.6);
+  --shadow-neon-pink: 0 0 10px rgba(var(--color-secondary), 1), 0 0 20px rgba(var(--color-secondary), 0.8), 0 0 30px rgba(var(--color-secondary), 0.6);
+  --shadow-neon-cyan: 0 0 10px rgba(var(--color-accent), 1), 0 0 20px rgba(var(--color-accent), 0.8), 0 0 30px rgba(var(--color-accent), 0.6);
+
+  /* BORDER SYSTEM - Tech borders */
+  --border-width: 1px;
+  --border-width-thin: 0.5px;
+  --border-width-thick: 2px;
+  --border-width-neon: 3px;
+  --border-style: solid;
+  --border-style-dashed: dashed;
+  --border-style-dotted: dotted;
+  --border-color: rgb(var(--color-border));
+  --border-neon-green: rgb(var(--color-primary));
+  --border-neon-pink: rgb(var(--color-secondary));
+  --border-neon-cyan: rgb(var(--color-accent));
+
+  /* TRANSITION SYSTEM - Snappy transitions */
+  --transition-none: none;
+  --transition-all: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-colors: color 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-opacity: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-shadow: box-shadow 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-transform: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-neon: all 0.2s cubic-bezier(0.4, 0, 1, 1);
+
+  /* Z-INDEX SYSTEM */
+  --z-base: 0;
+  --z-dropdown: 10;
+  --z-sticky: 20;
+  --z-fixed: 30;
+  --z-modal-backdrop: 40;
+  --z-modal: 50;
+  --z-popover: 60;
+  --z-tooltip: 70;
+  --z-crt-overlay: 100;
+  --z-particles: 5;
+  --z-grid: 1;
+}
+
+/* CRT SCANLINE OVERLAY - Retro monitor effect */
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: var(--z-crt-overlay);
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.15) 0px,
+    rgba(0, 0, 0, 0.15) 1px,
+    transparent 1px,
+    transparent 2px
+  );
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: calc(var(--z-crt-overlay) - 1);
+  background: rgba(var(--color-primary), 0.02);
+  animation: crtFlicker 0.15s infinite;
+  opacity: 0;
+}
+
+@keyframes crtFlicker {
+  0% { opacity: 0; }
+  5% { opacity: 0.05; }
+  10% { opacity: 0; }
+  15% { opacity: 0.03; }
+  20% { opacity: 0; }
+  25% { opacity: 0.07; }
+  30% { opacity: 0; }
+  35% { opacity: 0.02; }
+  40% { opacity: 0; }
+  45% { opacity: 0.04; }
+  50% { opacity: 0; }
+  55% { opacity: 0.06; }
+  60% { opacity: 0; }
+  65% { opacity: 0.03; }
+  70% { opacity: 0; }
+  75% { opacity: 0.05; }
+  80% { opacity: 0; }
+  85% { opacity: 0.04; }
+  90% { opacity: 0; }
+  95% { opacity: 0.02; }
+  100% { opacity: 0; }
+}
+
+/* FLUORESCENT GREEN RASTER BACKGROUND */
+
+body {
+  position: relative;
+  background: rgb(var(--color-background));
+  overflow-x: hidden;
+}
+
+.bg-raster {
+  background-image:
+    linear-gradient(rgba(var(--color-primary), 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(var(--color-primary), 0.03) 1px, transparent 1px);
+  background-size: 4px 4px;
+  background-position: 0 0;
+}
+
+.bg-raster::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgba(var(--color-primary), 0.08) 0%,
+    rgba(var(--color-primary), 0.03) 30%,
+    transparent 70%
+  );
+  animation: plasmaPulse 8s ease-in-out infinite;
+}
+
+@keyframes plasmaPulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.1);
+  }
+}
+
+/* HOLOGRAPHIC FLOATING PARTICLES */
+
+.bg-particles {
+  position: relative;
+  overflow: hidden;
+}
+
+.bg-particles::before,
+.bg-particles::after {
+  content: "";
+  position: fixed;
+  width: 4px;
+  height: 4px;
+  background: rgb(var(--color-primary));
+  border-radius: 50%;
+  box-shadow:
+    0 0 10px rgba(var(--color-primary), 1),
+    0 0 20px rgba(var(--color-primary), 0.8),
+    0 0 40px rgba(var(--color-primary), 0.6);
+  z-index: var(--z-particles);
+  pointer-events: none;
+  animation: particleFloat 15s linear infinite;
+}
+
+.bg-particles::before {
+  top: -10px;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.bg-particles::after {
+  top: -10px;
+  left: 80%;
+  animation-delay: -5s;
+}
+
+@keyframes particleFloat {
+  0% {
+    transform: translateY(0) translateX(0) scale(1);
+    opacity: 0;
+  }
+  10% {
+    opacity: 1;
+  }
+  90% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(100vh) translateX(100px) scale(0.5);
+    opacity: 0;
+  }
+}
+
+.bg-particles .particle {
+  position: fixed;
+  width: 3px;
+  height: 3px;
+  background: rgb(var(--color-accent));
+  border-radius: 50%;
+  box-shadow:
+    0 0 10px rgba(var(--color-accent), 1),
+    0 0 20px rgba(var(--color-accent), 0.8);
+  pointer-events: none;
+  animation: particleFloat 12s linear infinite;
+  z-index: var(--z-particles);
+}
+
+.bg-particles .particle:nth-child(1) {
+  left: 20%;
+  animation-delay: -2s;
+  background: rgb(var(--color-secondary));
+  box-shadow:
+    0 0 10px rgba(var(--color-secondary), 1),
+    0 0 20px rgba(var(--color-secondary), 0.8);
+}
+
+.bg-particles .particle:nth-child(2) {
+  left: 50%;
+  animation-delay: -4s;
+}
+
+.bg-particles .particle:nth-child(3) {
+  left: 75%;
+  animation-delay: -7s;
+  background: rgb(var(--color-secondary));
+  box-shadow:
+    0 0 10px rgba(var(--color-secondary), 1),
+    0 0 20px rgba(var(--color-secondary), 0.8);
+}
+
+/* CYBER GRID - Animated perspective grid */
+
+.bg-cyber-grid {
+  background-image:
+    linear-gradient(rgba(var(--color-primary), 0.1) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(var(--color-primary), 0.1) 1px, transparent 1px);
+  background-size: 50px 50px;
+  background-position: center;
+  animation: gridMove 20s linear infinite;
+}
+
+@keyframes gridMove {
+  0% {
+    background-position: 0 0;
+  }
+  100% {
+    background-position: 50px 50px;
+  }
+}
+
+/* KEYFRAME ANIMATIONS */
+
+@keyframes neonGlitch {
+  0% {
+    transform: translate(0);
+    filter: hue-rotate(0deg);
+  }
+  20% {
+    transform: translate(-2px, 2px);
+    filter: hue-rotate(90deg);
+  }
+  40% {
+    transform: translate(-2px, -2px);
+    filter: hue-rotate(180deg);
+  }
+  60% {
+    transform: translate(2px, 2px);
+    filter: hue-rotate(270deg);
+  }
+  80% {
+    transform: translate(2px, -2px);
+    filter: hue-rotate(360deg);
+  }
+  100% {
+    transform: translate(0);
+    filter: hue-rotate(0deg);
+  }
+}
+
+@keyframes textGlitch {
+  0%, 100% {
+    text-shadow:
+      0 0 10px rgba(var(--color-primary), 1),
+      0 0 20px rgba(var(--color-primary), 0.8),
+      0 0 30px rgba(var(--color-primary), 0.6);
+  }
+  50% {
+    text-shadow:
+      2px 0 rgba(var(--color-secondary), 1),
+      -2px 0 rgba(var(--color-accent), 1),
+      0 0 10px rgba(var(--color-primary), 1);
+  }
+}
+
+@keyframes neonPulse {
+  0%, 100% {
+    box-shadow:
+      0 0 5px rgba(var(--color-primary), 1),
+      0 0 10px rgba(var(--color-primary), 0.8),
+      0 0 15px rgba(var(--color-primary), 0.6);
+  }
+  50% {
+    box-shadow:
+      0 0 15px rgba(var(--color-primary), 1),
+      0 0 30px rgba(var(--color-primary), 0.8),
+      0 0 45px rgba(var(--color-primary), 0.6);
+  }
+}
+
+@keyframes electricDischarge {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scaleX(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scaleX(1.1);
+  }
+}
+
+@keyframes scanLine {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(100vh);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(var(--motion-distance));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes rotateIn {
+  from {
+    opacity: 0;
+    transform: rotate(-10deg) translateY(var(--motion-distance));
+  }
+  to {
+    opacity: 1;
+    transform: rotate(0) translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* ANIMATION UTILITY CLASSES */
+
+.animate-neon-glitch {
+  animation: neonGlitch 0.3s ease-in-out infinite;
+}
+
+.animate-text-glitch:hover {
+  animation: textGlitch 0.5s ease-in-out infinite;
+}
+
+.animate-neon-pulse {
+  animation: neonPulse 2s ease-in-out infinite;
+}
+
+.animate-electric {
+  animation: electricDischarge 0.5s ease-in-out infinite;
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.6s var(--motion-timing) both;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.6s var(--motion-timing) both;
+}
+
+.animate-rotate-in {
+  animation: rotateIn 0.6s var(--motion-timing) both;
+}
+
+.animate-pulse {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.animate-bounce {
+  animation: bounce 1s ease-in-out infinite;
+}
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    rgba(var(--color-primary), 0.1) 0%,
+    rgba(var(--color-primary), 0.4) 50%,
+    rgba(var(--color-primary), 0.1) 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* NEON HOVER EFFECTS */
+
+.hover-neon-glow {
+  transition: all var(--transition-neon);
+}
+
+.hover-neon-glow:hover {
+  box-shadow: var(--shadow-neon-green);
+  border-color: var(--border-neon-green);
+}
+
+.hover-neon-pink {
+  transition: all var(--transition-neon);
+}
+
+.hover-neon-pink:hover {
+  box-shadow: var(--shadow-neon-pink);
+  border-color: var(--border-neon-pink);
+}
+
+.hover-neon-cyan {
+  transition: all var(--transition-neon);
+}
+
+.hover-neon-cyan:hover {
+  box-shadow: var(--shadow-neon-cyan);
+  border-color: var(--border-neon-cyan);
+}
+
+.hover-lift {
+  transition: transform var(--motion-duration) var(--motion-timing),
+              box-shadow var(--motion-duration) var(--motion-timing);
+}
+
+.hover-lift:hover {
+  transform: translateY(-12px);
+  box-shadow: var(--shadow-neon-green);
+}
+
+.hover-scale {
+  transition: transform var(--motion-duration) var(--motion-timing);
+}
+
+.hover-scale:hover {
+  transform: scale(1.08);
+}
+
+.hover-glitch {
+  position: relative;
+  transition: all var(--transition-neon);
+}
+
+.hover-glitch:hover {
+  animation: neonGlitch 0.2s ease-in-out infinite;
+}
+
+.hover-electric {
+  position: relative;
+  transition: all var(--transition-neon);
+}
+
+.hover-electric::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgb(var(--color-primary)), transparent);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.hover-electric:hover::before {
+  transform: scaleX(1);
+  animation: electricDischarge 0.5s ease-in-out infinite;
+}
+
+/* ICON STYLES - Neon glow icons */
+
+.icon {
+  width: 24px;
+  height: 24px;
+  stroke: rgb(var(--icon-color));
+  stroke-width: var(--icon-stroke);
+  fill: var(--icon-fill);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: all var(--transition-neon);
+  filter: drop-shadow(0 0 5px rgba(var(--icon-color), 0.8));
+}
+
+.icon:hover {
+  stroke: rgb(var(--icon-hover-color));
+  stroke-width: var(--icon-stroke-hover);
+  filter: drop-shadow(0 0 10px rgba(var(--icon-hover-color), 1));
+  transform: scale(1.1);
+}
+
+.icon-neon-green {
+  stroke: rgb(var(--color-primary));
+  filter: drop-shadow(0 0 8px rgba(var(--color-primary), 1));
+}
+
+.icon-neon-pink {
+  stroke: rgb(var(--color-secondary));
+  filter: drop-shadow(0 0 8px rgba(var(--color-secondary), 1));
+}
+
+.icon-neon-cyan {
+  stroke: rgb(var(--color-accent));
+  filter: drop-shadow(0 0 8px rgba(var(--color-accent), 1));
+}
+
+.icon-xs { width: 14px; height: 14px; }
+.icon-sm { width: 18px; height: 18px; }
+.icon-md { width: 22px; height: 22px; }
+.icon-lg { width: 30px; height: 30px; }
+.icon-xl { width: 40px; height: 40px; }
+.icon-2xl { width: 56px; height: 56px; }
+
+/* COMPONENT OVERRIDES - Cyberpunk components */
+
+section#hero h1 {
+  animation: fadeUp 0.8s var(--motion-timing) both;
+  text-shadow:
+    0 0 10px rgba(var(--color-primary), 1),
+    0 0 20px rgba(var(--color-primary), 0.8),
+    0 0 30px rgba(var(--color-primary), 0.6);
+}
+
+section#hero p {
+  animation: fadeUp 0.8s var(--motion-timing) 0.2s both;
+}
+
+section#hero a[class*="bg-primary"] {
+  animation: scaleIn 0.8s var(--motion-timing) 0.4s both;
+  box-shadow: var(--shadow-neon-green);
+}
+
+section#hero a[class*="bg-primary"]:hover {
+  box-shadow: var(--shadow-neon-green), var(--shadow-neon-pink);
+  animation: neonGlitch 0.3s ease-in-out infinite;
+}
+
+.bg-surface,
+.bg-card {
+  background: rgba(var(--color-surface), 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(var(--color-border), 0.5);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md), var(--shadow-glow);
+  transition: all var(--transition-neon);
+  animation: scaleIn 0.6s var(--motion-timing) both;
+  position: relative;
+  overflow: hidden;
+}
+
+.bg-surface::before,
+.bg-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    rgba(var(--color-primary), 0.1) 0%,
+    transparent 50%,
+    rgba(var(--color-secondary), 0.1) 100%
+  );
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.bg-surface:hover,
+.bg-card:hover {
+  transform: translateY(-16px) scale(1.02);
+  box-shadow: var(--shadow-lg), var(--shadow-neon-green);
+  border-color: rgba(var(--color-primary), 0.8);
+}
+
+.bg-surface:hover::before,
+.bg-card:hover::before {
+  opacity: 1;
+}
+
+button,
+a[class*="bg-primary"],
+a[class*="bg-secondary"] {
+  border: 2px solid rgba(var(--color-primary), 1);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-neon-green);
+  transition: all var(--transition-neon);
+  position: relative;
+  overflow: hidden;
+}
+
+button::before,
+a[class*="bg-primary"]::before,
+a[class*="bg-secondary"]::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+button:hover::before,
+a[class*="bg-primary"]:hover::before,
+a[class*="bg-secondary"]:hover::before {
+  width: 300px;
+  height: 300px;
+}
+
+button:hover,
+a[class*="bg-primary"]:hover,
+a[class*="bg-secondary"]:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: var(--shadow-neon-green), var(--shadow-neon-pink);
+  text-shadow:
+    0 0 10px rgba(var(--color-primary-foreground), 1),
+    0 0 20px rgba(var(--color-primary-foreground), 0.8);
+}
+
+input,
+textarea,
+select {
+  background: rgba(var(--color-input), 0.9);
+  border: 1px solid rgba(var(--color-input-border), 0.5);
+  border-radius: var(--radius-sm);
+  color: rgb(var(--color-input-foreground));
+  transition: all var(--transition-neon);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: rgba(var(--color-primary), 1);
+  box-shadow: 0 0 0 3px rgba(var(--color-primary), 0.2), var(--shadow-neon-green);
+  background: rgba(var(--color-input), 1);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: rgb(var(--color-input-placeholder));
+}
+
+.bg-surface .icon {
+  animation: scaleIn 0.6s var(--motion-timing) both;
+}
+
+section#testimonials .bg-surface:nth-child(1) {
+  animation: fadeUp 0.6s var(--motion-timing) 0.2s both;
+}
+
+section#testimonials .bg-surface:nth-child(2) {
+  animation: fadeUp 0.6s var(--motion-timing) 0.4s both;
+}
+
+section#testimonials .bg-surface:nth-child(3) {
+  animation: fadeUp 0.6s var(--motion-timing) 0.6s both;
+}
+
+.bg-surface[class*="ring"] {
+  animation: neonPulse 3s ease-in-out infinite;
+  border-color: rgba(var(--color-primary), 1);
+  box-shadow: var(--shadow-neon-green);
+}
+
+.bg-surface[class*="ring"]:hover {
+  box-shadow: var(--shadow-neon-green), var(--shadow-neon-pink), var(--shadow-neon-cyan);
+}
+
+a {
+  color: rgb(var(--color-link));
+  text-decoration: none;
+  transition: all var(--transition-neon);
+  position: relative;
+}
+
+a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, rgb(var(--color-primary)), rgb(var(--color-secondary)));
+  transition: width 0.3s ease;
+}
+
+a:hover::after {
+  width: 100%;
+}
+
+a:hover {
+  color: rgb(var(--color-link-hover));
+  text-shadow:
+    0 0 10px rgba(var(--color-link-hover), 1),
+    0 0 20px rgba(var(--color-link-hover), 0.8);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  text-shadow:
+    0 0 5px rgba(var(--color-primary), 0.5),
+    0 0 10px rgba(var(--color-primary), 0.3);
+}
+
+h1:hover, h2:hover, h3:hover {
+  text-shadow:
+    0 0 10px rgba(var(--color-primary), 1),
+    0 0 20px rgba(var(--color-primary), 0.8),
+    0 0 30px rgba(var(--color-primary), 0.6);
+}
+
+/* NEON BORDER ANIMATIONS */
+
+.neon-border {
+  position: relative;
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+  background: rgba(var(--color-surface), 0.9);
+}
+
+.neon-border::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(
+    45deg,
+    var(--color-primary),
+    var(--color-secondary),
+    var(--color-accent),
+    var(--color-primary)
+  );
+  background-size: 400% 400%;
+  border-radius: var(--radius-md);
+  z-index: -1;
+  animation: neonBorder 3s ease infinite;
+}
+
+@keyframes neonBorder {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* MATRIX RAIN EFFECT */
+
+.matrix-rain {
+  position: relative;
+  overflow: hidden;
+}
+
+.matrix-rain::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Ctext x='0' y='15' fill='rgba(0, 255, 128, 0.1)' font-family='monospace' font-size='12'%3E1%3C/text%3E%3C/svg%3E");
+  background-size: 20px 20px;
+  animation: matrixRain 10s linear infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+@keyframes matrixRain {
+  0% {
+    background-position: 0 0;
+    opacity: 0.5;
+  }
+  100% {
+    background-position: 0 100vh;
+    opacity: 0;
+  }
+}
+
+/* SCAN LINE EFFECT */
+
+.scan-line {
+  position: relative;
+  overflow: hidden;
+}
+
+.scan-line::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(var(--color-primary), 1),
+    transparent
+  );
+  animation: scanLine 3s linear infinite;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* GLITCH TEXT EFFECT */
+
+.glitch-text {
+  position: relative;
+}
+
+.glitch-text::before,
+.glitch-text::after {
+  content: attr(data-text);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.glitch-text::before {
+  left: 2px;
+  text-shadow: -2px 0 rgba(var(--color-secondary), 1);
+  clip: rect(24px, 550px, 90px, 0);
+  animation: glitch-anim-1 2s infinite linear alternate-reverse;
+}
+
+.glitch-text::after {
+  left: -2px;
+  text-shadow: -2px 0 rgba(var(--color-accent), 1);
+  clip: rect(85px, 550px, 140px, 0);
+  animation: glitch-anim-2 3s infinite linear alternate-reverse;
+}
+
+@keyframes glitch-anim-1 {
+  0% { clip: rect(20px, 9999px, 80px, 0); }
+  20% { clip: rect(50px, 9999px, 100px, 0); }
+  40% { clip: rect(10px, 9999px, 60px, 0); }
+  60% { clip: rect(70px, 9999px, 130px, 0); }
+  80% { clip: rect(30px, 9999px, 90px, 0); }
+  100% { clip: rect(60px, 9999px, 110px, 0); }
+}
+
+@keyframes glitch-anim-2 {
+  0% { clip: rect(40px, 9999px, 90px, 0); }
+  20% { clip: rect(10px, 9999px, 50px, 0); }
+  40% { clip: rect(60px, 9999px, 120px, 0); }
+  60% { clip: rect(30px, 9999px, 70px, 0); }
+  80% { clip: rect(80px, 9999px, 100px, 0); }
+  100% { clip: rect(20px, 9999px, 60px, 0); }
+}

@@ -1,0 +1,233 @@
+/**
+ * FILENAME: Iconic-Motion-Modern.css
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 🎨 VISUAL SUMMARY:
+ * Modern theme featuring SVG inline icons, CSS-only animations, and clean motion effects.
+ * Perfect for tech startups, SaaS products, and modern brands.
+ *
+ * 🚀 ACTIVE EFFECTS:
+ * 1. SVG INLINE ICONS: CSS variable-driven colors and stroke widths
+ * 2. CSS-ONLY ANIMATIONS: Keyframe animations with motion variables
+ * 3. WAVE BACKGROUND: SVG wave pattern with palette colors
+ *
+ * 🎯 BEST SUITED FOR:
+ * - Technology companies
+ * - SaaS products
+ * - Digital services
+ * - Modern startups
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+:root {
+  /* ICON VARIABLES */
+  --icon-color: var(--color-primary);
+  --icon-hover-color: var(--color-secondary);
+  --icon-stroke: 1.75;
+  --icon-stroke-hover: 2.25;
+
+  /* MOTION VARIABLES */
+  --motion-distance: 20px;
+  --motion-duration: 0.4s;
+  --motion-timing: ease-out;
+
+  /* RADIUS */
+  --radius: 12px;
+  --radius-lg: 16px;
+  --radius-full: 9999px;
+
+  /* SHADOWS */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.12);
+
+  --border-width: 1.5px;
+}
+
+/* ═════════════════════════════════════════════════════
+ * SVG BACKGROUND - WAVE PATTERN
+ * ═════════════════════════════════════════════════════ */
+body {
+  position: relative;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 200px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 320'%3E%3Cpath fill='rgb(var(--color-primary))' fill-opacity='0.08' d='M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,112C672,96,768,96,864,112C960,128,1056,160,1152,160C1248,160,1344,128,1392,112L1440,96L1440,0L1392,0C1344,0,1248,0,1152,0C1056,0,960,0,864,0C768,0,672,0,576,0C480,0,384,0,288,0C192,0,96,0,48,0L0,0Z'%3E%3C/path%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: -1;
+  opacity: 1;
+}
+
+/* ═════════════════════════════════════════════════════
+ * CSS ANIMATIONS
+ * ═════════════════════════════════════════════════════ */
+
+/* Fade Up Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(var(--motion-distance));
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Slide In Animation */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-var(--motion-distance));
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Pulse Animation */
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+/* Bounce Animation */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* ═════════════════════════════════════════════════════
+ * ANIMATION CLASSES
+ * ═════════════════════════════════════════════════════ */
+.animate-fade-up {
+  animation: fadeUp var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-slide-in {
+  animation: slideIn var(--motion-duration) var(--motion-timing) both;
+}
+
+.animate-pulse {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.animate-bounce {
+  animation: bounce 1s ease-in-out infinite;
+}
+
+/* ═════════════════════════════════════════════════════
+ * ICON STYLES
+ * ═════════════════════════════════════════════════════ */
+.icon {
+  width: 24px;
+  height: 24px;
+  stroke: rgb(var(--icon-color));
+  stroke-width: var(--icon-stroke);
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: all var(--motion-duration) var(--motion-timing);
+}
+
+.icon:hover {
+  stroke: rgb(var(--icon-hover-color));
+  stroke-width: var(--icon-stroke-hover);
+}
+
+/* Icon sizes */
+.icon-sm {
+  width: 16px;
+  height: 16px;
+}
+
+.icon-md {
+  width: 20px;
+  height: 20px;
+}
+
+.icon-lg {
+  width: 32px;
+  height: 32px;
+}
+
+.icon-xl {
+  width: 48px;
+  height: 48px;
+}
+
+/* ═════════════════════════════════════════════════════
+ * COMPONENT OVERRIDES
+ * ═════════════════════════════════════════════════════ */
+
+/* Hero section */
+section#hero h1 {
+  animation: fadeUp 0.6s var(--motion-timing) both;
+}
+
+section#hero p {
+  animation: fadeUp 0.6s var(--motion-timing) 0.2s both;
+}
+
+section#hero a[class*="bg-primary"] {
+  animation: fadeUp 0.6s var(--motion-timing) 0.4s both;
+}
+
+/* Cards */
+.bg-surface, .bg-card {
+  box-shadow: var(--shadow-sm) !important;
+  transition: all var(--motion-duration) var(--motion-timing) !important;
+  animation: fadeUp 0.6s var(--motion-timing) both;
+}
+
+.bg-surface:hover, .bg-card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg) !important;
+}
+
+/* Buttons */
+button, a[class*="bg-primary"] {
+  box-shadow: var(--shadow-md) !important;
+  transition: all var(--motion-duration) var(--motion-timing) !important;
+}
+
+button:hover, a[class*="bg-primary"]:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg) !important;
+}
+
+/* Service items */
+.bg-surface .icon {
+  animation: slideIn 0.6s var(--motion-timing) both;
+}
+
+/* Testimonial cards */
+section#testimonials .bg-surface:nth-child(1) {
+  animation: fadeUp 0.6s var(--motion-timing) 0.2s both;
+}
+
+section#testimonials .bg-surface:nth-child(2) {
+  animation: fadeUp 0.6s var(--motion-timing) 0.4s both;
+}
+
+section#testimonials .bg-surface:nth-child(3) {
+  animation: fadeUp 0.6s var(--motion-timing) 0.6s both;
+}

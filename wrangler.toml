@@ -1,0 +1,19 @@
+name = "multi-tenant-static-site-generator"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "project/dist"
+
+# Cloudflare Pages deployment configuration
+production_branch = "main"
+
+# Build configuration for Cloudflare Pages
+# Build is handled by npm run build:prod before deployment
+# Static files are served from project/dist directory
+# Astro builds to dist/ by default
+pages_build_output_dir = "project/dist"
+
+# Environment variables (optional)
+[vars]
+ENVIRONMENT = "production"
+
+[dev]
+host = "localhost"

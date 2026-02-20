@@ -1,0 +1,466 @@
+/**
+ * PALETTE TEMPLATE CREATOR
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 📝 INSTRUCTIONS:
+ * 1. Copy this template and rename to: [PrimaryColor]-[SecondaryColor]-[HeadingFont]-[BodyFont]-[ThemeName].css
+ *    Example: Blue-Teal-Inter-Poppins-Fresh.css
+ * 2. Update the header section with your palette details
+ * 3. Define your colors using RGB values (0-255, 0-255, 0-255)
+ * 4. Select appropriate fonts for your theme
+ * 5. Remove unused color categories to keep the file clean
+ * 
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 🎨 PALETTES PROVIDE:
+ * - Colors (backgrounds, foregrounds, accents)
+ * - Typography (fonts, sizes, weights)
+ * - Base styling
+ *
+ * 📦 THEMES PROVIDE:
+ * - Visual patterns (radius, spacing, shadows)
+ * - Animation definitions
+ * - SVG backgrounds
+ * - Component overrides
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ *
+ * 🎨 VISUAL SUMMARY:
+ * [Brief description of the palette - 2-3 sentences]
+ *
+ * 🏢 BEST SUITED FOR:
+ * [List types of localservice companies that could use this ]
+ * - [Use case 1]
+ * - [Use case 2]
+ * - [Use case 3]
+ *
+ * ⚠️ COMPATIBILITY:
+ * - Best paired with: [Theme name(s)]
+ * - Works with: [Theme mode - light/dark/etc]
+ *
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+:root {
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * BACKGROUND COLORS
+   * Base layer colors for the page
+   * Format: RGB values (0-255, 0-255, 0-255)
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-background: 255 255 255;
+  --color-background-secondary: 248 250 252;
+  --color-background-tertiary: 241 245 249;
+  --color-background-muted: 248 250 252;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * FOREGROUND / TEXT COLORS
+   * Colors for text and content
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-foreground: 15 23 42;
+  --color-foreground-secondary: 30 41 59;
+  --color-foreground-muted: 71 85 105;
+  --color-foreground-subtle: 148 163 184;
+  --color-foreground-tertiary: 203 213 225;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * PRIMARY BRANDING COLOR
+   * Main brand color for CTAs, links, and key elements
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-primary: 59 130 246;
+  --color-primary-foreground: 255 255 255;
+  --color-primary-hover: 37 99 235;
+  --color-primary-active: 29 78 216;
+  --color-primary-light: 96 165 250;
+  --color-primary-lighter: 147 197 253;
+  --color-primary-dark: 29 78 216;
+  --color-primary-darker: 30 58 138;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * SECONDARY BRANDING COLOR
+   * Complementary brand color for variety
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-secondary: 99 102 241;
+  --color-secondary-foreground: 255 255 255;
+  --color-secondary-hover: 79 70 229;
+  --color-secondary-active: 67 56 202;
+  --color-secondary-light: 129 140 248;
+  --color-secondary-lighter: 165 180 252;
+  --color-secondary-dark: 67 56 202;
+  --color-secondary-darker: 55 48 163;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * ACCENT COLORS
+   * Highlight and supplementary colors
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-accent: 6 182 212;
+  --color-accent-foreground: 255 255 255;
+  --color-accent-hover: 8 145 178;
+  --color-accent-active: 14 165 154;
+
+  --color-accent-secondary: 236 72 153;
+  --color-accent-secondary-foreground: 255 255 255;
+  --color-accent-secondary-hover: 219 39 119;
+  --color-accent-secondary-active: 214 51 108;
+
+  --color-accent-tertiary: 245 158 11;
+  --color-accent-tertiary-foreground: 255 255 255;
+  --color-accent-tertiary-hover: 217 119 6;
+  --color-accent-tertiary-active: 180 83 9;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * BORDER COLORS
+   * Colors for borders and dividers
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-border: 226 232 240;
+  --color-border-light: 241 245 249;
+  --color-border-muted: 203 213 225;
+  --color-border-focus: 59 130 246;
+  --color-border-active: 37 99 235;
+  --color-border-hover: 96 165 250;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * SURFACE COLORS
+   * Colors for UI surfaces and containers
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-surface: 255 255 255;
+  --color-surface-hover: 248 250 252;
+  --color-surface-active: 241 245 249;
+  --color-surface-muted: 248 250 252;
+  --color-surface-variant: 241 245 249;
+  --color-surface-elevated: 255 255 255;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * CARD COLORS
+   * Colors for card components
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-card: 255 255 255;
+  --color-card-foreground: 15 23 42;
+  --color-card-muted: 248 250 252;
+  --color-card-hover: 255 255 255;
+  --color-card-active: 241 245 249;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * MUTED COLORS
+   * Subtle colors for de-emphasized content
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-muted: 241 245 249;
+  --color-muted-foreground: 100 116 139;
+  --color-muted-hover: 226 232 240;
+  --color-muted-active: 203 213 225;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * SEMANTIC COLORS
+   * Colors for status messages and feedback
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+
+  /* Success (Green) */
+  --color-success: 16 185 129;
+  --color-success-foreground: 255 255 255;
+  --color-success-background: 209 250 229;
+  --color-success-border: 110 231 183;
+
+  /* Warning (Yellow/Orange) */
+  --color-warning: 245 158 11;
+  --color-warning-foreground: 255 255 255;
+  --color-warning-background: 254 243 199;
+  --color-warning-border: 252 211 77;
+
+  /* Error/Danger (Red) */
+  --color-error: 239 68 68;
+  --color-error-foreground: 255 255 255;
+  --color-error-background: 254 226 226;
+  --color-error-border: 252 165 165;
+
+  /* Info (Blue/Cyan) */
+  --color-info: 59 130 246;
+  --color-info-foreground: 255 255 255;
+  --color-info-background: 219 234 254;
+  --color-info-border: 147 197 253;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * GRAYSCALE COLORS
+   * Neutral tones for various UI elements
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-gray-50: 248 250 252;
+  --color-gray-100: 241 245 249;
+  --color-gray-200: 226 232 240;
+  --color-gray-300: 203 213 225;
+  --color-gray-400: 148 163 184;
+  --color-gray-500: 100 116 139;
+  --color-gray-600: 71 85 105;
+  --color-gray-700: 51 65 85;
+  --color-gray-800: 30 41 59;
+  --color-gray-900: 15 23 42;
+  --color-gray-950: 2 6 23;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * TYPOGRAPHY - FONTS
+   * Font families for different text elements
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --font-heading: 'Inter', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-ui: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --font-display: 'Inter', sans-serif;
+  --font-code: 'JetBrains Mono', monospace;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * TYPOGRAPHY - FONT SIZES
+   * Consistent scale for text sizing
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+  --font-size-3xl: 1.875rem;
+  --font-size-4xl: 2.25rem;
+  --font-size-5xl: 3rem;
+  --font-size-6xl: 3.75rem;
+  --font-size-7xl: 4.5rem;
+  --font-size-8xl: 6rem;
+  --font-size-9xl: 8rem;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * TYPOGRAPHY - FONT WEIGHTS
+   * Font weights for emphasis and hierarchy
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --font-weight-thin: 100;
+  --font-weight-extralight: 200;
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+  --font-weight-black: 900;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * TYPOGRAPHY - LINE HEIGHTS
+   * Line heights for readability
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --line-height-none: 1;
+  --line-height-tight: 1.25;
+  --line-height-snug: 1.375;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.625;
+  --line-height-loose: 2;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * TYPOGRAPHY - LETTER SPACING
+   * Letter spacing for different text elements
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --letter-spacing-tighter: -0.05em;
+  --letter-spacing-tight: -0.025em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.025em;
+  --letter-spacing-wider: 0.05em;
+  --letter-spacing-widest: 0.1em;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * LINK COLORS
+   * Colors for links in different states
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-link: 59 130 246;
+  --color-link-hover: 37 99 235;
+  --color-link-active: 29 78 216;
+  --color-link-visited: 99 102 241;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * INPUT COLORS
+   * Colors for form inputs
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-input: 255 255 255;
+  --color-input-foreground: 15 23 42;
+  --color-input-border: 226 232 240;
+  --color-input-placeholder: 148 163 184;
+  --color-input-disabled: 241 245 249;
+  --color-input-disabled-foreground: 148 163 184;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * NAVIGATION COLORS
+   * Colors for navigation elements
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-nav: 255 255 255;
+  --color-nav-foreground: 15 23 42;
+  --color-nav-hover: 248 250 252;
+  --color-nav-active: 241 245 249;
+  --color-nav-border: 226 232 240;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * FOOTER COLORS
+   * Colors for footer sections
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-footer: 15 23 42;
+  --color-footer-foreground: 241 245 249;
+  --color-footer-hover: 30 41 59;
+  --color-footer-border: 51 65 85;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * HERO COLORS
+   * Colors for hero sections
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-hero: 255 255 255;
+  --color-hero-foreground: 15 23 42;
+  --color-hero-secondary: 248 250 252;
+  --color-hero-accent: 59 130 246;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * OVERLAY COLORS
+   * Colors for overlays and backdrops
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-overlay: 0 0 0;
+  --color-overlay-light: 0 0 0;
+  --color-overlay-dark: 0 0 0;
+  --color-overlay-opacity: 0.5;
+  --color-overlay-light-opacity: 0.2;
+  --color-overlay-dark-opacity: 0.8;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * SHADOW COLORS
+   * Colors for shadows (used with alpha transparency)
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --shadow-color: 0 0 0;
+  --shadow-color-primary: 59 130 246;
+  --shadow-color-secondary: 99 102 241;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * DIVIDER COLORS
+   * Colors for dividers and separators
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-divider: 226 232 240;
+  --color-divider-light: 241 245 249;
+  --color-divider-muted: 203 213 225;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * RING COLORS
+   * Colors for focus rings and outlines
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-ring: 59 130 246;
+  --color-ring-offset: 255 255 255;
+  --color-ring-offset-width: 2px;
+  --color-ring-width: 2px;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * SCROLLBAR COLORS
+   * Colors for custom scrollbars
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --scrollbar-width: 8px;
+  --scrollbar-track: 241 245 249;
+  --scrollbar-thumb: 148 163 184;
+  --scrollbar-thumb-hover: 100 116 139;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * SPECIAL EFFECTS
+   * Colors for gradients and special effects
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --gradient-from: 59 130 246;
+  --gradient-to: 99 102 241;
+  --gradient-via: 79 70 229;
+
+  /* ═══════════════════════════════════════════════════════════════════════════
+   * BRAND SPECIFIC COLORS
+   * Additional brand-specific colors as needed
+   * ═══════════════════════════════════════════════════════════════════════════
+   */
+  --color-brand-1: 59 130 246;
+  --color-brand-2: 99 102 241;
+  --color-brand-3: 6 182 212;
+  --color-brand-4: 236 72 153;
+  --color-brand-5: 245 158 11;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * OPTIONAL: CUSTOM SCROLLBAR STYLING
+ * Uncomment to apply custom scrollbar styling
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* ::-webkit-scrollbar {
+  width: var(--scrollbar-width);
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(var(--scrollbar-track));
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--scrollbar-thumb));
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--scrollbar-thumb-hover));
+} */
+
+/* ═══════════════════════════════════════════════════════════════════════════
+ * OPTIONAL: BASE TYPOGRAPHY STYLES
+ * Uncomment to apply base typography styles
+ * ═══════════════════════════════════════════════════════════════════════════
+ */
+
+/* body {
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-normal);
+  letter-spacing: var(--letter-spacing-normal);
+  color: rgb(var(--color-foreground));
+  background-color: rgb(var(--color-background));
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  color: rgb(var(--color-foreground));
+}
+
+h1 { font-size: var(--font-size-6xl); letter-spacing: var(--letter-spacing-tight); }
+h2 { font-size: var(--font-size-5xl); letter-spacing: var(--letter-spacing-tight); }
+h3 { font-size: var(--font-size-4xl); letter-spacing: var(--letter-spacing-tight); }
+h4 { font-size: var(--font-size-3xl); }
+h5 { font-size: var(--font-size-2xl); }
+h6 { font-size: var(--font-size-xl); }
+
+a {
+  color: rgb(var(--color-link));
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: rgb(var(--color-link-hover));
+}
+
+code, pre {
+  font-family: var(--font-mono);
+} */
